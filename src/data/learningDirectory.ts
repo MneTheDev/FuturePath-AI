@@ -3081,6 +3081,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept13-alison",
+    "institutionKey": "alison",
+    "departmentId": "dept-13",
+    "description": "Self-paced courses in legal studies, paralegal skills, and public administration.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "Legal Studies",
+      "Paralegal Basics",
+      "Public Administration"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept14-mit-ocw",
+    "institutionKey": "mit opencourseware",
+    "departmentId": "dept-14",
+    "description": "Open MIT course materials across physics, biology, chemistry, and mathematics.",
+    "learningUrl": "https://ocw.mit.edu/",
+    "subjects": [
+      "Physics",
+      "Biology",
+      "Chemistry",
+      "Mathematics"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
