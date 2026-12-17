@@ -2672,6 +2672,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-goethe-institut",
+    "name": "Goethe-Institut",
+    "officialWebsite": "https://www.goethe.de/",
+    "logo": null,
+    "description": "Official German cultural institute offering German language courses and cultural programs.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
