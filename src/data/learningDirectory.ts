@@ -3700,6 +3700,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept16-openlearn-languages",
+    "institutionKey": "openlearn languages",
+    "departmentId": "dept-16",
+    "description": "Free self-paced language and translation courses on OpenLearn.",
+    "learningUrl": "https://www.open.edu/openlearn/languages",
+    "subjects": [
+      "Modern Languages",
+      "Translation",
+      "Communication"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept16-unesco",
+    "institutionKey": "unesco open learning",
+    "departmentId": "dept-16",
+    "description": "UNESCO resources on multilingualism, indigenous languages, and intercultural dialogue.",
+    "learningUrl": "https://www.unesco.org/",
+    "subjects": [
+      "Multilingualism",
+      "Cultural Heritage",
+      "Intercultural Dialogue"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
