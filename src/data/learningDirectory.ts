@@ -663,6 +663,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept3-moma-learning",
+    "institutionKey": "moma learning",
+    "departmentId": "dept-3",
+    "description": "Educational resources on modern and contemporary art from The Museum of Modern Art.",
+    "learningUrl": "https://www.moma.org/learn/",
+    "subjects": [
+      "Modern Art",
+      "Art History",
+      "Visual Culture",
+      "Design"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept3-tate-learning",
+    "institutionKey": "tate learning",
+    "departmentId": "dept-3",
+    "description": "Art learning guides, creative activities, and art history resources from Tate.",
+    "learningUrl": "https://www.tate.org.uk/learn",
+    "subjects": [
+      "Visual Arts",
+      "Art History",
+      "Drawing & Painting",
+      "Curating"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
