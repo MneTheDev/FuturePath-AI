@@ -1098,6 +1098,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept5-england-football-learning",
+    "institutionKey": "england football learning",
+    "departmentId": "dept-5",
+    "description": "Official FA football coaching, refereeing, and grassroots club development courses.",
+    "learningUrl": "https://learn.englandfootball.com/",
+    "subjects": [
+      "Football Coaching",
+      "Refereeing",
+      "Safeguarding",
+      "Medical"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept5-uefa-academy",
+    "institutionKey": "uefa academy",
+    "departmentId": "dept-5",
+    "description": "UEFA education programs for football management, leadership, and coaching.",
+    "learningUrl": "https://uefaacademy.com/",
+    "subjects": [
+      "Football Management",
+      "Sports Law",
+      "Coaching",
+      "Leadership"
+    ],
+    "learningMode": "Blended",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
