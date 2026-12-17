@@ -1745,6 +1745,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-acca-learning",
+    "name": "ACCA Learning",
+    "officialWebsite": "https://www.accaglobal.com/",
+    "logo": null,
+    "description": "Global professional accountancy body offering accounting, audit, and financial management qualifications.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
