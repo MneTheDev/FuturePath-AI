@@ -1,0 +1,41 @@
+import type { CertificateAvailability, LearningMode, PriceCategory } from '@/types/learning'
+
+export interface LearningInstitution {
+  id: string
+  name: string
+  officialWebsite: string
+  logo: string | null
+  description: string
+  departments: string[]
+  learningMode: LearningMode
+  priceCategory: PriceCategory
+  certificateAvailability: CertificateAvailability
+  beginnerFriendly: boolean | 'Unverified'
+  verified: boolean
+  needsUrlVerification: boolean
+  featured: boolean
+}
+
+export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
+  {
+    "id": "inst-microsoft-learn",
+    "name": "Microsoft Learn",
+    "officialWebsite": "https://learn.microsoft.com/",
+    "logo": null,
+    "description": "Official Microsoft technical training paths, documentation, and hands-on cloud and developer modules.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  }
+]
+
+export const INSTITUTION_BY_KEY = new Map(
+  LEARNING_INSTITUTIONS.map(inst => [inst.name.trim().toLowerCase(), inst])
+)
