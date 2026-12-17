@@ -3662,6 +3662,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept16-alliance-francaise",
+    "institutionKey": "alliance française",
+    "departmentId": "dept-16",
+    "description": "International network promoting French language and francophone cultures.",
+    "learningUrl": "https://www.alliancefr.org/",
+    "subjects": [
+      "French Language",
+      "Francophone Culture",
+      "DELF/DALF"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept16-british-council-english",
+    "institutionKey": "british council learn english",
+    "departmentId": "dept-16",
+    "description": "Free English grammar, vocabulary, listening, and business English resources.",
+    "learningUrl": "https://learnenglish.britishcouncil.org/",
+    "subjects": [
+      "English Grammar",
+      "Business English",
+      "Speaking & Listening"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
