@@ -2621,6 +2621,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept11-un-tourism-academy",
+    "institutionKey": "un tourism online academy",
+    "departmentId": "dept-11",
+    "description": "Official UN Tourism online learning platform for tourism and hospitality professionals.",
+    "learningUrl": "https://www.unwto.org/tourism-online-academy",
+    "subjects": [
+      "Tourism Management",
+      "Digital Tourism",
+      "Hospitality"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept12-nccer",
+    "institutionKey": "nccer",
+    "departmentId": "dept-12",
+    "description": "Standardized construction and maintenance craft training curricula.",
+    "learningUrl": "https://www.nccer.org/",
+    "subjects": [
+      "Carpentry",
+      "Electrical",
+      "Plumbing",
+      "Construction Safety"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
