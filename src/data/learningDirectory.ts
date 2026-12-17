@@ -942,6 +942,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept4-cornell-small-farms",
+    "institutionKey": "cornell small farms program",
+    "departmentId": "dept-4",
+    "description": "Online courses and practical guides for small-scale farmers and agricultural entrepreneurs.",
+    "learningUrl": "https://smallfarms.cornell.edu/",
+    "subjects": [
+      "Small Farm Business",
+      "Soil Health",
+      "Crop Planning",
+      "Livestock"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept4-futurelearn-agriculture",
+    "institutionKey": "futurelearn agriculture",
+    "departmentId": "dept-4",
+    "description": "Online courses on sustainable food production, agriculture, and rural innovation.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Sustainable Agriculture",
+      "Food Systems",
+      "Agri-Tech"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
