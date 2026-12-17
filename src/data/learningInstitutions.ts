@@ -306,6 +306,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-business",
+    "name": "Coursera Business",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "Business, leadership, and entrepreneurship programs from universities and industry partners.",
+    "departments": [
+      "dept-2"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
