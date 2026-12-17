@@ -2843,6 +2843,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-zimbabwe-open-university",
+    "name": "Zimbabwe Open University",
+    "officialWebsite": "https://www.zou.ac.zw/",
+    "logo": null,
+    "description": "Open and distance learning university in Southern Africa offering social sciences and development studies.",
+    "departments": [
+      "dept-17",
+      "dept-20"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
