@@ -323,6 +323,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Youth Empowerment",
       "NGO Management"
     ]
+  },
+  {
+    "id": "dept-18",
+    "number": 18,
+    "slug": "psychology-human-behaviour",
+    "name": "Psychology & Human Behaviour",
+    "shortName": "Psychology",
+    "description": "Cognitive science, mental health awareness, counselling foundations, and behavioral psychology.",
+    "iconName": "Brain",
+    "accentBg": "bg-indigo-50",
+    "accentText": "text-indigo-700",
+    "learningAreas": [
+      "General Psychology",
+      "Mental Health",
+      "Counselling Foundations",
+      "Behavioral Science",
+      "Cognitive Psychology",
+      "Wellbeing"
+    ]
   }
 ]
 
