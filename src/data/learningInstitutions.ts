@@ -289,6 +289,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-business-courses",
+    "name": "Alison Business Courses",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Online business, project management, and entrepreneurship courses.",
+    "departments": [
+      "dept-2"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
