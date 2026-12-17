@@ -2243,6 +2243,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-un-academic-impact",
+    "name": "UN Academic Impact",
+    "officialWebsite": "https://www.un.org/en/academic-impact",
+    "logo": null,
+    "description": "United Nations initiative connecting higher education institutions with global public service goals.",
+    "departments": [
+      "dept-13"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
