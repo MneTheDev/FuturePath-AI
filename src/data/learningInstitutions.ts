@@ -2468,6 +2468,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-science",
+    "name": "Alison Science",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Self-paced introductory courses in biology, chemistry, physics, and statistics.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
