@@ -2429,6 +2429,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept11-typsy",
+    "institutionKey": "typsy",
+    "departmentId": "dept-11",
+    "description": "Bite-sized video training platform for hospitality, hotel, and food service professionals.",
+    "learningUrl": "https://www.typsy.com/",
+    "subjects": [
+      "Hospitality Service",
+      "Culinary Skills",
+      "Beverage Service",
+      "Hotel Operations"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  },
+  {
+    "id": "dept11-ehl",
+    "institutionKey": "ehl",
+    "departmentId": "dept-11",
+    "description": "Swiss hospitality management school offering hospitality and luxury business programs.",
+    "learningUrl": "https://www.ehl.edu/",
+    "subjects": [
+      "Hospitality Management",
+      "Hotel Administration",
+      "Customer Experience"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
