@@ -1806,6 +1806,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept8-coursera-environment",
+    "institutionKey": "coursera environment",
+    "departmentId": "dept-8",
+    "description": "University courses on sustainability, renewable energy, and environmental management.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Sustainability",
+      "Renewable Energy",
+      "Environmental Science"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept8-edx-environment",
+    "institutionKey": "edx environment",
+    "departmentId": "dept-8",
+    "description": "Online courses on environmental policy, clean energy, and sustainable development.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Clean Energy",
+      "Environmental Policy",
+      "Water Management"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
