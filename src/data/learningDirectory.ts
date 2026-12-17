@@ -2851,6 +2851,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept12-unido",
+    "institutionKey": "unido",
+    "departmentId": "dept-12",
+    "description": "UNIDO Knowledge Hub supporting vocational skills and sustainable industrial trades.",
+    "learningUrl": "https://hub.unido.org/",
+    "subjects": [
+      "TVET",
+      "Green Construction",
+      "Industrial Skills"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept13-coursera-law",
+    "institutionKey": "coursera law",
+    "departmentId": "dept-13",
+    "description": "University courses in constitutional law, international law, and public policy.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "International Law",
+      "Public Policy",
+      "Contract Law"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
