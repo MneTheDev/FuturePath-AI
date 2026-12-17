@@ -906,6 +906,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-world-athletics",
+    "name": "World Athletics",
+    "officialWebsite": "https://worldathletics.org/",
+    "logo": null,
+    "description": "Global governing body for track and field athletics, coaching, and officiating resources.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
