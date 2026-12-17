@@ -183,6 +183,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept1-edx",
+    "institutionKey": "edx",
+    "departmentId": "dept-1",
+    "description": "Online computer science, programming, and IT courses from global universities and tech leaders.",
+    "learningUrl": "https://www.edx.org/learn",
+    "subjects": [
+      "Computer Science",
+      "Programming",
+      "Cybersecurity",
+      "Cloud"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept1-alison",
+    "institutionKey": "alison",
+    "departmentId": "dept-1",
+    "description": "Self-paced online IT, software, and digital literacy courses across multiple skill levels.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "IT Networking",
+      "Web Design",
+      "Software Testing",
+      "Digital Literacy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
