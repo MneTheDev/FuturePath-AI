@@ -152,6 +152,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Ecology",
       "Water & Land Stewardship"
     ]
+  },
+  {
+    "id": "dept-9",
+    "number": 9,
+    "slug": "engineering-manufacturing",
+    "name": "Engineering & Manufacturing",
+    "shortName": "Engineering",
+    "description": "CAD design, industrial automation, mechanical and electrical engineering, and modern manufacturing systems.",
+    "iconName": "Cog",
+    "accentBg": "bg-slate-100",
+    "accentText": "text-slate-700",
+    "learningAreas": [
+      "CAD & 3D Modeling",
+      "Industrial Automation",
+      "Mechanical Engineering",
+      "Electrical Systems",
+      "Manufacturing",
+      "Technical Trades"
+    ]
   }
 ]
 
