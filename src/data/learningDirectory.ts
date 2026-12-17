@@ -2813,6 +2813,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept12-build-uk",
+    "institutionKey": "build uk",
+    "departmentId": "dept-12",
+    "description": "UK construction industry organization providing sector standards and careers information.",
+    "learningUrl": "https://www.builduk.org/",
+    "subjects": [
+      "Construction Industry",
+      "Safety Standards",
+      "Careers in Construction"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept12-worldskills",
+    "institutionKey": "worldskills",
+    "departmentId": "dept-12",
+    "description": "Global organization promoting vocational education, skilled trades, and occupational standards.",
+    "learningUrl": "https://worldskills.org/",
+    "subjects": [
+      "Skilled Trades",
+      "Vocational Excellence",
+      "Occupational Standards"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
