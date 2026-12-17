@@ -2774,6 +2774,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-languages",
+    "name": "FutureLearn Languages",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Online language and culture courses from international universities.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
