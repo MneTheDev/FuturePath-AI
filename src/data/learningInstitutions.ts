@@ -411,6 +411,26 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-mit-opencourseware",
+    "name": "MIT OpenCourseWare",
+    "officialWebsite": "https://ocw.mit.edu/",
+    "logo": null,
+    "description": "Open MIT Sloan management, entrepreneurship, and economics course materials.",
+    "departments": [
+      "dept-2",
+      "dept-9",
+      "dept-14",
+      "dept-20"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
