@@ -69,6 +69,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-aws-skill-builder",
+    "name": "AWS Skill Builder",
+    "officialWebsite": "https://skillbuilder.aws/",
+    "logo": null,
+    "description": "Amazon Web Services digital learning center for cloud computing roles and exam preparation.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
