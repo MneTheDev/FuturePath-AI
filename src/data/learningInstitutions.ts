@@ -2000,6 +2000,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-worldchefs-academy",
+    "name": "Worldchefs Academy",
+    "officialWebsite": "https://worldchefsacademy.com/",
+    "logo": null,
+    "description": "Free foundational culinary training app and online curriculum from Worldchefs.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
