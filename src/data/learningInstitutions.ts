@@ -2434,6 +2434,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-science",
+    "name": "edX Science",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online university courses in life sciences, physics, and data analysis.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
