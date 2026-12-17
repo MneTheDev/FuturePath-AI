@@ -2260,6 +2260,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-un-human-rights-ohchr",
+    "name": "UN Human Rights / OHCHR",
+    "officialWebsite": "https://www.ohchr.org/",
+    "logo": null,
+    "description": "Office of the High Commissioner for Human Rights resources and international frameworks.",
+    "departments": [
+      "dept-13"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
