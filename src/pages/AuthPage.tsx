@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useForm } from 'react-hook-form'
 import { Eye, EyeOff } from 'lucide-react'
 import { useAuth } from '@/hooks/useAuth'
 import { IMAGES } from '@/lib/images'
+import { Footer } from '@/components/layout/Footer'
 import toast from 'react-hot-toast'
 
 type Mode = 'login' | 'register' | 'forgot'
@@ -14,9 +15,11 @@ export function AuthPage() {
   const { signIn, signUp, resetPassword, loading } = useAuth()
   const navigate = useNavigate()
 
-  const { register, handleSubmit, watch, formState: { errors }, reset } = useForm<{
-    full_name: string; email: string; phone: string; password: string; confirm: string
-  }>()
+  const { register, handleSubmit, formState: { errors }, reset } = useForm<{
+    full_name: string; email: string; phone: string; password: string; confirm: string; acceptTerms: boolean
+  }>({
+    defaultValues: { acceptTerms: false },
+  })
 
   const onSubmit = async (data: any) => {
     try {
@@ -58,55 +61,95 @@ export function AuthPage() {
           </h2>
           <p className="text-sm text-[--on-surf-v] mb-5">
             {mode === 'login' ? 'Sign in to continue your career journey'
-              : mode === 'register' ? 'Join thousands of Emaswati youth building their futures'
+              : mode === 'register' ? 'Create a free account to explore careers, build your CV, and discover learning opportunities.'
               : 'Enter your email to receive a reset link'}
           </p>
 
-          <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
+          <form onSubmit={handleSubmit(onSubmit)} className="space-y-4" noValidate>
             {mode === 'register' && (
               <div>
-                <label className="label">Full Name *</label>
-                <input className="input" placeholder="e.g. Sibusiso Dlamini"
+                <label htmlFor="auth-full-name" className="label">Full Name *</label>
+                <input id="auth-full-name" className="input" placeholder="e.g. Sibusiso Dlamini"
+                  aria-invalid={Boolean(errors.full_name)}
+                  aria-describedby={errors.full_name ? 'auth-full-name-error' : undefined}
                   {...register('full_name', { required: 'Full name is required' })} />
-                {errors.full_name && <p className="text-red-500 text-xs mt-1">{errors.full_name.message}</p>}
+                {errors.full_name && <p id="auth-full-name-error" role="alert" className="text-red-700 text-xs mt-1">{errors.full_name.message}</p>}
               </div>
             )}
 
             <div>
-              <label className="label">Email Address *</label>
-              <input className="input" type="email" placeholder="you@email.com"
+              <label htmlFor="auth-email" className="label">Email Address *</label>
+              <input id="auth-email" className="input" type="email" placeholder="you@email.com"
+                aria-invalid={Boolean(errors.email)}
+                aria-describedby={errors.email ? 'auth-email-error' : undefined}
                 {...register('email', { required: 'Email is required', pattern: { value: /\S+@\S+\.\S+/, message: 'Invalid email' } })} />
-              {errors.email && <p className="text-red-500 text-xs mt-1">{errors.email.message}</p>}
+              {errors.email && <p id="auth-email-error" role="alert" className="text-red-700 text-xs mt-1">{errors.email.message}</p>}
             </div>
 
             {mode === 'register' && (
               <div>
-                <label className="label">Phone Number</label>
-                <input className="input" placeholder="+268 7xxx xxxx"
+                <label htmlFor="auth-phone" className="label">Phone Number (Optional)</label>
+                <input id="auth-phone" className="input" placeholder="+268 7xxx xxxx"
                   {...register('phone')} />
               </div>
             )}
 
             {mode !== 'forgot' && (
               <div>
-                <label className="label">Password *</label>
+                <label htmlFor="auth-password" className="label">Password *</label>
                 <div className="relative">
-                  <input className="input pr-10" type={showPass ? 'text' : 'password'} placeholder="••••••••"
+                  <input id="auth-password" className="input pr-10" type={showPass ? 'text' : 'password'} placeholder="••••••••"
+                    aria-invalid={Boolean(errors.password)}
+                    aria-describedby={errors.password ? 'auth-password-error' : undefined}
                     {...register('password', { required: 'Password is required', minLength: { value: 6, message: 'Min 6 characters' } })} />
-                  <button type="button" className="absolute right-3 top-1/2 -translate-y-1/2 text-[--outline]" onClick={() => setShowPass(!showPass)}>
-                    {showPass ? <EyeOff size={16} /> : <Eye size={16} />}
+                  <button
+                    type="button"
+                    aria-label={showPass ? 'Hide password' : 'Show password'}
+                    className="absolute right-3 top-1/2 -translate-y-1/2 text-[--outline] bg-transparent border-none cursor-pointer"
+                    onClick={() => setShowPass(!showPass)}
+                  >
+                    {showPass ? <EyeOff size={16} aria-hidden="true" /> : <Eye size={16} aria-hidden="true" />}
                   </button>
                 </div>
-                {errors.password && <p className="text-red-500 text-xs mt-1">{errors.password.message}</p>}
+                {errors.password && <p id="auth-password-error" role="alert" className="text-red-700 text-xs mt-1">{errors.password.message}</p>}
               </div>
             )}
 
             {mode === 'register' && (
-              <div>
-                <label className="label">Confirm Password *</label>
-                <input className="input" type="password" placeholder="••••••••"
-                  {...register('confirm', { required: 'Please confirm password' })} />
-              </div>
+              <>
+                <div>
+                  <label htmlFor="auth-confirm" className="label">Confirm Password *</label>
+                  <input id="auth-confirm" className="input" type="password" placeholder="••••••••"
+                    aria-invalid={Boolean(errors.confirm)}
+                    aria-describedby={errors.confirm ? 'auth-confirm-error' : undefined}
+                    {...register('confirm', { required: 'Please confirm password' })} />
+                  {errors.confirm && <p id="auth-confirm-error" role="alert" className="text-red-700 text-xs mt-1">{errors.confirm.message}</p>}
+                </div>
+
+                <div>
+                  <label className="flex items-start gap-2.5 cursor-pointer">
+                    <input
+                      type="checkbox"
+                      className="mt-0.5 w-4 h-4 accent-[--primary] cursor-pointer flex-shrink-0"
+                      aria-invalid={Boolean(errors.acceptTerms)}
+                      aria-describedby={errors.acceptTerms ? 'auth-terms-error' : undefined}
+                      {...register('acceptTerms', { required: 'Please accept the Terms and Privacy Policy to register' })}
+                    />
+                    <span className="text-xs text-[--on-surf-v] leading-relaxed">
+                      I agree to the{' '}
+                      <Link to="/terms-and-conditions" className="text-[--primary] font-semibold underline">
+                        Terms &amp; Conditions
+                      </Link>{' '}
+                      and acknowledge the{' '}
+                      <Link to="/privacy-policy" className="text-[--primary] font-semibold underline">
+                        Privacy Policy
+                      </Link>
+                      . *
+                    </span>
+                  </label>
+                  {errors.acceptTerms && <p id="auth-terms-error" role="alert" className="text-red-700 text-xs mt-1">{errors.acceptTerms.message}</p>}
+                </div>
+              </>
             )}
 
             <button type="submit" className="btn btn-primary btn-full" disabled={loading}>
@@ -132,6 +175,7 @@ export function AuthPage() {
           </div>
         </div>
       </div>
+      <Footer />
     </div>
   )
 }
