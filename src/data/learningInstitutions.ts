@@ -1932,6 +1932,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-typsy",
+    "name": "Typsy",
+    "officialWebsite": "https://www.typsy.com/",
+    "logo": null,
+    "description": "Bite-sized video training platform for hospitality, hotel, and food service professionals.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
