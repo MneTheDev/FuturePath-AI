@@ -285,6 +285,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Content Strategy",
       "Public Relations"
     ]
+  },
+  {
+    "id": "dept-16",
+    "number": 16,
+    "slug": "languages-culture-communication",
+    "name": "Languages, Culture & Communication",
+    "shortName": "Languages",
+    "description": "Global language learning, English fluency, cultural exchange, and multilingual communication skills.",
+    "iconName": "Languages",
+    "accentBg": "bg-pink-50",
+    "accentText": "text-pink-700",
+    "learningAreas": [
+      "English Language",
+      "French",
+      "German",
+      "Spanish",
+      "Intercultural Communication",
+      "Applied Linguistics"
+    ]
   }
 ]
 
