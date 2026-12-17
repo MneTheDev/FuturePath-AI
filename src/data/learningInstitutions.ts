@@ -161,6 +161,29 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-edx",
+    "name": "edX",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online computer science, programming, and IT courses from global universities and tech leaders.",
+    "departments": [
+      "dept-1",
+      "dept-5",
+      "dept-11",
+      "dept-12",
+      "dept-15",
+      "dept-17",
+      "dept-20"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
