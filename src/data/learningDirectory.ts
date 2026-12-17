@@ -4427,6 +4427,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept19-canva-design-school",
+    "institutionKey": "canva design school",
+    "departmentId": "dept-19",
+    "description": "Free visual branding and lookbook design tutorials for fashion and beauty entrepreneurs.",
+    "learningUrl": "https://www.canva.com/designschool/",
+    "subjects": [
+      "Brand Identity",
+      "Lookbook Design",
+      "Social Media Visuals"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept19-lutsha-institute",
+    "institutionKey": "lutsha institute",
+    "departmentId": "dept-19",
+    "description": "Vocational training institute supporting practical craft and creative enterprise skills.",
+    "learningUrl": "https://lutshainstitute.org/",
+    "subjects": [
+      "Vocational Craft",
+      "Beauty & Wellness",
+      "Small Business"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
