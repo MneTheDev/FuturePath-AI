@@ -1413,6 +1413,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept6-hms",
+    "institutionKey": "harvard medical school",
+    "departmentId": "dept-6",
+    "description": "Harvard Medical School HMX online medical science courses for learners and professionals.",
+    "learningUrl": "https://learn.hms.harvard.edu/",
+    "subjects": [
+      "Genetics",
+      "Immunology",
+      "Pharmacology",
+      "Physiology"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept6-jhu",
+    "institutionKey": "johns hopkins university",
+    "departmentId": "dept-6",
+    "description": "Johns Hopkins public health, epidemiology, and medical data science courses on Coursera.",
+    "learningUrl": "https://www.coursera.org/johns-hopkins",
+    "subjects": [
+      "Epidemiology",
+      "Public Health",
+      "Biostatistics",
+      "Health Informatics"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
