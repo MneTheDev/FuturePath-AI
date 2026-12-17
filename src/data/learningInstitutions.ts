@@ -137,6 +137,30 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera",
+    "name": "Coursera",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University and industry technology courses, specializations, and professional certificates.",
+    "departments": [
+      "dept-1",
+      "dept-5",
+      "dept-11",
+      "dept-12",
+      "dept-15",
+      "dept-17",
+      "dept-19",
+      "dept-20"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
