@@ -2706,6 +2706,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-alliance-fran-aise",
+    "name": "Alliance Française",
+    "officialWebsite": "https://www.alliancefr.org/",
+    "logo": null,
+    "description": "International network promoting French language and francophone cultures.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
