@@ -3117,6 +3117,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-unctad",
+    "name": "UNCTAD",
+    "officialWebsite": "https://unctad.org/",
+    "logo": null,
+    "description": "UN Trade and Development resources on maritime transport, trade logistics, and customs.",
+    "departments": [
+      "dept-20"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
