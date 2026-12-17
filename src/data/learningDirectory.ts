@@ -303,6 +303,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept2-saylor-academy",
+    "institutionKey": "saylor academy",
+    "departmentId": "dept-2",
+    "description": "Open, self-paced college-level courses in business administration, management, and economics.",
+    "learningUrl": "https://www.saylor.org/",
+    "subjects": [
+      "Business Administration",
+      "Management",
+      "Marketing",
+      "Business Law"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept2-alison-business",
+    "institutionKey": "alison business courses",
+    "departmentId": "dept-2",
+    "description": "Online business, project management, and entrepreneurship courses.",
+    "learningUrl": "https://alison.com/courses/business",
+    "subjects": [
+      "Project Management",
+      "Entrepreneurship",
+      "Human Resources",
+      "Sales"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
