@@ -1983,6 +1983,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-ahlei",
+    "name": "AHLEI",
+    "officialWebsite": "https://ahlei.org/",
+    "logo": null,
+    "description": "American Hotel & Lodging Educational Institute hospitality training and certifications.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
