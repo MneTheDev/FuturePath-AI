@@ -2274,6 +2274,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept10-edx-finance",
+    "institutionKey": "edx finance",
+    "departmentId": "dept-10",
+    "description": "Online finance, fintech, and economics programs from top business schools.",
+    "learningUrl": "https://www.edx.org/learn/finance",
+    "subjects": [
+      "FinTech",
+      "Corporate Finance",
+      "Accounting",
+      "Economics"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept10-alison-finance",
+    "institutionKey": "alison finance",
+    "departmentId": "dept-10",
+    "description": "Self-paced courses in bookkeeping, financial accounting, and personal finance.",
+    "learningUrl": "https://alison.com/courses/finance",
+    "subjects": [
+      "Bookkeeping",
+      "Accounting",
+      "Financial Literacy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
