@@ -3506,6 +3506,43 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept15-unesco",
+    "institutionKey": "unesco open learning",
+    "departmentId": "dept-15",
+    "description": "UNESCO educational materials on media and information literacy.",
+    "learningUrl": "https://www.unesco.org/",
+    "subjects": [
+      "Media Literacy",
+      "Freedom of Expression"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept15-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-15",
+    "description": "Online courses in digital media, journalism, and corporate communications.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Journalism",
+      "Digital Storytelling",
+      "Communication"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
