@@ -3817,6 +3817,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept17-sacap",
+    "institutionKey": "sacap",
+    "departmentId": "dept-17",
+    "description": "South African College of Applied Psychology offering applied social science and counselling programs.",
+    "learningUrl": "https://www.sacap.edu.za/",
+    "subjects": [
+      "Social Work",
+      "Applied Psychology",
+      "Community Leadership"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept17-zimbabwe-open-university",
+    "institutionKey": "zimbabwe open university",
+    "departmentId": "dept-17",
+    "description": "Open and distance learning university in Southern Africa offering social sciences and development studies.",
+    "learningUrl": "https://www.zou.ac.zw/",
+    "subjects": [
+      "Social Work",
+      "Development Studies",
+      "Community Health"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
