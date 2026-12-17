@@ -543,6 +543,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept3-adobe-learn",
+    "institutionKey": "adobe learn",
+    "departmentId": "dept-3",
+    "description": "Official Adobe tutorials for Photoshop, Illustrator, Premiere Pro, and creative workflows.",
+    "learningUrl": "https://www.adobe.com/learn.html",
+    "subjects": [
+      "Graphic Design",
+      "Video Editing",
+      "Illustration",
+      "UI/UX"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept3-domestika",
+    "institutionKey": "domestika",
+    "departmentId": "dept-3",
+    "description": "Creative community and online courses led by illustrators, designers, and makers.",
+    "learningUrl": "https://www.domestika.org/",
+    "subjects": [
+      "Illustration",
+      "Photography",
+      "Graphic Design",
+      "Craft"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
