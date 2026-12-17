@@ -383,6 +383,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept2-harvard-online",
+    "institutionKey": "harvard online",
+    "departmentId": "dept-2",
+    "description": "Harvard University online courses spanning business, leadership, and public policy.",
+    "learningUrl": "https://pll.harvard.edu/",
+    "subjects": [
+      "Leadership",
+      "Entrepreneurship",
+      "Strategy",
+      "Negotiation"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept2-hubspot-academy",
+    "institutionKey": "hubspot academy",
+    "departmentId": "dept-2",
+    "description": "Free digital marketing, inbound sales, customer service, and CRM training.",
+    "learningUrl": "https://academy.hubspot.com/",
+    "subjects": [
+      "Digital Marketing",
+      "Inbound Sales",
+      "Content Marketing",
+      "CRM"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
