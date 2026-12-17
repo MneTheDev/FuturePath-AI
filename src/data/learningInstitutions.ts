@@ -1008,6 +1008,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-openlearning",
+    "name": "OpenLearning",
+    "officialWebsite": "https://www.openlearning.com/",
+    "logo": null,
+    "description": "Social online learning platform hosting community and institutional courses.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
