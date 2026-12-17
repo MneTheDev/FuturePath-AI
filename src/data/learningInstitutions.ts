@@ -2553,6 +2553,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-bbc-academy",
+    "name": "BBC Academy",
+    "officialWebsite": "https://www.bbc.co.uk/academy",
+    "logo": null,
+    "description": "BBC editorial guides, broadcast journalism skills, and production training resources.",
+    "departments": [
+      "dept-15"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
