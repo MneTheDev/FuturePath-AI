@@ -743,6 +743,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept3-futurelearn-creative-arts",
+    "institutionKey": "futurelearn creative arts",
+    "departmentId": "dept-3",
+    "description": "Creative arts, media, and design courses from international universities and cultural institutions.",
+    "learningUrl": "https://www.futurelearn.com/subjects/creative-arts-and-media-courses",
+    "subjects": [
+      "Creative Media",
+      "Filmmaking",
+      "Design",
+      "Cultural Heritage"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept4-fao-elearning",
+    "institutionKey": "fao elearning academy",
+    "departmentId": "dept-4",
+    "description": "Free multilingual e-learning courses from the UN Food and Agriculture Organization.",
+    "learningUrl": "https://elearning.fao.org/",
+    "subjects": [
+      "Food Security",
+      "Sustainable Agriculture",
+      "Agribusiness",
+      "Nutrition"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
