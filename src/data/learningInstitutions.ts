@@ -3151,6 +3151,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-cilt-international",
+    "name": "CILT International",
+    "officialWebsite": "https://ciltinternational.org/",
+    "logo": null,
+    "description": "Chartered Institute of Logistics and Transport qualifications and short courses.",
+    "departments": [
+      "dept-20"
+    ],
+    "learningMode": "Blended",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
