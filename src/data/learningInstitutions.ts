@@ -1248,6 +1248,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-unesco-education",
+    "name": "UNESCO Education",
+    "officialWebsite": "https://www.unesco.org/",
+    "logo": null,
+    "description": "Global education policy, teacher capacity, and open educational resources from UNESCO.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
