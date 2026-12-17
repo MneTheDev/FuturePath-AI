@@ -6,6 +6,7 @@ import type {
 } from '@/types/learning'
 import { DEPARTMENT_BY_ID, LEARNING_DEPARTMENTS } from './learningDepartments'
 import { INSTITUTION_BY_KEY } from './learningInstitutions'
+import { getProviderLogo } from './providerLogos'
 
 interface DirectoryEntry {
   id: string
@@ -4718,6 +4719,7 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
 export const LEARNING_PROVIDERS: LearningProvider[] = DIRECTORY_ENTRIES.map(entry => {
   const dept = DEPARTMENT_BY_ID.get(entry.departmentId)
   const inst = INSTITUTION_BY_KEY.get(entry.institutionKey)
+  const providerLogo = getProviderLogo(entry.institutionKey)
   return {
     id: entry.id,
     name: inst?.name ?? entry.institutionKey,
@@ -4726,7 +4728,7 @@ export const LEARNING_PROVIDERS: LearningProvider[] = DIRECTORY_ENTRIES.map(entr
     description: entry.description,
     officialWebsite: inst?.officialWebsite ?? entry.learningUrl,
     learningUrl: entry.learningUrl,
-    logo: inst?.logo ?? null,
+    logo: providerLogo?.logoUrl ?? null,
     subjects: entry.subjects,
     learningMode: entry.learningMode,
     priceCategory: entry.priceCategory,
