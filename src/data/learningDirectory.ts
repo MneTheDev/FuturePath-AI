@@ -3043,6 +3043,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept13-unesco",
+    "institutionKey": "unesco open learning",
+    "departmentId": "dept-13",
+    "description": "UNESCO resources on civic education, rule of law, and global citizenship.",
+    "learningUrl": "https://www.unesco.org/",
+    "subjects": [
+      "Global Citizenship",
+      "Civic Education",
+      "Public Policy"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept13-futurelearn-law",
+    "institutionKey": "futurelearn law",
+    "departmentId": "dept-13",
+    "description": "Online courses in criminal justice, legal systems, and human rights.",
+    "learningUrl": "https://www.futurelearn.com/subjects/law-courses",
+    "subjects": [
+      "Criminal Justice",
+      "Legal Studies",
+      "Human Rights"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
