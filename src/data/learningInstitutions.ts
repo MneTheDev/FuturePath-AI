@@ -2808,6 +2808,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-sweep-academy",
+    "name": "SWEEP Academy",
+    "officialWebsite": "https://sweep.academy/",
+    "logo": null,
+    "description": "Learning platform focused on social work, youth empowerment, and community programs.",
+    "departments": [
+      "dept-17"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
