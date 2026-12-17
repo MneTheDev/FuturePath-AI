@@ -60,8 +60,9 @@ export function HomePage() {
             <div className="progress-fill" style={{ width: `${courseProgress}%` }} />
           </div>
           <div className="flex gap-2 mt-3">
-            <button className="btn btn-primary btn-sm" onClick={() => navigate('/learn')}>Resume Module 4</button>
-            <button className="btn btn-outline btn-sm" onClick={() => navigate('/learn')}>View Syllabus</button>
+            <button type="button" className="btn btn-primary btn-sm" onClick={() => navigate('/learn')}>
+              Explore Learning Directory
+            </button>
           </div>
         </div>
       )}
@@ -84,10 +85,20 @@ export function HomePage() {
       {/* Verification status */}
       <div className="card card-amber mb-5">
         <div className="flex items-center gap-2 mb-1">
-          <ShieldCheck size={16} className="text-amber-700" />
-          <span className="text-xs font-bold text-amber-800 tracking-wide uppercase">Verification Status</span>
+          <ShieldCheck size={16} className="text-amber-700" aria-hidden="true" />
+          <span className="text-xs font-bold text-amber-800 tracking-wide uppercase">Verification Portal</span>
         </div>
-        <p className="text-sm text-amber-900">Your qualifications are 80% verified by FuturePath Eswatini.</p>
+        <p className="text-sm text-amber-900">
+          View or verify FuturePath certificates in the{' '}
+          <button
+            type="button"
+            onClick={() => navigate('/verify')}
+            className="underline font-semibold text-amber-950 bg-transparent border-none p-0 cursor-pointer font-sans"
+          >
+            Verification section
+          </button>
+          .
+        </p>
       </div>
 
       {/* Recommended jobs */}
@@ -120,12 +131,12 @@ export function HomePage() {
       </div>
 
       {/* Career path timeline */}
-      <h2 className="text-base font-bold text-[--primary] mb-3">Your Path to Senior Level</h2>
+      <h2 className="text-base font-bold text-[--primary] mb-3">Suggested Career Milestones</h2>
       <div className="mb-5">
         {[
-          { dot: 'done', label: 'Degree Verified', sub: 'Confirmed by UNESWA Registry' },
-          { dot: 'active', label: 'Current: Digital Marketing Certificate', sub: '75% complete · Expected end of month' },
-          { dot: 'future', label: 'Next: Management Foundations', sub: 'Unlocks after current course' },
+          { dot: 'done', label: 'Build Your Profile & CV', sub: 'Create an ATS-ready CV in the CV Builder' },
+          { dot: 'active', label: 'Explore External Learning Providers', sub: 'Browse 20 career departments in the Learning Directory' },
+          { dot: 'future', label: 'Apply & Prepare for Interviews', sub: 'Use Opportunities and Interview Prep tools' },
         ].map((item, i) => (
           <div key={i} className="flex items-start gap-3 pb-4 relative">
             {i < 2 && <div className="absolute left-[17px] top-9 w-0.5 h-full bg-[--outline-v]" />}

@@ -291,18 +291,15 @@ function ScholarshipsAdmin() {
 function AnalyticsAdmin() {
   return (
     <div>
-      <h2 className="font-bold text-base mb-4">AI Analytics</h2>
+      <h2 className="font-bold text-base mb-1">AI Analytics (Sample Preview)</h2>
+      <p className="text-xs text-[--on-surf-v] mb-4">
+        Placeholder demo figures only — no third-party behavioural tracking is active on the platform.
+      </p>
       <div className="grid grid-cols-2 gap-3 mb-5">
-        <StatCard icon={<BarChart3 size={20} />} label="AI Conversations" value={312} color="bg-violet-50 text-violet-700" />
-        <StatCard icon={<Award size={20} />} label="Most Requested Career" value="Software Engineer" color="bg-sky-50 text-sky-700" />
-        <StatCard icon={<Zap size={20} />} label="Top Skill" value="Data Analysis" color="bg-emerald-50 text-emerald-700" />
-        <StatCard icon={<Briefcase size={20} />} label="Popular Opportunity" value="Data Analyst Internship" color="bg-amber-50 text-amber-700" />
-      </div>
-      <div className="card">
-        <h3 className="font-bold text-sm mb-3">Engagement Metrics</h3>
-        <div className="text-sm mb-2">Average session length: 9m 24s</div>
-        <div className="text-sm mb-2">Career comparison requests: 84</div>
-        <div className="text-sm">What-if scenario views: 53</div>
+        <StatCard icon={<BarChart3 size={20} />} label="Sample AI Conversations" value="—" color="bg-violet-50 text-violet-700" />
+        <StatCard icon={<Award size={20} />} label="Example Career Track" value="Software Engineer" color="bg-sky-50 text-sky-700" />
+        <StatCard icon={<Zap size={20} />} label="Example Skill" value="Data Analysis" color="bg-emerald-50 text-emerald-700" />
+        <StatCard icon={<Briefcase size={20} />} label="Example Opportunity" value="Data Analyst Internship" color="bg-amber-50 text-amber-700" />
       </div>
     </div>
   )
