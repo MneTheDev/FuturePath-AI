@@ -2889,6 +2889,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept13-edx-law",
+    "institutionKey": "edx law",
+    "departmentId": "dept-13",
+    "description": "Online courses in human rights, contract law, and government.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Human Rights",
+      "Governance",
+      "Legal Studies"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept13-openlearn-law",
+    "institutionKey": "openlearn law",
+    "departmentId": "dept-13",
+    "description": "Free courses in law, politics, society, and justice from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/society-politics-law",
+    "subjects": [
+      "Legal Systems",
+      "Human Rights",
+      "Politics",
+      "Public Service"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
