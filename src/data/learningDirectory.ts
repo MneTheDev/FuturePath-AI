@@ -343,6 +343,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept2-coursera-business",
+    "institutionKey": "coursera business",
+    "departmentId": "dept-2",
+    "description": "Business, leadership, and entrepreneurship programs from universities and industry partners.",
+    "learningUrl": "https://www.coursera.org/browse/business",
+    "subjects": [
+      "Business Strategy",
+      "Leadership",
+      "Marketing",
+      "Entrepreneurship"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept2-edx-business",
+    "institutionKey": "edx business",
+    "departmentId": "dept-2",
+    "description": "University-backed courses in business administration, management, and organizational strategy.",
+    "learningUrl": "https://www.edx.org/learn/business",
+    "subjects": [
+      "Management",
+      "Strategy",
+      "Innovation",
+      "Supply Chain"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
