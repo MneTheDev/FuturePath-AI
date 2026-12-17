@@ -423,6 +423,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept2-google-skillshop",
+    "institutionKey": "google skillshop",
+    "departmentId": "dept-2",
+    "description": "Official Google training for digital marketing, Google Ads, and Google Analytics.",
+    "learningUrl": "https://skillshop.withgoogle.com/",
+    "subjects": [
+      "Google Ads",
+      "Google Analytics",
+      "Digital Marketing",
+      "E-commerce"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept2-hp-life",
+    "institutionKey": "hp life",
+    "departmentId": "dept-2",
+    "description": "Free business and IT skills training for entrepreneurs and small business owners.",
+    "learningUrl": "https://www.life-global.org/",
+    "subjects": [
+      "Starting a Business",
+      "Marketing",
+      "Finance Basics",
+      "Operations"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
