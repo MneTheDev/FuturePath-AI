@@ -2570,6 +2570,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-google-news-initiative-training",
+    "name": "Google News Initiative Training",
+    "officialWebsite": "https://newsinitiative.withgoogle.com/",
+    "logo": null,
+    "description": "Free digital journalism tools, verification, and data reporting lessons from Google.",
+    "departments": [
+      "dept-15"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
