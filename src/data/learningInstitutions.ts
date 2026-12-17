@@ -2366,6 +2366,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-nasa-learning-resources",
+    "name": "NASA Learning Resources",
+    "officialWebsite": "https://www.nasa.gov/",
+    "logo": null,
+    "description": "STEM educational resources, space science activities, and earth observation materials from NASA.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
