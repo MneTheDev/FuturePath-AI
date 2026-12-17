@@ -889,6 +889,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-fifa-training-centre",
+    "name": "FIFA Training Centre",
+    "officialWebsite": "https://www.fifatrainingcentre.com/",
+    "logo": null,
+    "description": "Official FIFA technical, coaching, and tactical football education resources.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
