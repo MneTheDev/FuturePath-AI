@@ -1,6 +1,8 @@
 import { Award, CheckCircle2, ExternalLink, Globe, Sparkles, AlertCircle } from 'lucide-react'
 import { clsx } from 'clsx'
+import { useState } from 'react'
 import type { LearningProvider } from '@/types/learning'
+import { getProviderLogo, FALLBACK_LOGO } from '@/data/providerLogos'
 
 interface ProviderCardProps {
   provider: LearningProvider
@@ -13,6 +15,25 @@ function getInitials(name: string): string {
   const words = name.replace(/[^a-zA-Z0-9\s]/g, '').trim().split(/\s+/)
   if (words.length === 1) return words[0].slice(0, 2).toUpperCase()
   return (words[0][0] + words[1][0]).toUpperCase()
+}
+
+function getLogoData(provider: LearningProvider) {
+  const logoInfo = getProviderLogo(provider.name.toLowerCase().trim())
+  if (logoInfo) {
+    return {
+      src: logoInfo.logoUrl,
+      alt: logoInfo.altText,
+      fallbackSrc: FALLBACK_LOGO,
+    }
+  }
+  if (provider.logo) {
+    return {
+      src: provider.logo,
+      alt: `${provider.name} logo`,
+      fallbackSrc: FALLBACK_LOGO,
+    }
+  }
+  return null
 }
 
 export function ProviderCard({
@@ -28,16 +49,42 @@ export function ProviderCard({
     (provider.certificateAvailability === 'Yes' || provider.certificateAvailability === 'Optional / Paid')
   const isVerifiedBeginner = provider.verified && provider.beginnerFriendly === true
 
+  const [logoState, setLogoState] = useState<'loading' | 'success' | 'error'>('loading')
+  const logoData = getLogoData(provider)
+
   return (
     <article className="bg-white border border-[--outline-v] rounded-2xl p-4 hover:border-[--primary] transition-colors">
       {/* Header row */}
       <div className="flex items-start gap-3 mb-2.5">
         <div
-          className="w-11 h-11 rounded-xl bg-[--surf-cont] text-[--primary] font-bold text-sm flex items-center justify-center flex-shrink-0 border border-[--outline-v]/40"
+          className="w-11 h-11 rounded-xl bg-[--surf-cont] text-[--primary] font-bold text-sm flex items-center justify-center flex-shrink-0 border border-[--outline-v]/40 relative overflow-hidden"
           aria-hidden="true"
         >
-          {provider.logo ? (
-            <img src={provider.logo} alt={provider.name} className="w-full h-full object-contain rounded-xl" />
+          {logoData ? (
+            <>
+              <img
+                src={logoData.src}
+                alt={logoData.alt}
+                className={clsx(
+                  'w-full h-full object-contain rounded-xl transition-opacity',
+                  logoState === 'success' ? 'opacity-100' : 'opacity-0'
+                )}
+                onLoad={() => setLogoState('success')}
+                onError={() => setLogoState('error')}
+              />
+              {logoState !== 'success' && (
+                <img
+                  src={logoData.fallbackSrc}
+                  alt={logoData.alt}
+                  className="w-full h-full object-contain rounded-xl"
+                  onLoad={() => setLogoState('success')}
+                  onError={() => setLogoState('error')}
+                />
+              )}
+              {logoState === 'error' && (
+                <span className="text-xs font-bold">{getInitials(provider.name)}</span>
+              )}
+            </>
           ) : (
             getInitials(provider.name)
           )}
