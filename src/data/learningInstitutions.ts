@@ -2485,6 +2485,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-nptel",
+    "name": "NPTEL",
+    "officialWebsite": "https://nptel.ac.in/",
+    "logo": null,
+    "description": "National Programme on Technology Enhanced Learning offering free IIT/IISc science and engineering courses.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
