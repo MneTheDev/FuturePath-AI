@@ -2173,6 +2173,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-law",
+    "name": "Coursera Law",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University courses in constitutional law, international law, and public policy.",
+    "departments": [
+      "dept-13"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
