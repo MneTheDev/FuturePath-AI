@@ -981,6 +981,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept4-alison-agriculture",
+    "institutionKey": "alison agriculture",
+    "departmentId": "dept-4",
+    "description": "Online courses in farming, agribusiness, and agricultural science.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "Farming",
+      "Agribusiness",
+      "Horticulture"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept5-openlearn-sport",
+    "institutionKey": "openlearn sport & fitness",
+    "departmentId": "dept-5",
+    "description": "Free courses on sport, exercise, health, and coaching from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/health-sports-psychology",
+    "subjects": [
+      "Sports Coaching",
+      "Exercise Science",
+      "Fitness",
+      "Sports Psychology"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
