@@ -4007,6 +4007,43 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept17-lutsha-institute",
+    "institutionKey": "lutsha institute",
+    "departmentId": "dept-17",
+    "description": "Community and vocational skills institute.",
+    "learningUrl": "https://lutshainstitute.org/",
+    "subjects": [
+      "Community Skills",
+      "Youth Development"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept18-yale-open-courses",
+    "institutionKey": "yale open courses",
+    "departmentId": "dept-18",
+    "description": "Free Yale University psychology lectures including Introduction to Psychology.",
+    "learningUrl": "https://oyc.yale.edu/",
+    "subjects": [
+      "Introduction to Psychology",
+      "Cognitive Science",
+      "Behavioral Science"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
