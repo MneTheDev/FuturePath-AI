@@ -133,6 +133,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "EdTech",
       "Open Educational Resources"
     ]
+  },
+  {
+    "id": "dept-8",
+    "number": 8,
+    "slug": "environment-sustainability",
+    "name": "Environment & Sustainability",
+    "shortName": "Environment",
+    "description": "Climate change literacy, biodiversity conservation, sustainable development goals, and environmental management.",
+    "iconName": "Leaf",
+    "accentBg": "bg-teal-50",
+    "accentText": "text-teal-700",
+    "learningAreas": [
+      "Climate Change",
+      "Conservation",
+      "Sustainable Development",
+      "Renewable Energy",
+      "Ecology",
+      "Water & Land Stewardship"
+    ]
   }
 ]
 
