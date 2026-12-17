@@ -1333,6 +1333,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept6-futurelearn-health",
+    "institutionKey": "futurelearn health",
+    "departmentId": "dept-6",
+    "description": "Healthcare, nursing, and medicine courses from UK and international universities.",
+    "learningUrl": "https://www.futurelearn.com/subjects/healthcare-medicine-courses",
+    "subjects": [
+      "Nursing",
+      "Public Health",
+      "Clinical Practice",
+      "Mental Health"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept6-alison-health",
+    "institutionKey": "alison health",
+    "departmentId": "dept-6",
+    "description": "Self-paced courses in caregiving, nursing assistance, nutrition, and health literacy.",
+    "learningUrl": "https://alison.com/courses/health",
+    "subjects": [
+      "Caregiving",
+      "First Aid",
+      "Nutrition",
+      "Health Literacy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
