@@ -2878,6 +2878,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-un-women-training-centre",
+    "name": "UN Women Training Centre",
+    "officialWebsite": "https://trainingcentre.unwomen.org/",
+    "logo": null,
+    "description": "Global learning hub for gender equality, women’s empowerment, and inclusive development.",
+    "departments": [
+      "dept-17"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
