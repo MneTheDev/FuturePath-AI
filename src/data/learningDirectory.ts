@@ -4273,6 +4273,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept19-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-19",
+    "description": "Courses in fashion as design, luxury management, and personal wellness.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Fashion Design",
+      "Brand Management",
+      "Wellness"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept19-alison",
+    "institutionKey": "alison",
+    "departmentId": "dept-19",
+    "description": "Self-paced courses in cosmetology, skincare, fashion merchandising, and wellness.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "Skincare",
+      "Cosmetology",
+      "Fashion Merchandising",
+      "Wellness"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
