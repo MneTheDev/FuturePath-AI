@@ -1333,6 +1333,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-teaching",
+    "name": "Alison Teaching",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Self-paced courses in teaching methods, educational psychology, and academic skills.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
