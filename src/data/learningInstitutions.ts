@@ -1830,6 +1830,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-finance",
+    "name": "edX Finance",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online finance, fintech, and economics programs from top business schools.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
