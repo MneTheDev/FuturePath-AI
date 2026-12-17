@@ -855,6 +855,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-agriculture",
+    "name": "Alison Agriculture",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Online courses in farming, agribusiness, and agricultural science.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
