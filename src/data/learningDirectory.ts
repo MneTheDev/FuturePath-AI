@@ -503,6 +503,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept2-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-2",
+    "description": "Online business, leadership, and career development courses from global universities.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Business",
+      "Management",
+      "Digital Skills",
+      "Leadership"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept3-canva-design-school",
+    "institutionKey": "canva design school",
+    "departmentId": "dept-3",
+    "description": "Free tutorials and courses on graphic design, branding, social media visuals, and presentations.",
+    "learningUrl": "https://www.canva.com/designschool/",
+    "subjects": [
+      "Graphic Design",
+      "Branding",
+      "Visual Communication",
+      "Presentations"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
