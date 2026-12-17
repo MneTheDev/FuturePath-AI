@@ -3855,6 +3855,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept17-uwezo-college",
+    "institutionKey": "uwezo college",
+    "departmentId": "dept-17",
+    "description": "East African vocational and community development training institution.",
+    "learningUrl": "https://uwezocollege.ac.tz/",
+    "subjects": [
+      "Community Development",
+      "Social Services",
+      "Vocational Training"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept17-unicef-agora",
+    "institutionKey": "unicef agora",
+    "departmentId": "dept-17",
+    "description": "Free UNICEF courses on child protection, social policy, and community engagement.",
+    "learningUrl": "https://agora.unicef.org/",
+    "subjects": [
+      "Child Protection",
+      "Social Policy",
+      "Community Engagement"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
