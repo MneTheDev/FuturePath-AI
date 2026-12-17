@@ -2313,6 +2313,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept10-cfi",
+    "institutionKey": "corporate finance institute",
+    "departmentId": "dept-10",
+    "description": "Financial modeling, valuation, Excel, and corporate finance career training.",
+    "learningUrl": "https://corporatefinanceinstitute.com/",
+    "subjects": [
+      "Financial Modeling",
+      "Valuation",
+      "Excel for Finance",
+      "Banking"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept10-cfa-institute",
+    "institutionKey": "cfa institute",
+    "departmentId": "dept-10",
+    "description": "Global investment management credentials and financial ethics education.",
+    "learningUrl": "https://www.cfainstitute.org/",
+    "subjects": [
+      "Investment Management",
+      "Portfolio Analysis",
+      "Financial Ethics"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
