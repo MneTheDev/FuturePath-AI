@@ -1572,6 +1572,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept7-edx-education",
+    "institutionKey": "edx education",
+    "departmentId": "dept-7",
+    "description": "University-led courses in learning science, curriculum design, and educational leadership.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Learning Science",
+      "Curriculum Design",
+      "Educational Leadership"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept7-futurelearn-teaching",
+    "institutionKey": "futurelearn teaching",
+    "departmentId": "dept-7",
+    "description": "Continuing professional development courses for teachers and educators.",
+    "learningUrl": "https://www.futurelearn.com/subjects/teaching-courses",
+    "subjects": [
+      "Classroom Practice",
+      "STEM Teaching",
+      "Online Teaching",
+      "Special Education"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
