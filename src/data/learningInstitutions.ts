@@ -1488,6 +1488,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-environment",
+    "name": "Coursera Environment",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University courses on sustainability, renewable energy, and environmental management.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
