@@ -902,6 +902,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept4-penn-state-extension",
+    "institutionKey": "penn state extension",
+    "departmentId": "dept-4",
+    "description": "Research-based agricultural extension guides, workshops, and online courses.",
+    "learningUrl": "https://extension.psu.edu/",
+    "subjects": [
+      "Agronomy",
+      "Horticulture",
+      "Livestock",
+      "Farm Management"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept4-ucanr",
+    "institutionKey": "uc agriculture and natural resources",
+    "departmentId": "dept-4",
+    "description": "University of California agricultural extension publications, pest management, and farming guides.",
+    "learningUrl": "https://ucanr.edu/",
+    "subjects": [
+      "Sustainable Farming",
+      "Pest Management",
+      "Irrigation",
+      "Natural Resources"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
