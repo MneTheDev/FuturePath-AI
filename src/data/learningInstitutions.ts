@@ -2349,6 +2349,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-khan-academy-science",
+    "name": "Khan Academy Science",
+    "officialWebsite": "https://www.khanacademy.org/",
+    "logo": null,
+    "description": "Free interactive lessons in physics, chemistry, biology, and cosmology.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
