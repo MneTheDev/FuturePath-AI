@@ -1403,6 +1403,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-openlearn-create",
+    "name": "OpenLearn Create",
+    "officialWebsite": "https://www.open.edu/openlearncreate/",
+    "logo": null,
+    "description": "Open educational platform for creating and taking free community and educator courses.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
