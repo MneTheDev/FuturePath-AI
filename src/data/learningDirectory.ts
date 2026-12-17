@@ -2544,6 +2544,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept11-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-11",
+    "description": "University courses on hospitality management, event planning, and tourism.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Hospitality Management",
+      "Event Management",
+      "Service Design"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept11-edx",
+    "institutionKey": "edx",
+    "departmentId": "dept-11",
+    "description": "Online hospitality, tourism, and culinary science courses.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Hospitality",
+      "Tourism",
+      "Food & Culture"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
