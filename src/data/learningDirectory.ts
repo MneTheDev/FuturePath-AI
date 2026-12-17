@@ -2775,6 +2775,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept12-ibm-skillsbuild",
+    "institutionKey": "ibm skillsbuild",
+    "departmentId": "dept-12",
+    "description": "Free digital literacy, project readiness, and career skills for trade and technical learners.",
+    "learningUrl": "https://skillsbuild.org/",
+    "subjects": [
+      "Workplace Readiness",
+      "Project Management",
+      "Digital Literacy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept12-openlearn",
+    "institutionKey": "openlearn",
+    "departmentId": "dept-12",
+    "description": "Free Open University courses on design, engineering basics, and workplace skills.",
+    "learningUrl": "https://www.open.edu/openlearn/",
+    "subjects": [
+      "Design & Innovation",
+      "Energy",
+      "Project Skills"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
