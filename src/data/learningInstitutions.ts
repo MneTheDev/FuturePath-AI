@@ -184,6 +184,26 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison",
+    "name": "Alison",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Self-paced online IT, software, and digital literacy courses across multiple skill levels.",
+    "departments": [
+      "dept-1",
+      "dept-13",
+      "dept-19",
+      "dept-20"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
