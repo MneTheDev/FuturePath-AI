@@ -4158,6 +4158,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept18-oxford-university",
+    "institutionKey": "oxford university",
+    "departmentId": "dept-18",
+    "description": "University of Oxford Lifelong Learning portal for continuing education and online courses.",
+    "learningUrl": "https://lifelong-learning.ox.ac.uk/",
+    "subjects": [
+      "Psychology",
+      "Philosophy of Mind",
+      "Continuing Education"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept18-uc-berkeley",
+    "institutionKey": "uc berkeley",
+    "departmentId": "dept-18",
+    "description": "UC Berkeley (BerkeleyX) online courses including The Science of Happiness and psychology.",
+    "learningUrl": "https://www.edx.org/school/berkeleyx",
+    "subjects": [
+      "Science of Happiness",
+      "Behavioral Science",
+      "Psychology"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
