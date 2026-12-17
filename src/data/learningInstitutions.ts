@@ -664,6 +664,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-fao-elearning-academy",
+    "name": "FAO eLearning Academy",
+    "officialWebsite": "https://www.fao.org/",
+    "logo": null,
+    "description": "Free multilingual e-learning courses from the UN Food and Agriculture Organization.",
+    "departments": [
+      "dept-4",
+      "dept-8"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
