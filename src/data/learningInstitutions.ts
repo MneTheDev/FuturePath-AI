@@ -3100,6 +3100,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-central-saint-martins",
+    "name": "Central Saint Martins",
+    "officialWebsite": "https://www.arts.ac.uk/colleges/central-saint-martins",
+    "logo": null,
+    "description": "UAL arts and design college known for fashion, textiles, and creative direction.",
+    "departments": [
+      "dept-19"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
