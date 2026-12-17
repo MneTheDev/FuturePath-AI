@@ -2604,6 +2604,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-dw-akademie",
+    "name": "DW Akademie",
+    "officialWebsite": "https://akademie.dw.com/",
+    "logo": null,
+    "description": "Deutsche Welle international media development and journalism training center.",
+    "departments": [
+      "dept-15"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
