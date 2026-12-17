@@ -4082,6 +4082,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept18-edx-psychology",
+    "institutionKey": "edx psychology",
+    "departmentId": "dept-18",
+    "description": "Online courses in behavioral economics, neuroscience, and psychology.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Neuroscience",
+      "Behavioral Economics",
+      "Clinical Psychology"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept18-futurelearn-psychology",
+    "institutionKey": "futurelearn psychology",
+    "departmentId": "dept-18",
+    "description": "Online courses in psychology, counselling foundations, and mental health.",
+    "learningUrl": "https://www.futurelearn.com/subjects/psychology-mental-health-courses",
+    "subjects": [
+      "Psychology",
+      "Mental Health",
+      "Counselling"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
