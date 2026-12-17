@@ -2582,6 +2582,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept11-alison-hospitality",
+    "institutionKey": "alison hospitality",
+    "departmentId": "dept-11",
+    "description": "Self-paced courses in hotel management, tourism, and food safety.",
+    "learningUrl": "https://alison.com/courses/hospitality",
+    "subjects": [
+      "Hotel Management",
+      "Tourism",
+      "Food Hygiene",
+      "Customer Service"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept11-giz-eacademy",
+    "institutionKey": "giz eacademy",
+    "departmentId": "dept-11",
+    "description": "German development agency resources supporting vocational and sustainable tourism skills.",
+    "learningUrl": "https://www.giz.de/",
+    "subjects": [
+      "Sustainable Tourism",
+      "Vocational Skills",
+      "Local Development"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
