@@ -3583,6 +3583,47 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept16-bbc-languages",
+    "institutionKey": "bbc languages",
+    "departmentId": "dept-16",
+    "description": "Archived BBC free language guides and phrasebooks across dozens of languages.",
+    "learningUrl": "https://www.bbc.co.uk/languages/",
+    "subjects": [
+      "French",
+      "Spanish",
+      "German",
+      "Cultural Phrases"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept16-ou-languages",
+    "institutionKey": "open university language courses",
+    "departmentId": "dept-16",
+    "description": "Free introductory language and intercultural communication courses from OpenLearn.",
+    "learningUrl": "https://www.open.edu/openlearn/languages",
+    "subjects": [
+      "French",
+      "German",
+      "Spanish",
+      "Chinese",
+      "Intercultural Skills"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
