@@ -4120,6 +4120,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept18-alison-psychology",
+    "institutionKey": "alison psychology",
+    "departmentId": "dept-18",
+    "description": "Self-paced courses in child psychology, counselling skills, and cognitive behaviour.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "Counselling",
+      "Child Psychology",
+      "Behavioral Therapy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept18-harvard-online",
+    "institutionKey": "harvard online",
+    "departmentId": "dept-18",
+    "description": "Harvard online courses exploring human behaviour, neuroscience, and leadership psychology.",
+    "learningUrl": "https://pll.harvard.edu/",
+    "subjects": [
+      "Neuroscience",
+      "Human Behaviour",
+      "Decision Making"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
