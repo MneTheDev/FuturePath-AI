@@ -4350,6 +4350,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept19-london-college-of-fashion",
+    "institutionKey": "london college of fashion",
+    "departmentId": "dept-19",
+    "description": "University of the Arts London specialist college for fashion design, business, and communication.",
+    "learningUrl": "https://www.arts.ac.uk/colleges/london-college-of-fashion",
+    "subjects": [
+      "Fashion Design",
+      "Fashion Business",
+      "Styling",
+      "Costume"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept19-fit",
+    "institutionKey": "fashion institute of technology",
+    "departmentId": "dept-19",
+    "description": "SUNY specialist institution for fashion design, merchandising, and beauty business.",
+    "learningUrl": "https://www.fitnyc.edu/",
+    "subjects": [
+      "Fashion Design",
+      "Merchandising",
+      "Cosmetics Marketing"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
