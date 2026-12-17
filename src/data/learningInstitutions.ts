@@ -699,6 +699,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-agriculture-skills",
+    "name": "Agriculture Skills",
+    "officialWebsite": "https://agricultureskills.net/",
+    "logo": null,
+    "description": "Agricultural skills and farming knowledge portal.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
