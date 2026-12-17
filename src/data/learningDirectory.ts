@@ -63,6 +63,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept1-ibm-skillsbuild",
+    "institutionKey": "ibm skillsbuild",
+    "departmentId": "dept-1",
+    "description": "Free digital learning platform covering AI, cloud, cybersecurity, and workplace readiness.",
+    "learningUrl": "https://skillsbuild.org/",
+    "subjects": [
+      "AI Foundations",
+      "Cybersecurity",
+      "Data Analytics",
+      "Cloud"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept1-aws-skill-builder",
+    "institutionKey": "aws skill builder",
+    "departmentId": "dept-1",
+    "description": "Amazon Web Services digital learning center for cloud computing roles and exam preparation.",
+    "learningUrl": "https://skillbuilder.aws/",
+    "subjects": [
+      "AWS Cloud",
+      "Cloud Architecture",
+      "DevOps",
+      "Security"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
