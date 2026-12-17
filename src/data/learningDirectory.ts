@@ -3543,6 +3543,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept15-hubspot-academy",
+    "institutionKey": "hubspot academy",
+    "departmentId": "dept-15",
+    "description": "Free courses in content strategy, social media communication, and digital PR.",
+    "learningUrl": "https://academy.hubspot.com/",
+    "subjects": [
+      "Content Strategy",
+      "Social Media",
+      "Digital PR"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept16-duolingo",
+    "institutionKey": "duolingo",
+    "departmentId": "dept-16",
+    "description": "Interactive language learning platform with bite-sized lessons across 40+ languages.",
+    "learningUrl": "https://www.duolingo.com/",
+    "subjects": [
+      "English",
+      "French",
+      "Spanish",
+      "Portuguese",
+      "Swahili"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
