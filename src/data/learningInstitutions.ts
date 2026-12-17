@@ -1539,6 +1539,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-environment",
+    "name": "Alison Environment",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Self-paced courses in environmental management, renewable energy, and conservation.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
