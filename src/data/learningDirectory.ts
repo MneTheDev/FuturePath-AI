@@ -2000,6 +2000,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept9-coursera-engineering",
+    "institutionKey": "coursera engineering",
+    "departmentId": "dept-9",
+    "description": "University engineering courses in robotics, CAD, renewable energy, and systems engineering.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Robotics",
+      "CAD",
+      "Electrical Engineering",
+      "Systems Engineering"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept9-edx-engineering",
+    "institutionKey": "edx engineering",
+    "departmentId": "dept-9",
+    "description": "Online engineering programs from leading technical universities worldwide.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Aerospace",
+      "Manufacturing"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
