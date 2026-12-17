@@ -3893,6 +3893,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept17-un-women-training",
+    "institutionKey": "un women training centre",
+    "departmentId": "dept-17",
+    "description": "Global learning hub for gender equality, women’s empowerment, and inclusive development.",
+    "learningUrl": "https://trainingcentre.unwomen.org/",
+    "subjects": [
+      "Gender Equality",
+      "Women’s Empowerment",
+      "Social Inclusion"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept17-unitar",
+    "institutionKey": "unitar",
+    "departmentId": "dept-17",
+    "description": "UN training courses in sustainable development, peacebuilding, and community resilience.",
+    "learningUrl": "https://unitar.org/",
+    "subjects": [
+      "Peacebuilding",
+      "Community Resilience",
+      "Social Development"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
