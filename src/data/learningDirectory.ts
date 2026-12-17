@@ -1960,6 +1960,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept9-siemens-learning",
+    "institutionKey": "siemens learning",
+    "departmentId": "dept-9",
+    "description": "Siemens Xcelerator Academy training for industrial software, automation, and engineering.",
+    "learningUrl": "https://www.sw.siemens.com/en-US/siemens-xcelerator-academy/",
+    "subjects": [
+      "Industrial Automation",
+      "CAD/CAE",
+      "PLM",
+      "Manufacturing"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept9-mit-ocw",
+    "institutionKey": "mit opencourseware",
+    "departmentId": "dept-9",
+    "description": "Free MIT engineering lecture notes, problem sets, and exams across core engineering disciplines.",
+    "learningUrl": "https://ocw.mit.edu/",
+    "subjects": [
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Civil Engineering",
+      "Materials Science"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
