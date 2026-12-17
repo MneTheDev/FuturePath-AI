@@ -304,6 +304,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Intercultural Communication",
       "Applied Linguistics"
     ]
+  },
+  {
+    "id": "dept-17",
+    "number": 17,
+    "slug": "social-work-community-development",
+    "name": "Social Work & Community Development",
+    "shortName": "Social Work",
+    "description": "Community leadership, social services, gender equality, child protection, and grassroots development.",
+    "iconName": "Users",
+    "accentBg": "bg-lime-50",
+    "accentText": "text-lime-700",
+    "learningAreas": [
+      "Community Development",
+      "Social Work",
+      "Child Protection",
+      "Gender Equality",
+      "Youth Empowerment",
+      "NGO Management"
+    ]
   }
 ]
 
