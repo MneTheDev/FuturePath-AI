@@ -2417,6 +2417,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-science",
+    "name": "Coursera Science",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University science courses in genetics, astronomy, and research methods.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
