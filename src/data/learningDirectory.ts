@@ -3391,6 +3391,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept15-bbc-academy",
+    "institutionKey": "bbc academy",
+    "departmentId": "dept-15",
+    "description": "BBC editorial guides, broadcast journalism skills, and production training resources.",
+    "learningUrl": "https://www.bbc.co.uk/academy",
+    "subjects": [
+      "Broadcast Journalism",
+      "Video Production",
+      "Editorial Standards"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept15-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-15",
+    "description": "University courses in journalism, strategic communication, and public relations.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Journalism",
+      "Public Relations",
+      "Strategic Communication"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
