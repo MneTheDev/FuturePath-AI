@@ -1898,6 +1898,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-imf-training",
+    "name": "IMF Training",
+    "officialWebsite": "https://www.imf.org/",
+    "logo": null,
+    "description": "International Monetary Fund capacity development and macroeconomic policy courses.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
