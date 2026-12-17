@@ -2078,6 +2078,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept9-unido",
+    "institutionKey": "unido",
+    "departmentId": "dept-9",
+    "description": "UNIDO Knowledge Hub for sustainable industrial development, quality infrastructure, and manufacturing.",
+    "learningUrl": "https://hub.unido.org/",
+    "subjects": [
+      "Industrial Development",
+      "Quality Infrastructure",
+      "Green Manufacturing"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept9-nccer",
+    "institutionKey": "nccer",
+    "departmentId": "dept-9",
+    "description": "Industry-recognized craft and industrial skills training curricula.",
+    "learningUrl": "https://www.nccer.org/",
+    "subjects": [
+      "Industrial Maintenance",
+      "Welding",
+      "Pipefitting",
+      "Safety"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
