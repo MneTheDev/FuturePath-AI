@@ -4655,6 +4655,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept20-fiata",
+    "institutionKey": "fiata",
+    "departmentId": "dept-20",
+    "description": "International Federation of Freight Forwarders Associations training and diploma standards.",
+    "learningUrl": "https://fiata.org/",
+    "subjects": [
+      "Freight Forwarding",
+      "Customs",
+      "Multimodal Transport"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept20-cilt-international",
+    "institutionKey": "cilt international",
+    "departmentId": "dept-20",
+    "description": "Chartered Institute of Logistics and Transport qualifications and short courses.",
+    "learningUrl": "https://ciltinternational.org/",
+    "subjects": [
+      "Logistics",
+      "Transport Planning",
+      "Supply Chain Leadership"
+    ],
+    "learningMode": "Blended",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
