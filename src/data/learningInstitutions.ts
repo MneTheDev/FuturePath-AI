@@ -2895,6 +2895,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-lutsha-institute",
+    "name": "Lutsha Institute",
+    "officialWebsite": "https://lutshainstitute.org/",
+    "logo": null,
+    "description": "Community and vocational skills institute.",
+    "departments": [
+      "dept-17",
+      "dept-19"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
