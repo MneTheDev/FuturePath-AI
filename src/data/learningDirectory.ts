@@ -1020,6 +1020,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept5-fifa-training-centre",
+    "institutionKey": "fifa training centre",
+    "departmentId": "dept-5",
+    "description": "Official FIFA technical, coaching, and tactical football education resources.",
+    "learningUrl": "https://www.fifatrainingcentre.com/",
+    "subjects": [
+      "Football Coaching",
+      "Tactics",
+      "Youth Development",
+      "Goalkeeping"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  },
+  {
+    "id": "dept5-world-athletics",
+    "institutionKey": "world athletics",
+    "departmentId": "dept-5",
+    "description": "Global governing body for track and field athletics, coaching, and officiating resources.",
+    "learningUrl": "https://worldathletics.org/",
+    "subjects": [
+      "Track & Field",
+      "Athletics Coaching",
+      "Officiating"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
