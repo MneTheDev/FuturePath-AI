@@ -204,6 +204,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-oracle-university",
+    "name": "Oracle University",
+    "officialWebsite": "https://education.oracle.com/",
+    "logo": null,
+    "description": "Official Oracle training and certification pathways for cloud infrastructure, Java, and databases.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
