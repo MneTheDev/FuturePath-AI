@@ -822,6 +822,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept4-wageningen",
+    "institutionKey": "wageningen university",
+    "departmentId": "dept-4",
+    "description": "Agricultural, food, and environmental sciences university offering research and online programs.",
+    "learningUrl": "https://www.wur.nl/",
+    "subjects": [
+      "Agronomy",
+      "Food Systems",
+      "Agribusiness",
+      "Plant Sciences"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept4-cgiar",
+    "institutionKey": "cgiar",
+    "departmentId": "dept-4",
+    "description": "Global agricultural research partnership focused on food systems and climate resilience.",
+    "learningUrl": "https://www.cgiar.org/",
+    "subjects": [
+      "Food Systems",
+      "Climate-Smart Agriculture",
+      "Crop Research",
+      "Rural Development"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
