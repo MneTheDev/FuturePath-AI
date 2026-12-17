@@ -630,6 +630,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-arts-humanities",
+    "name": "Coursera Arts & Humanities",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University courses in design, music, film, and creative arts.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
