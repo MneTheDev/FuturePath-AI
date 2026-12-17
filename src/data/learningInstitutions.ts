@@ -2312,6 +2312,26 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-unesco-open-learning",
+    "name": "UNESCO Open Learning",
+    "officialWebsite": "https://www.unesco.org/",
+    "logo": null,
+    "description": "UNESCO resources on civic education, rule of law, and global citizenship.",
+    "departments": [
+      "dept-13",
+      "dept-14",
+      "dept-15",
+      "dept-16"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
