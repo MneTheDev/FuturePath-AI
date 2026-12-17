@@ -1265,6 +1265,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-british-council-teachingenglish",
+    "name": "British Council TeachingEnglish",
+    "officialWebsite": "https://www.teachingenglish.org.uk/",
+    "logo": null,
+    "description": "Free professional development courses, lesson plans, and resources for English teachers.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
