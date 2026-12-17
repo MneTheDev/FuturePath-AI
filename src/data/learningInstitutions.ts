@@ -2085,6 +2085,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-construction",
+    "name": "Alison Construction",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Online courses in construction management, site safety, and building trades.",
+    "departments": [
+      "dept-12"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
