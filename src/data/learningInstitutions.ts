@@ -2621,6 +2621,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-duolingo",
+    "name": "Duolingo",
+    "officialWebsite": "https://www.duolingo.com/",
+    "logo": null,
+    "description": "Interactive language learning platform with bite-sized lessons across 40+ languages.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
