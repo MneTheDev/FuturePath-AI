@@ -223,6 +223,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept1-oracle-university",
+    "institutionKey": "oracle university",
+    "departmentId": "dept-1",
+    "description": "Official Oracle training and certification pathways for cloud infrastructure, Java, and databases.",
+    "learningUrl": "https://education.oracle.com/",
+    "subjects": [
+      "Oracle Cloud",
+      "SQL & Databases",
+      "Java",
+      "Enterprise IT"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept1-nvidia-dli",
+    "institutionKey": "nvidia deep learning institute",
+    "departmentId": "dept-1",
+    "description": "Hands-on training in AI, accelerated computing, and deep learning workflows.",
+    "learningUrl": "https://www.nvidia.com/en-us/training/",
+    "subjects": [
+      "Deep Learning",
+      "Generative AI",
+      "CUDA",
+      "Computer Vision"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
