@@ -3429,6 +3429,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept15-edx",
+    "institutionKey": "edx",
+    "departmentId": "dept-15",
+    "description": "Online courses in media studies, communication, and digital storytelling.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Media Studies",
+      "Communication",
+      "Digital Media"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept15-google-news-initiative",
+    "institutionKey": "google news initiative training",
+    "departmentId": "dept-15",
+    "description": "Free digital journalism tools, verification, and data reporting lessons from Google.",
+    "learningUrl": "https://newsinitiative.withgoogle.com/",
+    "subjects": [
+      "Digital Verification",
+      "Data Journalism",
+      "Audience Engagement"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
