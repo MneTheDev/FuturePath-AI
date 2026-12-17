@@ -3120,6 +3120,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept14-khan-science",
+    "institutionKey": "khan academy science",
+    "departmentId": "dept-14",
+    "description": "Free interactive lessons in physics, chemistry, biology, and cosmology.",
+    "learningUrl": "https://www.khanacademy.org/science",
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Biology",
+      "Cosmology"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept14-nasa-learning",
+    "institutionKey": "nasa learning resources",
+    "departmentId": "dept-14",
+    "description": "STEM educational resources, space science activities, and earth observation materials from NASA.",
+    "learningUrl": "https://www.nasa.gov/learning-resources/",
+    "subjects": [
+      "Space Science",
+      "Astronomy",
+      "Earth Science",
+      "STEM"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
