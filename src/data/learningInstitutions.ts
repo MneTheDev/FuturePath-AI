@@ -838,6 +838,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-agriculture",
+    "name": "FutureLearn Agriculture",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Online courses on sustainable food production, agriculture, and rural innovation.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
