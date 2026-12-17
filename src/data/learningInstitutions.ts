@@ -3066,6 +3066,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-fashion-institute-of-technology",
+    "name": "Fashion Institute of Technology",
+    "officialWebsite": "https://www.fitnyc.edu/",
+    "logo": null,
+    "description": "SUNY specialist institution for fashion design, merchandising, and beauty business.",
+    "departments": [
+      "dept-19"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
