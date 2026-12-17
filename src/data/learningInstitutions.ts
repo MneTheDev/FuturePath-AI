@@ -2791,6 +2791,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-languages",
+    "name": "Alison Languages",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Self-paced courses in English, French, Spanish, German, and workplace communication.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
