@@ -190,6 +190,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Investment Management",
       "Public Finance"
     ]
+  },
+  {
+    "id": "dept-11",
+    "number": 11,
+    "slug": "hospitality-tourism-culinary-arts",
+    "name": "Hospitality, Tourism & Culinary Arts",
+    "shortName": "Hospitality",
+    "description": "Hotel operations, sustainable tourism, culinary arts, food service, and hospitality management.",
+    "iconName": "Utensils",
+    "accentBg": "bg-orange-50",
+    "accentText": "text-orange-700",
+    "learningAreas": [
+      "Hotel Management",
+      "Tourism",
+      "Culinary Arts",
+      "Food & Beverage Service",
+      "Customer Experience",
+      "Sustainable Tourism"
+    ]
   }
 ]
 
