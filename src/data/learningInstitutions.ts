@@ -509,6 +509,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-skillshare",
+    "name": "Skillshare",
+    "officialWebsite": "https://www.skillshare.com/",
+    "logo": null,
+    "description": "Project-based online classes in design, illustration, photography, and creative media.",
+    "departments": [
+      "dept-3",
+      "dept-19"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
