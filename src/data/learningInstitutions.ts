@@ -647,6 +647,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-creative-arts",
+    "name": "FutureLearn Creative Arts",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Creative arts, media, and design courses from international universities and cultural institutions.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
