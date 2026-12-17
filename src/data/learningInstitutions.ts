@@ -2502,6 +2502,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-unesco-communication-information",
+    "name": "UNESCO Communication & Information",
+    "officialWebsite": "https://www.unesco.org/",
+    "logo": null,
+    "description": "UNESCO resources on media literacy, press freedom, and journalism education.",
+    "departments": [
+      "dept-15"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
