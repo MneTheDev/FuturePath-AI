@@ -221,6 +221,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-nvidia-deep-learning-institute",
+    "name": "NVIDIA Deep Learning Institute",
+    "officialWebsite": "https://www.nvidia.com/",
+    "logo": null,
+    "description": "Hands-on training in AI, accelerated computing, and deep learning workflows.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
