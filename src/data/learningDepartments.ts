@@ -57,6 +57,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Art History",
       "Creative Direction"
     ]
+  },
+  {
+    "id": "dept-4",
+    "number": 4,
+    "slug": "agriculture-agribusiness",
+    "name": "Agriculture & Agribusiness",
+    "shortName": "Agriculture",
+    "description": "Sustainable farming, food security, agronomy, rural development, and modern agribusiness value chains.",
+    "iconName": "Sprout",
+    "accentBg": "bg-green-50",
+    "accentText": "text-green-700",
+    "learningAreas": [
+      "Sustainable Farming",
+      "Agribusiness",
+      "Food Security",
+      "Soil & Crop Science",
+      "Smallholder Farming",
+      "Climate-Smart Agriculture"
+    ]
   }
 ]
 
