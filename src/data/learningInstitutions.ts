@@ -682,6 +682,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-access-agriculture",
+    "name": "Access Agriculture",
+    "officialWebsite": "https://www.accessagriculture.org/",
+    "logo": null,
+    "description": "Farmer-to-farmer training videos and agroecology resources in local and international languages.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
