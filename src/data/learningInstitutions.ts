@@ -2102,6 +2102,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-osha-training",
+    "name": "OSHA Training",
+    "officialWebsite": "https://www.osha.gov/",
+    "logo": null,
+    "description": "Occupational Safety and Health Administration workplace and construction safety resources.",
+    "departments": [
+      "dept-12"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
