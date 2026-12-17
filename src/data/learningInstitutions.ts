@@ -377,6 +377,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-google-skillshop",
+    "name": "Google Skillshop",
+    "officialWebsite": "https://skillshop.withgoogle.com/",
+    "logo": null,
+    "description": "Official Google training for digital marketing, Google Ads, and Google Analytics.",
+    "departments": [
+      "dept-2"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
