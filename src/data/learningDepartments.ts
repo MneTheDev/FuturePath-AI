@@ -19,6 +19,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Networking",
       "Data Science"
     ]
+  },
+  {
+    "id": "dept-2",
+    "number": 2,
+    "slug": "business-entrepreneurship",
+    "name": "Business & Entrepreneurship",
+    "shortName": "Business",
+    "description": "Startup foundations, digital marketing, leadership, management, and entrepreneurship programs for emerging founders and professionals.",
+    "iconName": "Briefcase",
+    "accentBg": "bg-emerald-50",
+    "accentText": "text-emerald-700",
+    "learningAreas": [
+      "Entrepreneurship",
+      "Digital Marketing",
+      "Management",
+      "Strategy",
+      "Sales & CRM",
+      "Operations"
+    ]
   }
 ]
 
