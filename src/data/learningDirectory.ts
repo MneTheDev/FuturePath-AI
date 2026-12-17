@@ -1214,6 +1214,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept5-openlearning",
+    "institutionKey": "openlearning",
+    "departmentId": "dept-5",
+    "description": "Social online learning platform hosting community and institutional courses.",
+    "learningUrl": "https://www.openlearning.com/",
+    "subjects": [
+      "Fitness",
+      "Coaching",
+      "Community Learning"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept6-who-academy",
+    "institutionKey": "who academy",
+    "departmentId": "dept-6",
+    "description": "World Health Organization lifelong learning center for health workers and global health professionals.",
+    "learningUrl": "https://www.whoacademy.org/",
+    "subjects": [
+      "Public Health",
+      "Health Emergencies",
+      "Clinical Care",
+      "Global Health"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
