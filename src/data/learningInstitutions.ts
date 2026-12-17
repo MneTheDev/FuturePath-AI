@@ -2139,6 +2139,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-build-uk",
+    "name": "Build UK",
+    "officialWebsite": "https://www.builduk.org/",
+    "logo": null,
+    "description": "UK construction industry organization providing sector standards and careers information.",
+    "departments": [
+      "dept-12"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
