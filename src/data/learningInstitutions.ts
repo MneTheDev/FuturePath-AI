@@ -1059,6 +1059,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-openlearn-health",
+    "name": "OpenLearn Health",
+    "officialWebsite": "https://www.open.edu/openlearn/",
+    "logo": null,
+    "description": "Free courses in health, social care, and medical sciences from The Open University.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
