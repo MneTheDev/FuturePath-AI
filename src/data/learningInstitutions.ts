@@ -1282,6 +1282,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-coursera-education",
+    "name": "Coursera Education",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "Online courses in instructional design, TESOL, and higher education teaching.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
