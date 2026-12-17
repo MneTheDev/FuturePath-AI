@@ -263,6 +263,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept1-anthropic-claude-academy",
+    "institutionKey": "anthropic claude academy",
+    "departmentId": "dept-1",
+    "description": "Official Anthropic learning portal for working with Claude, prompt engineering, and AI workflows.",
+    "learningUrl": "https://academy.claude.com/",
+    "subjects": [
+      "AI Fluency",
+      "Prompt Engineering",
+      "Claude API",
+      "AI Workflows"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept2-openlearn-money-business",
+    "institutionKey": "openlearn money & business",
+    "departmentId": "dept-2",
+    "description": "Free business, leadership, and personal finance courses from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/money-business",
+    "subjects": [
+      "Business Management",
+      "Leadership",
+      "Entrepreneurship",
+      "Marketing"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
