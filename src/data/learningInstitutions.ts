@@ -2034,6 +2034,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-giz-eacademy",
+    "name": "GIZ eAcademy",
+    "officialWebsite": "https://www.giz.de/",
+    "logo": null,
+    "description": "German development agency resources supporting vocational and sustainable tourism skills.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
