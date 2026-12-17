@@ -940,6 +940,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-uk-coaching",
+    "name": "UK Coaching",
+    "officialWebsite": "https://www.ukcoaching.org/",
+    "logo": null,
+    "description": "Coaching workshops, safeguarding, and practical sport leadership learning resources.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
