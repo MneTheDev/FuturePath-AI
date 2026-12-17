@@ -1728,6 +1728,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-dassault-syst-mes",
+    "name": "Dassault Systèmes",
+    "officialWebsite": "https://www.3ds.com/",
+    "logo": null,
+    "description": "3DEXPERIENCE Edu learning portal for SOLIDWORKS, CATIA, and simulation engineering.",
+    "departments": [
+      "dept-9"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
