@@ -1076,6 +1076,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-health",
+    "name": "Coursera Health",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University courses in public health, healthcare management, nutrition, and medical sciences.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
