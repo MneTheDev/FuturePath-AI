@@ -1881,6 +1881,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-cfa-institute",
+    "name": "CFA Institute",
+    "officialWebsite": "https://www.cfainstitute.org/",
+    "logo": null,
+    "description": "Global investment management credentials and financial ethics education.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
