@@ -394,6 +394,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-hp-life",
+    "name": "HP LIFE",
+    "officialWebsite": "https://www.life-global.org/",
+    "logo": null,
+    "description": "Free business and IT skills training for entrepreneurs and small business owners.",
+    "departments": [
+      "dept-2"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
