@@ -323,6 +323,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-business",
+    "name": "edX Business",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "University-backed courses in business administration, management, and organizational strategy.",
+    "departments": [
+      "dept-2"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
