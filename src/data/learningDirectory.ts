@@ -4693,6 +4693,25 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept20-world-maritime-university",
+    "institutionKey": "world maritime university",
+    "departmentId": "dept-20",
+    "description": "Postgraduate maritime and ocean governance university established by the IMO.",
+    "learningUrl": "https://www.wmu.se/",
+    "subjects": [
+      "Maritime Affairs",
+      "Port Management",
+      "Ocean Governance"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
