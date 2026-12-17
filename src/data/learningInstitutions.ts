@@ -1949,6 +1949,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-ehl",
+    "name": "EHL",
+    "officialWebsite": "https://www.ehl.edu/",
+    "logo": null,
+    "description": "Swiss hospitality management school offering hospitality and luxury business programs.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
