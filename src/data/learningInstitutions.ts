@@ -561,6 +561,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-autodesk-learning",
+    "name": "Autodesk Learning",
+    "officialWebsite": "https://www.autodesk.com/",
+    "logo": null,
+    "description": "Official Autodesk learning resources for 3D design, Maya, 3ds Max, and digital media.",
+    "departments": [
+      "dept-3",
+      "dept-9"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
