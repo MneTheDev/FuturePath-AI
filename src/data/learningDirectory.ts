@@ -1373,6 +1373,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept6-medlineplus",
+    "institutionKey": "medlineplus",
+    "departmentId": "dept-6",
+    "description": "Trusted health information and medical encyclopedia from the U.S. National Library of Medicine.",
+    "learningUrl": "https://medlineplus.gov/",
+    "subjects": [
+      "Medical Reference",
+      "Anatomy",
+      "Diseases & Conditions",
+      "Wellness"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept6-khan-health",
+    "institutionKey": "khan academy health & medicine",
+    "departmentId": "dept-6",
+    "description": "Free video lessons on human anatomy, physiology, and diseases.",
+    "learningUrl": "https://www.khanacademy.org/science/health-and-medicine",
+    "subjects": [
+      "Anatomy",
+      "Physiology",
+      "Pathology",
+      "Healthcare Systems"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
