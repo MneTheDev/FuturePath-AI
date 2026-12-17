@@ -3969,6 +3969,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept17-edx",
+    "institutionKey": "edx",
+    "departmentId": "dept-17",
+    "description": "Online courses in social impact, humanitarian response, and community development.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Social Impact",
+      "Humanitarian Action",
+      "Development"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept17-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-17",
+    "description": "Online courses in social work, safeguarding, and community leadership.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Social Work",
+      "Safeguarding",
+      "Community Development"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
