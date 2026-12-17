@@ -2928,6 +2928,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept13-harvard-online",
+    "institutionKey": "harvard online",
+    "departmentId": "dept-13",
+    "description": "Harvard courses on justice, constitutional law, and public leadership.",
+    "learningUrl": "https://pll.harvard.edu/",
+    "subjects": [
+      "Justice",
+      "Public Leadership",
+      "Government"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept13-yale-open-courses",
+    "institutionKey": "yale open courses",
+    "departmentId": "dept-13",
+    "description": "Free recorded Yale lectures on political philosophy, moral foundations, and law.",
+    "learningUrl": "https://oyc.yale.edu/",
+    "subjects": [
+      "Political Philosophy",
+      "Ethics",
+      "Governance"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
