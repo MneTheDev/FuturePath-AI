@@ -4389,6 +4389,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept19-parsons",
+    "institutionKey": "parsons school of design",
+    "departmentId": "dept-19",
+    "description": "New York design school renowned for fashion design, textiles, and strategic design.",
+    "learningUrl": "https://www.newschool.edu/parsons/",
+    "subjects": [
+      "Fashion Design",
+      "Textiles",
+      "Design Strategy"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept19-central-saint-martins",
+    "institutionKey": "central saint martins",
+    "departmentId": "dept-19",
+    "description": "UAL arts and design college known for fashion, textiles, and creative direction.",
+    "learningUrl": "https://www.arts.ac.uk/colleges/central-saint-martins",
+    "subjects": [
+      "Fashion",
+      "Textiles",
+      "Creative Direction"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
