@@ -1689,6 +1689,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept7-openlearn-create",
+    "institutionKey": "openlearn create",
+    "departmentId": "dept-7",
+    "description": "Open educational platform for creating and taking free community and educator courses.",
+    "learningUrl": "https://www.open.edu/openlearncreate/",
+    "subjects": [
+      "Open Educational Resources",
+      "Course Authoring",
+      "Community Teaching"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept8-un-ccelearn",
+    "institutionKey": "un cc:e-learn",
+    "departmentId": "dept-8",
+    "description": "One UN Climate Change Learning Partnership offering free certified climate literacy courses.",
+    "learningUrl": "https://unccelearn.org/",
+    "subjects": [
+      "Climate Change",
+      "Green Economy",
+      "Climate Finance",
+      "Adaptation"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
