@@ -1693,6 +1693,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-nccer",
+    "name": "NCCER",
+    "officialWebsite": "https://www.nccer.org/",
+    "logo": null,
+    "description": "Industry-recognized craft and industrial skills training curricula.",
+    "departments": [
+      "dept-9",
+      "dept-12"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
