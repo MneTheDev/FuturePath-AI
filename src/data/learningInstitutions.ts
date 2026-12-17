@@ -1624,6 +1624,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-engineering",
+    "name": "edX Engineering",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online engineering programs from leading technical universities worldwide.",
+    "departments": [
+      "dept-9"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
