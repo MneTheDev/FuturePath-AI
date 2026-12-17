@@ -2519,6 +2519,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-thomson-foundation-journalism-now",
+    "name": "Thomson Foundation Journalism Now",
+    "officialWebsite": "https://www.thomsonfoundation.org/",
+    "logo": null,
+    "description": "Online journalism training for reporters, editors, and digital storytellers.",
+    "departments": [
+      "dept-15"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
