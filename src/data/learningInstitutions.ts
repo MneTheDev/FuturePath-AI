@@ -544,6 +544,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-pixar-in-a-box-khan-academy",
+    "name": "Pixar in a Box / Khan Academy",
+    "officialWebsite": "https://www.khanacademy.org/",
+    "logo": null,
+    "description": "Behind-the-scenes lessons from Pixar animators hosted on Khan Academy.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
