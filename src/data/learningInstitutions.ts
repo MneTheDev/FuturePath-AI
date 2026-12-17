@@ -1573,6 +1573,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-national-geographic-education",
+    "name": "National Geographic Education",
+    "officialWebsite": "https://education.nationalgeographic.org/",
+    "logo": null,
+    "description": "Free geography, conservation, and earth science educational resources.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
