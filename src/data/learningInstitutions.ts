@@ -2536,6 +2536,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-knight-center-for-journalism",
+    "name": "Knight Center for Journalism",
+    "officialWebsite": "https://journalismcourses.org/",
+    "logo": null,
+    "description": "MOOCs and self-directed courses for journalists worldwide.",
+    "departments": [
+      "dept-15"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
