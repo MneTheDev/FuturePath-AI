@@ -3,7 +3,7 @@ import { Camera, Trash2, LogOut, User, Mail, Phone, MapPin, Shield, Loader2 } fr
 import { useAuthStore } from '@/hooks/useAuthStore'
 import { useProfile } from '@/hooks/useProfile'
 import { UserAvatar } from '@/components/ui/UserAvatar'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, Link } from 'react-router-dom'
 import toast from 'react-hot-toast'
 
 export function ProfilePage() {
@@ -44,8 +44,10 @@ export function ProfilePage() {
 
           {/* Upload button overlay */}
           <button
+            type="button"
             onClick={() => fileInputRef.current?.click()}
             disabled={uploading}
+            aria-label="Change profile picture"
             className="absolute bottom-0 right-0 w-8 h-8 bg-[--primary] rounded-full flex items-center justify-center border-2 border-white shadow-md hover:bg-[--primary-c] transition-colors disabled:opacity-60"
             title="Change profile picture"
           >
@@ -85,12 +87,14 @@ export function ProfilePage() {
           </button>
           {user.avatar_url && (
             <button
+              type="button"
               className="btn btn-outline btn-sm gap-1.5"
               onClick={removeAvatar}
               disabled={uploading}
+              aria-label="Remove profile picture"
               title="Remove profile picture"
             >
-              <Trash2 size={13} />
+              <Trash2 size={13} aria-hidden="true" />
             </button>
           )}
         </div>
@@ -132,6 +136,22 @@ export function ProfilePage() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* ── Privacy & Data Rights ──────────────────────── */}
+      <div className="card mb-4 text-xs text-[--on-surf-v] leading-relaxed">
+        <div className="font-bold text-[--primary] mb-1">Your Data &amp; Privacy Rights</div>
+        <p>
+          You can request access to, correction of, or deletion of your account data via our{' '}
+          <Link to="/contact" className="text-[--primary] font-semibold underline">
+            Contact page
+          </Link>
+          . Read our{' '}
+          <Link to="/privacy-policy" className="text-[--primary] font-semibold underline">
+            Privacy Policy
+          </Link>
+          .
+        </p>
       </div>
 
       {/* ── Sign out ───────────────────────────────────── */}
