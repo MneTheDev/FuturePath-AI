@@ -3160,6 +3160,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept14-cern",
+    "institutionKey": "cern",
+    "departmentId": "dept-14",
+    "description": "European Organization for Nuclear Research educational resources on particle physics.",
+    "learningUrl": "https://home.cern/",
+    "subjects": [
+      "Particle Physics",
+      "Accelerators",
+      "Scientific Research"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept14-openlearn-science",
+    "institutionKey": "openlearn science",
+    "departmentId": "dept-14",
+    "description": "Free science, mathematics, and technology courses from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/science-maths-technology",
+    "subjects": [
+      "Natural Sciences",
+      "Mathematics",
+      "Astronomy",
+      "Geology"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
