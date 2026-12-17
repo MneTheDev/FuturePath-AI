@@ -247,6 +247,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "International Relations",
       "Humanitarian Affairs"
     ]
+  },
+  {
+    "id": "dept-14",
+    "number": 14,
+    "slug": "science-research",
+    "name": "Science & Research",
+    "shortName": "Science",
+    "description": "Physics, biology, chemistry, space science, mathematics, and academic research methods.",
+    "iconName": "FlaskConical",
+    "accentBg": "bg-violet-50",
+    "accentText": "text-violet-700",
+    "learningAreas": [
+      "Physics & Astronomy",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Mathematics",
+      "Research Methods",
+      "STEM Foundations"
+    ]
   }
 ]
 
