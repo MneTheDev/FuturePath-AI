@@ -579,6 +579,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-moma-learning",
+    "name": "MoMA Learning",
+    "officialWebsite": "https://www.moma.org/",
+    "logo": null,
+    "description": "Educational resources on modern and contemporary art from The Museum of Modern Art.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
