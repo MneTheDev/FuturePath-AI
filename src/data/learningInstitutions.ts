@@ -596,6 +596,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-tate-learning",
+    "name": "Tate Learning",
+    "officialWebsite": "https://www.tate.org.uk/",
+    "logo": null,
+    "description": "Art learning guides, creative activities, and art history resources from Tate.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
