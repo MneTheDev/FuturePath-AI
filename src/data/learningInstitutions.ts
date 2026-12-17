@@ -2190,6 +2190,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-law",
+    "name": "edX Law",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online courses in human rights, contract law, and government.",
+    "departments": [
+      "dept-13"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
