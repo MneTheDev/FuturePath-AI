@@ -2861,6 +2861,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-uwezo-college",
+    "name": "UWEZO College",
+    "officialWebsite": "https://uwezocollege.ac.tz/",
+    "logo": null,
+    "description": "East African vocational and community development training institution.",
+    "departments": [
+      "dept-17"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
