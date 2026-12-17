@@ -1882,6 +1882,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept8-wwf",
+    "institutionKey": "wwf",
+    "departmentId": "dept-8",
+    "description": "World Wildlife Fund conservation resources and environmental education initiatives.",
+    "learningUrl": "https://www.worldwildlife.org/",
+    "subjects": [
+      "Wildlife Conservation",
+      "Biodiversity",
+      "Climate Action"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept8-natgeo-education",
+    "institutionKey": "national geographic education",
+    "departmentId": "dept-8",
+    "description": "Free geography, conservation, and earth science educational resources.",
+    "learningUrl": "https://education.nationalgeographic.org/",
+    "subjects": [
+      "Geography",
+      "Earth Science",
+      "Conservation",
+      "Explorer Mindset"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
