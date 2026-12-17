@@ -209,6 +209,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Customer Experience",
       "Sustainable Tourism"
     ]
+  },
+  {
+    "id": "dept-12",
+    "number": 12,
+    "slug": "construction-skilled-trades",
+    "name": "Construction & Skilled Trades",
+    "shortName": "Construction",
+    "description": "Craft skills, workplace safety, construction management, BIM, and vocational trade readiness.",
+    "iconName": "HardHat",
+    "accentBg": "bg-yellow-50",
+    "accentText": "text-yellow-700",
+    "learningAreas": [
+      "Construction Safety",
+      "Skilled Trades",
+      "BIM & Drafting",
+      "Site Management",
+      "Vocational Training",
+      "Green Building"
+    ]
   }
 ]
 
