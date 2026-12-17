@@ -1454,6 +1454,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-sdg-academy",
+    "name": "SDG Academy",
+    "officialWebsite": "https://sdgacademy.org/",
+    "logo": null,
+    "description": "Educational platform of the UN Sustainable Development Solutions Network.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
