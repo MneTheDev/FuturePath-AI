@@ -342,6 +342,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Cognitive Psychology",
       "Wellbeing"
     ]
+  },
+  {
+    "id": "dept-19",
+    "number": 19,
+    "slug": "fashion-beauty-wellness",
+    "name": "Fashion, Beauty & Wellness",
+    "shortName": "Fashion & Wellness",
+    "description": "Fashion design, textile craft, creative entrepreneurship, personal styling, and holistic wellness.",
+    "iconName": "Sparkles",
+    "accentBg": "bg-rose-50",
+    "accentText": "text-rose-700",
+    "learningAreas": [
+      "Fashion Design",
+      "Textiles",
+      "Creative Branding",
+      "Beauty & Styling",
+      "Wellness",
+      "Design Entrepreneurship"
+    ]
   }
 ]
 
