@@ -3276,6 +3276,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept14-unesco",
+    "institutionKey": "unesco open learning",
+    "departmentId": "dept-14",
+    "description": "UNESCO open science initiatives and global STEM education resources.",
+    "learningUrl": "https://www.unesco.org/",
+    "subjects": [
+      "Open Science",
+      "STEM",
+      "Research Policy"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept14-nptel",
+    "institutionKey": "nptel",
+    "departmentId": "dept-14",
+    "description": "National Programme on Technology Enhanced Learning offering free IIT/IISc science and engineering courses.",
+    "learningUrl": "https://nptel.ac.in/",
+    "subjects": [
+      "Physics",
+      "Chemistry",
+      "Biotechnology",
+      "Mathematics"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
