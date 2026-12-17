@@ -361,6 +361,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Wellness",
       "Design Entrepreneurship"
     ]
+  },
+  {
+    "id": "dept-20",
+    "number": 20,
+    "slug": "transport-supply-chain-logistics",
+    "name": "Transport, Supply Chain & Logistics",
+    "shortName": "Logistics",
+    "description": "Freight forwarding, maritime transport, supply chain operations, international trade, and logistics management.",
+    "iconName": "Truck",
+    "accentBg": "bg-amber-50",
+    "accentText": "text-amber-700",
+    "learningAreas": [
+      "Supply Chain Management",
+      "Freight & Forwarding",
+      "Maritime Transport",
+      "International Trade",
+      "Logistics Operations",
+      "Procurement"
+    ]
   }
 ]
 
