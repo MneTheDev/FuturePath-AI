@@ -1966,6 +1966,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-cothm",
+    "name": "COTHM",
+    "officialWebsite": "https://www.cothm.edu.pk/",
+    "logo": null,
+    "description": "College of Tourism & Hotel Management offering hospitality and culinary programs.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
