@@ -1844,6 +1844,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept8-futurelearn-environment",
+    "institutionKey": "futurelearn environment",
+    "departmentId": "dept-8",
+    "description": "Courses exploring nature, conservation, climate change, and sustainable living.",
+    "learningUrl": "https://www.futurelearn.com/subjects/nature-environment-courses",
+    "subjects": [
+      "Nature & Conservation",
+      "Climate Change",
+      "Sustainability"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept8-alison-environment",
+    "institutionKey": "alison environment",
+    "departmentId": "dept-8",
+    "description": "Self-paced courses in environmental management, renewable energy, and conservation.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "Environmental Management",
+      "Solar Energy",
+      "Waste Management"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
