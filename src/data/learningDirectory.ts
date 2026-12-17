@@ -4196,6 +4196,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept18-sacap",
+    "institutionKey": "sacap",
+    "departmentId": "dept-18",
+    "description": "South African College of Applied Psychology offering counselling and psychology programs.",
+    "learningUrl": "https://www.sacap.edu.za/",
+    "subjects": [
+      "Applied Psychology",
+      "Counselling",
+      "Coaching"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept18-khan-academy",
+    "institutionKey": "khan academy",
+    "departmentId": "dept-18",
+    "description": "Free lessons on human behaviour, neuroscience, and social psychology.",
+    "learningUrl": "https://www.khanacademy.org/",
+    "subjects": [
+      "Neuroscience",
+      "Behavior",
+      "Social Psychology"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
