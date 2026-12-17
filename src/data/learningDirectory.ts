@@ -1176,6 +1176,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept5-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-5",
+    "description": "Online courses in sport management, coaching, and physical wellbeing.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Sport Management",
+      "Physical Activity",
+      "Wellbeing"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept5-openlearn-coaching",
+    "institutionKey": "openlearn sport coaching & psychology",
+    "departmentId": "dept-5",
+    "description": "Free Open University modules on coaching principles and sports psychology.",
+    "learningUrl": "https://www.open.edu/openlearn/",
+    "subjects": [
+      "Sports Coaching",
+      "Sports Psychology",
+      "Youth Sport"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
