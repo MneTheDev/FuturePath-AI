@@ -3049,6 +3049,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-london-college-of-fashion",
+    "name": "London College of Fashion",
+    "officialWebsite": "https://www.arts.ac.uk/colleges/london-college-of-fashion",
+    "logo": null,
+    "description": "University of the Arts London specialist college for fashion design, business, and communication.",
+    "departments": [
+      "dept-19"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
