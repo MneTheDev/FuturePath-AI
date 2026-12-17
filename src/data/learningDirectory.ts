@@ -1921,6 +1921,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept8-wageningen",
+    "institutionKey": "wageningen university",
+    "departmentId": "dept-8",
+    "description": "Environmental sciences, sustainable food systems, and ecosystem research institution.",
+    "learningUrl": "https://www.wur.nl/",
+    "subjects": [
+      "Environmental Science",
+      "Sustainable Ecosystems",
+      "Water & Climate"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept9-autodesk-learning",
+    "institutionKey": "autodesk learning",
+    "departmentId": "dept-9",
+    "description": "Official Autodesk training for AutoCAD, Fusion, Inventor, and manufacturing design.",
+    "learningUrl": "https://www.autodesk.com/learn",
+    "subjects": [
+      "AutoCAD",
+      "Fusion 360",
+      "Mechanical Design",
+      "CAM"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
