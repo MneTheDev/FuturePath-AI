@@ -3032,6 +3032,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-paho",
+    "name": "PAHO",
+    "officialWebsite": "https://www.paho.org/",
+    "logo": null,
+    "description": "Pan American Health Organization public health and mental health resources.",
+    "departments": [
+      "dept-18"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
