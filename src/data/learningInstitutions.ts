@@ -2294,6 +2294,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-unitar",
+    "name": "UNITAR",
+    "officialWebsite": "https://unitar.org/",
+    "logo": null,
+    "description": "UN Institute for Training and Research offering courses in diplomacy, law, and governance.",
+    "departments": [
+      "dept-13",
+      "dept-17"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
