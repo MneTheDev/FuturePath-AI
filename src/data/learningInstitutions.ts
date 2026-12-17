@@ -2638,6 +2638,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-bbc-languages",
+    "name": "BBC Languages",
+    "officialWebsite": "https://www.bbc.co.uk/",
+    "logo": null,
+    "description": "Archived BBC free language guides and phrasebooks across dozens of languages.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
