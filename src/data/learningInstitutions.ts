@@ -103,6 +103,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-freecodecamp",
+    "name": "freeCodeCamp",
+    "officialWebsite": "https://www.freecodecamp.org/",
+    "logo": null,
+    "description": "Interactive coding curriculum with browser-based projects in web development, Python, and data.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
