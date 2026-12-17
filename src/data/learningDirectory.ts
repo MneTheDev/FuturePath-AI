@@ -4465,6 +4465,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept19-openlearn",
+    "institutionKey": "openlearn",
+    "departmentId": "dept-19",
+    "description": "Free Open University courses on design thinking, health, and personal wellbeing.",
+    "learningUrl": "https://www.open.edu/openlearn/",
+    "subjects": [
+      "Wellbeing",
+      "Design Thinking",
+      "Creative Enterprise"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept20-zimbabwe-open-university",
+    "institutionKey": "zimbabwe open university",
+    "departmentId": "dept-20",
+    "description": "Distance learning university offering commerce, logistics, and supply chain programs.",
+    "learningUrl": "https://www.zou.ac.zw/",
+    "subjects": [
+      "Supply Chain",
+      "Logistics",
+      "Commerce"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
