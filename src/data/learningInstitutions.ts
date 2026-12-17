@@ -1779,6 +1779,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-openlearn-money-management",
+    "name": "OpenLearn Money & Management",
+    "officialWebsite": "https://www.open.edu/openlearn/",
+    "logo": null,
+    "description": "Free personal finance, accounting, and economics courses from The Open University.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
