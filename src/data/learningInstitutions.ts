@@ -272,6 +272,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-saylor-academy",
+    "name": "Saylor Academy",
+    "officialWebsite": "https://www.saylor.org/",
+    "logo": null,
+    "description": "Open, self-paced college-level courses in business administration, management, and economics.",
+    "departments": [
+      "dept-2"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
