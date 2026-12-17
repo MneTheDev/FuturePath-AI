@@ -2391,6 +2391,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept10-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-10",
+    "description": "Online courses in finance, accounting, and global economics.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Finance",
+      "Accounting",
+      "Economics"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept11-un-tourism",
+    "institutionKey": "un tourism",
+    "departmentId": "dept-11",
+    "description": "United Nations World Tourism Organization portal for global tourism insights and initiatives.",
+    "learningUrl": "https://www.unwto.org/",
+    "subjects": [
+      "Sustainable Tourism",
+      "Tourism Policy",
+      "Destination Management"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
