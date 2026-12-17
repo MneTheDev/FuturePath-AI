@@ -16,7 +16,7 @@
     --on-bg: #0b1c30;
     --on-surf: #0b1c30;
     --on-surf-v: #42474f;
-    --outline: #727780;
+    --outline: #595e66;
     --outline-v: #c2c7d1;
     --error: #ba1a1a;
     --inverse: #213145;
@@ -37,6 +37,11 @@
   /* Remove blue highlight on mobile tap */
   * {
     -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
   }
 }
 
