@@ -491,6 +491,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-domestika",
+    "name": "Domestika",
+    "officialWebsite": "https://www.domestika.org/",
+    "logo": null,
+    "description": "Creative community and online courses led by illustrators, designers, and makers.",
+    "departments": [
+      "dept-3",
+      "dept-19"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
