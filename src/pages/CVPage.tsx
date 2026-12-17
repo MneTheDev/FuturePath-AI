@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { useForm, useFieldArray } from 'react-hook-form'
 import { Plus, Trash2, Eye, Download, Share2, ArrowLeft, ArrowRight, Lightbulb } from 'lucide-react'
 import { generateCVPDF } from '@/lib/cvPDF'
 import { useAuthStore } from '@/hooks/useAuthStore'
+import { useLearnerProfile } from '@/hooks/useLearnerProfile'
 import { supabase } from '@/lib/supabase'
 import type { CVData } from '@/types'
 import { clsx } from 'clsx'
@@ -11,16 +12,39 @@ import toast from 'react-hot-toast'
 const STEPS = ['Personal', 'Education', 'Experience', 'Skills']
 
 const DEFAULT_CV: CVData = {
-  personal: { full_name: 'Sibusiso Dlamini', email: 'sibusiso@email.com', phone: '+268 7612 3456', location: 'Mbabane, Eswatini', summary: '', linkedin: '', website: '' },
-  education: [{ institution: 'University of Eswatini', degree: 'BSc Computer Science', field: '', start_year: '2018', end_year: '2022' }],
+  personal: { full_name: '', email: '', phone: '', location: '', summary: '', linkedin: '', website: '' },
+  education: [{ institution: '', degree: '', field: '', start_year: '', end_year: '' }],
   experience: [],
-  skills: ['JavaScript', 'React', 'Python', 'Microsoft Office'],
+  skills: [],
   certifications: [],
   references: [],
   projects: [],
 }
 
 const SUGGESTED_SKILLS = ['Communication', 'Leadership', 'Problem Solving', 'isiSwati', 'Financial Analysis', 'Customer Service', 'Project Management', 'Microsoft Excel', 'AutoCAD', 'Adobe Photoshop']
+
+function mapProfileToCV(profile: any): CVData {
+  if (!profile) return DEFAULT_CV
+
+  return {
+    personal: {
+      full_name: profile.full_name || '',
+      email: profile.email || '',
+      phone: profile.phone || '',
+      location: '',
+      summary: '',
+      linkedin: '',
+      website: '',
+      ...(profile.cvData?.personal || {}),
+    },
+    education: profile.cvData?.education || [{ institution: '', degree: '', field: '', start_year: '', end_year: '' }],
+    experience: profile.cvData?.experience || [],
+    skills: profile.cvData?.skills || [],
+    certifications: profile.cvData?.certifications || [],
+    references: profile.cvData?.references || [],
+    projects: profile.cvData?.projects || [],
+  }
+}
 
 function StepIndicator({ step }: { step: number }) {
   return (
@@ -100,24 +124,40 @@ function CVPreview({ cv }: { cv: CVData }) {
 
 export function CVPage() {
   const { user } = useAuthStore()
+  const { profile, loading: profileLoading, updateCVData } = useLearnerProfile()
   const [step, setStep] = useState(0)
   const [preview, setPreview] = useState(false)
   const [skillInput, setSkillInput] = useState('')
-  const [skills, setSkills] = useState<string[]>(DEFAULT_CV.skills)
+  const [skills, setSkills] = useState<string[]>([])
 
-  const { register, control, watch, getValues, formState: { errors } } = useForm<CVData>({ defaultValues: DEFAULT_CV })
+  const initialCV = mapProfileToCV(profile)
+
+  const { register, control, watch, getValues, formState: { errors }, reset } = useForm<CVData>({ defaultValues: initialCV })
   const { fields: eduFields, append: appendEdu, remove: removeEdu } = useFieldArray({ control, name: 'education' })
   const { fields: expFields, append: appendExp, remove: removeExp } = useFieldArray({ control, name: 'experience' })
   const { fields: certFields, append: appendCert, remove: removeCert } = useFieldArray({ control, name: 'certifications' })
   const { fields: projFields, append: appendProj, remove: removeProj } = useFieldArray({ control, name: 'projects' })
   const { fields: refFields, append: appendRef, remove: removeRef } = useFieldArray({ control, name: 'references' })
 
+  // Sync skills state with form
+  useEffect(() => {
+    const formSkills = watch('skills')
+    if (formSkills) setSkills(formSkills)
+  }, [watch])
+
+  // Initialize skills from profile data
+  useEffect(() => {
+    if (initialCV.skills && initialCV.skills.length > 0) {
+      setSkills(initialCV.skills)
+    }
+  }, [initialCV])
+
   const cvData = { ...getValues(), skills }
 
   const handleSave = async () => {
     if (!user) return
-    await supabase.from('cv_data').upsert({ user_id: user.id, data: cvData })
-    toast.success('CV auto-saved ✓')
+    const success = await updateCVData(cvData)
+    if (success) toast.success('CV auto-saved ✓')
   }
 
   const handleNext = async () => {
@@ -129,6 +169,18 @@ export function CVPage() {
   const addSkill = (s: string) => {
     const trimmed = s.trim()
     if (trimmed && !skills.includes(trimmed)) { setSkills(prev => [...prev, trimmed]); setSkillInput('') }
+  }
+
+  // Show loading state while profile is being fetched
+  if (profileLoading) {
+    return (
+      <div className="p-4 animate-fade-in flex items-center justify-center min-h-[400px]">
+        <div className="text-center">
+          <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-[--primary] mx-auto mb-3"></div>
+          <p className="text-sm text-[--on-surf-v]">Loading your profile…</p>
+        </div>
+      </div>
+    )
   }
 
   if (preview) {
