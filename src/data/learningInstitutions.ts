@@ -2930,6 +2930,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-psychology",
+    "name": "Coursera Psychology",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University courses in positive psychology, mental health, and behavioral science.",
+    "departments": [
+      "dept-18"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
