@@ -143,6 +143,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept1-the-odin-project",
+    "institutionKey": "the odin project",
+    "departmentId": "dept-1",
+    "description": "Open-source full-stack web development curriculum built around real-world coding projects.",
+    "learningUrl": "https://www.theodinproject.com/",
+    "subjects": [
+      "HTML & CSS",
+      "JavaScript",
+      "Node.js",
+      "Ruby on Rails"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept1-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-1",
+    "description": "University and industry technology courses, specializations, and professional certificates.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Software Engineering",
+      "Data Science",
+      "IT Support",
+      "AI"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
