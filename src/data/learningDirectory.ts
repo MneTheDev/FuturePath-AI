@@ -1532,6 +1532,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept7-british-council-teachingenglish",
+    "institutionKey": "british council teachingenglish",
+    "departmentId": "dept-7",
+    "description": "Free professional development courses, lesson plans, and resources for English teachers.",
+    "learningUrl": "https://www.teachingenglish.org.uk/",
+    "subjects": [
+      "English Teaching",
+      "Classroom Management",
+      "Lesson Planning",
+      "Assessment"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  },
+  {
+    "id": "dept7-coursera-education",
+    "institutionKey": "coursera education",
+    "departmentId": "dept-7",
+    "description": "Online courses in instructional design, TESOL, and higher education teaching.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Instructional Design",
+      "TESOL",
+      "EdTech",
+      "Teaching"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
