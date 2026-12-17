@@ -3315,6 +3315,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept14-yale-open-courses",
+    "institutionKey": "yale open courses",
+    "departmentId": "dept-14",
+    "description": "Free Yale science lectures covering astronomy, physics, and biomedical engineering.",
+    "learningUrl": "https://oyc.yale.edu/",
+    "subjects": [
+      "Astronomy",
+      "Physics",
+      "Biomedical Engineering"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept15-unesco-ci",
+    "institutionKey": "unesco communication & information",
+    "departmentId": "dept-15",
+    "description": "UNESCO resources on media literacy, press freedom, and journalism education.",
+    "learningUrl": "https://www.unesco.org/en/communication-information",
+    "subjects": [
+      "Media Literacy",
+      "Journalism Ethics",
+      "Information Access"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
