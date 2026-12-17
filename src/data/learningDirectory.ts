@@ -862,6 +862,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept4-ifad",
+    "institutionKey": "ifad",
+    "departmentId": "dept-4",
+    "description": "International Fund for Agricultural Development resources on rural finance and smallholder farming.",
+    "learningUrl": "https://www.ifad.org/",
+    "subjects": [
+      "Rural Development",
+      "Smallholder Farming",
+      "Agri-Finance",
+      "Food Security"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept4-world-bank-olc",
+    "institutionKey": "world bank open learning campus",
+    "departmentId": "dept-4",
+    "description": "Development learning platform covering agriculture, rural development, and food systems.",
+    "learningUrl": "https://olc.worldbank.org/",
+    "subjects": [
+      "Agribusiness",
+      "Rural Infrastructure",
+      "Climate Resilience",
+      "Development Policy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
