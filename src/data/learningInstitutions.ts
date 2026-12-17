@@ -1796,6 +1796,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-khan-academy-economics-finance",
+    "name": "Khan Academy Economics & Finance",
+    "officialWebsite": "https://www.khanacademy.org/",
+    "logo": null,
+    "description": "Free lessons in microeconomics, macroeconomics, banking, and capital markets.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
