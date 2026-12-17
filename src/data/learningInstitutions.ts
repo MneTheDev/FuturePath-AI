@@ -1590,6 +1590,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-siemens-learning",
+    "name": "Siemens Learning",
+    "officialWebsite": "https://www.siemens.com/",
+    "logo": null,
+    "description": "Siemens Xcelerator Academy training for industrial software, automation, and engineering.",
+    "departments": [
+      "dept-9"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
