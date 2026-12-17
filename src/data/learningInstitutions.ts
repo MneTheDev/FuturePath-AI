@@ -2757,6 +2757,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-languages",
+    "name": "Coursera Languages",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University language, business English, and cross-cultural communication courses.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
