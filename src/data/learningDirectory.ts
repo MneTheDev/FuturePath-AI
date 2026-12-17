@@ -583,6 +583,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept3-skillshare",
+    "institutionKey": "skillshare",
+    "departmentId": "dept-3",
+    "description": "Project-based online classes in design, illustration, photography, and creative media.",
+    "learningUrl": "https://www.skillshare.com/",
+    "subjects": [
+      "Illustration",
+      "UI Design",
+      "Animation",
+      "Creative Writing"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept3-blender",
+    "institutionKey": "blender",
+    "departmentId": "dept-3",
+    "description": "Open-source 3D creation suite with official documentation, tutorials, and community learning.",
+    "learningUrl": "https://www.blender.org/",
+    "subjects": [
+      "3D Modeling",
+      "Animation",
+      "Visual Effects",
+      "Rendering"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
