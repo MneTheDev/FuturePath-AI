@@ -1650,6 +1650,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept7-commonwealth-of-learning",
+    "institutionKey": "commonwealth of learning",
+    "departmentId": "dept-7",
+    "description": "Open and distance learning initiatives supporting educators across Commonwealth nations.",
+    "learningUrl": "https://www.col.org/",
+    "subjects": [
+      "Open Education",
+      "Distance Learning",
+      "Teacher Training",
+      "TVET"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept7-european-school-education",
+    "institutionKey": "european school education platform",
+    "departmentId": "dept-7",
+    "description": "Professional development courses, communities, and teaching materials for school educators.",
+    "learningUrl": "https://school-education.ec.europa.eu/",
+    "subjects": [
+      "School Education",
+      "Digital Pedagogy",
+      "Inclusion"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
