@@ -1212,6 +1212,25 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-unicef-agora",
+    "name": "UNICEF Agora",
+    "officialWebsite": "https://agora.unicef.org/",
+    "logo": null,
+    "description": "UNICEF global learning portal covering child health, nutrition, WASH, and humanitarian response.",
+    "departments": [
+      "dept-6",
+      "dept-7",
+      "dept-17"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
