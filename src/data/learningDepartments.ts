@@ -228,6 +228,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Vocational Training",
       "Green Building"
     ]
+  },
+  {
+    "id": "dept-13",
+    "number": 13,
+    "slug": "law-public-service",
+    "name": "Law & Public Service",
+    "shortName": "Law & Policy",
+    "description": "Legal foundations, human rights, humanitarian law, public policy, governance, and international diplomacy.",
+    "iconName": "Scale",
+    "accentBg": "bg-sky-50",
+    "accentText": "text-sky-700",
+    "learningAreas": [
+      "Law & Justice",
+      "Human Rights",
+      "Public Policy",
+      "Governance",
+      "International Relations",
+      "Humanitarian Affairs"
+    ]
   }
 ]
 
