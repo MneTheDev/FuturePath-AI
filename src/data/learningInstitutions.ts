@@ -2451,6 +2451,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-science",
+    "name": "FutureLearn Science",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Online science and research courses from universities and research institutes.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
