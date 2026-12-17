@@ -1556,6 +1556,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-wwf",
+    "name": "WWF",
+    "officialWebsite": "https://www.worldwildlife.org/",
+    "logo": null,
+    "description": "World Wildlife Fund conservation resources and environmental education initiatives.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
