@@ -751,6 +751,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-ifad",
+    "name": "IFAD",
+    "officialWebsite": "https://www.ifad.org/",
+    "logo": null,
+    "description": "International Fund for Agricultural Development resources on rural finance and smallholder farming.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
