@@ -3467,6 +3467,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept15-poynter",
+    "institutionKey": "poynter",
+    "departmentId": "dept-15",
+    "description": "Journalism training institute offering courses on reporting, editing, and fact-checking.",
+    "learningUrl": "https://www.poynter.org/",
+    "subjects": [
+      "Reporting",
+      "Editing",
+      "Fact-Checking",
+      "Media Leadership"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept15-dw-akademie",
+    "institutionKey": "dw akademie",
+    "departmentId": "dept-15",
+    "description": "Deutsche Welle international media development and journalism training center.",
+    "learningUrl": "https://akademie.dw.com/",
+    "subjects": [
+      "Media Development",
+      "Radio & TV",
+      "Digital Journalism"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
