@@ -1522,6 +1522,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-environment",
+    "name": "FutureLearn Environment",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Courses exploring nature, conservation, climate change, and sustainable living.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
