@@ -3134,6 +3134,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-fiata",
+    "name": "FIATA",
+    "officialWebsite": "https://fiata.org/",
+    "logo": null,
+    "description": "International Federation of Freight Forwarders Associations training and diploma standards.",
+    "departments": [
+      "dept-20"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
