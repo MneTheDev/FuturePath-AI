@@ -33,6 +33,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-cisco-networking-academy",
+    "name": "Cisco Networking Academy",
+    "officialWebsite": "https://www.netacad.com/",
+    "logo": null,
+    "description": "Global IT, networking, and cybersecurity skills-to-jobs program from Cisco.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
