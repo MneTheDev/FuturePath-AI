@@ -783,6 +783,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept4-access-agriculture",
+    "institutionKey": "access agriculture",
+    "departmentId": "dept-4",
+    "description": "Farmer-to-farmer training videos and agroecology resources in local and international languages.",
+    "learningUrl": "https://www.accessagriculture.org/",
+    "subjects": [
+      "Agroecology",
+      "Crop Production",
+      "Livestock",
+      "Soil Health"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept4-agriculture-skills",
+    "institutionKey": "agriculture skills",
+    "departmentId": "dept-4",
+    "description": "Agricultural skills and farming knowledge portal.",
+    "learningUrl": "https://agricultureskills.net/",
+    "subjects": [
+      "Farming Practices",
+      "Agribusiness",
+      "Agricultural Skills"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
