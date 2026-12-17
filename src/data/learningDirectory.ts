@@ -1253,6 +1253,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept6-openwho",
+    "institutionKey": "openwho",
+    "departmentId": "dept-6",
+    "description": "WHO interactive web-based platform offering free public health and outbreak response courses.",
+    "learningUrl": "https://openwho.org/",
+    "subjects": [
+      "Epidemiology",
+      "Infection Prevention",
+      "Public Health",
+      "Emergency Response"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  },
+  {
+    "id": "dept6-openlearn-health",
+    "institutionKey": "openlearn health",
+    "departmentId": "dept-6",
+    "description": "Free courses in health, social care, and medical sciences from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/health-sports-psychology",
+    "subjects": [
+      "Health & Social Care",
+      "Public Health",
+      "Mental Health",
+      "Anatomy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
