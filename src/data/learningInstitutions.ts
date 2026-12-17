@@ -2947,6 +2947,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-psychology",
+    "name": "edX Psychology",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online courses in behavioral economics, neuroscience, and psychology.",
+    "departments": [
+      "dept-18"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
