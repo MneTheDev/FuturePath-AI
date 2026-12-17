@@ -1675,6 +1675,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-unido",
+    "name": "UNIDO",
+    "officialWebsite": "https://www.unido.org/",
+    "logo": null,
+    "description": "UNIDO Knowledge Hub for sustainable industrial development, quality infrastructure, and manufacturing.",
+    "departments": [
+      "dept-9",
+      "dept-12"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
