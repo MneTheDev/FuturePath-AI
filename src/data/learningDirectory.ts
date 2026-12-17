@@ -2040,6 +2040,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept9-alison-engineering",
+    "institutionKey": "alison engineering",
+    "departmentId": "dept-9",
+    "description": "Self-paced courses in mechanical, electrical, and manufacturing engineering basics.",
+    "learningUrl": "https://alison.com/courses/engineering",
+    "subjects": [
+      "Electrical Engineering",
+      "Mechanical Basics",
+      "Quality Control"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept9-openlearn-engineering",
+    "institutionKey": "openlearn engineering",
+    "departmentId": "dept-9",
+    "description": "Free introductory engineering and design courses from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/",
+    "subjects": [
+      "Engineering Design",
+      "Materials",
+      "Energy Systems"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
