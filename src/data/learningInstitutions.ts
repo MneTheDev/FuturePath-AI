@@ -821,6 +821,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-cornell-small-farms-program",
+    "name": "Cornell Small Farms Program",
+    "officialWebsite": "https://smallfarms.cornell.edu/",
+    "logo": null,
+    "description": "Online courses and practical guides for small-scale farmers and agricultural entrepreneurs.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
