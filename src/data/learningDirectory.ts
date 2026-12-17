@@ -1611,6 +1611,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept7-alison-teaching",
+    "institutionKey": "alison teaching",
+    "departmentId": "dept-7",
+    "description": "Self-paced courses in teaching methods, educational psychology, and academic skills.",
+    "learningUrl": "https://alison.com/courses/teaching-and-academics",
+    "subjects": [
+      "Teaching Skills",
+      "Educational Psychology",
+      "Classroom Support"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept7-khan-academy",
+    "institutionKey": "khan academy",
+    "departmentId": "dept-7",
+    "description": "Free foundational learning platform and teacher classroom tools across K-12 subjects.",
+    "learningUrl": "https://www.khanacademy.org/",
+    "subjects": [
+      "Mathematics",
+      "Science",
+      "Humanities",
+      "Teacher Tools"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
