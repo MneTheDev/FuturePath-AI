@@ -4503,6 +4503,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept20-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-20",
+    "description": "University courses in supply chain logistics, procurement, and operations management.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Supply Chain Logistics",
+      "Procurement",
+      "Inventory Management"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  },
+  {
+    "id": "dept20-edx",
+    "institutionKey": "edx",
+    "departmentId": "dept-20",
+    "description": "Online supply chain analytics, freight transport, and operations programs.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Supply Chain Analytics",
+      "Freight Transport",
+      "Operations"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
