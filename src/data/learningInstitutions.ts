@@ -1110,6 +1110,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-health",
+    "name": "FutureLearn Health",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Healthcare, nursing, and medicine courses from UK and international universities.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
