@@ -527,6 +527,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-blender",
+    "name": "Blender",
+    "officialWebsite": "https://www.blender.org/",
+    "logo": null,
+    "description": "Open-source 3D creation suite with official documentation, tutorials, and community learning.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
