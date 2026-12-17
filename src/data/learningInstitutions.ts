@@ -2332,6 +2332,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-law",
+    "name": "FutureLearn Law",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Online courses in criminal justice, legal systems, and human rights.",
+    "departments": [
+      "dept-13"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
