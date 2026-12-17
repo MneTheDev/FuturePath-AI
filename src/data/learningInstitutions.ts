@@ -2998,6 +2998,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-oxford-university",
+    "name": "Oxford University",
+    "officialWebsite": "https://www.ox.ac.uk/",
+    "logo": null,
+    "description": "University of Oxford Lifelong Learning portal for continuing education and online courses.",
+    "departments": [
+      "dept-18"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
