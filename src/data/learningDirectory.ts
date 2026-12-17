@@ -623,6 +623,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept3-pixar-in-a-box",
+    "institutionKey": "pixar in a box / khan academy",
+    "departmentId": "dept-3",
+    "description": "Behind-the-scenes lessons from Pixar animators hosted on Khan Academy.",
+    "learningUrl": "https://www.khanacademy.org/partner-content/pixar",
+    "subjects": [
+      "Animation",
+      "Storytelling",
+      "Color Science",
+      "3D Modeling"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept3-autodesk-learning",
+    "institutionKey": "autodesk learning",
+    "departmentId": "dept-3",
+    "description": "Official Autodesk learning resources for 3D design, Maya, 3ds Max, and digital media.",
+    "learningUrl": "https://www.autodesk.com/learn",
+    "subjects": [
+      "3D Design",
+      "CAD",
+      "Digital Media",
+      "Visualization"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
