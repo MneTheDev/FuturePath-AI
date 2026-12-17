@@ -2277,6 +2277,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-icrc",
+    "name": "ICRC",
+    "officialWebsite": "https://www.icrc.org/",
+    "logo": null,
+    "description": "International Committee of the Red Cross resources on international humanitarian law.",
+    "departments": [
+      "dept-13"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
