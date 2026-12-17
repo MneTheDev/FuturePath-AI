@@ -613,6 +613,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-berklee-online",
+    "name": "Berklee Online",
+    "officialWebsite": "https://online.berklee.edu/",
+    "logo": null,
+    "description": "Online music production, songwriting, and music business education from Berklee College of Music.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
