@@ -2156,6 +2156,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept9-dassault-systemes",
+    "institutionKey": "dassault systèmes",
+    "departmentId": "dept-9",
+    "description": "3DEXPERIENCE Edu learning portal for SOLIDWORKS, CATIA, and simulation engineering.",
+    "learningUrl": "https://www.3ds.com/edu",
+    "subjects": [
+      "SOLIDWORKS",
+      "CATIA",
+      "3D Simulation",
+      "Product Design"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept10-acca-learning",
+    "institutionKey": "acca learning",
+    "departmentId": "dept-10",
+    "description": "Global professional accountancy body offering accounting, audit, and financial management qualifications.",
+    "learningUrl": "https://www.accaglobal.com/",
+    "subjects": [
+      "Financial Accounting",
+      "Management Accounting",
+      "Audit",
+      "Taxation"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
