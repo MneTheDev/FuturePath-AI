@@ -787,6 +787,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-penn-state-extension",
+    "name": "Penn State Extension",
+    "officialWebsite": "https://extension.psu.edu/",
+    "logo": null,
+    "description": "Research-based agricultural extension guides, workshops, and online courses.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
