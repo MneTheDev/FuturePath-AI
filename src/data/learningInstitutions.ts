@@ -2051,6 +2051,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-un-tourism-online-academy",
+    "name": "UN Tourism Online Academy",
+    "officialWebsite": "https://www.unwto.org/",
+    "logo": null,
+    "description": "Official UN Tourism online learning platform for tourism and hospitality professionals.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
