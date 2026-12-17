@@ -50,6 +50,25 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-ibm-skillsbuild",
+    "name": "IBM SkillsBuild",
+    "officialWebsite": "https://skillsbuild.org/",
+    "logo": null,
+    "description": "Free digital learning platform covering AI, cloud, cybersecurity, and workplace readiness.",
+    "departments": [
+      "dept-1",
+      "dept-2",
+      "dept-12"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
