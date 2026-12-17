@@ -872,6 +872,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-openlearn-sport-fitness",
+    "name": "OpenLearn Sport & Fitness",
+    "officialWebsite": "https://www.open.edu/openlearn/",
+    "logo": null,
+    "description": "Free courses on sport, exercise, health, and coaching from The Open University.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
