@@ -923,6 +923,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-international-olympic-committee",
+    "name": "International Olympic Committee",
+    "officialWebsite": "https://olympics.com/ioc",
+    "logo": null,
+    "description": "Olympic movement portal with athlete education, sports governance, and coaching initiatives.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
