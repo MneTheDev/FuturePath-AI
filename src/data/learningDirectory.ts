@@ -463,6 +463,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept2-ibm-skillsbuild",
+    "institutionKey": "ibm skillsbuild",
+    "departmentId": "dept-2",
+    "description": "Workplace skills, project management, and digital entrepreneurship learning paths.",
+    "learningUrl": "https://skillsbuild.org/",
+    "subjects": [
+      "Professional Skills",
+      "Design Thinking",
+      "Project Management",
+      "Entrepreneurship"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept2-mit-ocw",
+    "institutionKey": "mit opencourseware",
+    "departmentId": "dept-2",
+    "description": "Open MIT Sloan management, entrepreneurship, and economics course materials.",
+    "learningUrl": "https://ocw.mit.edu/",
+    "subjects": [
+      "Entrepreneurship",
+      "Management",
+      "Economics",
+      "Operations"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
