@@ -266,6 +266,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Research Methods",
       "STEM Foundations"
     ]
+  },
+  {
+    "id": "dept-15",
+    "number": 15,
+    "slug": "media-journalism-communication",
+    "name": "Media, Journalism & Communication",
+    "shortName": "Media & News",
+    "description": "Digital journalism, fact-checking, broadcast production, media ethics, and strategic communications.",
+    "iconName": "Newspaper",
+    "accentBg": "bg-fuchsia-50",
+    "accentText": "text-fuchsia-700",
+    "learningAreas": [
+      "Digital Journalism",
+      "Fact-Checking",
+      "Broadcast Media",
+      "Media Ethics",
+      "Content Strategy",
+      "Public Relations"
+    ]
   }
 ]
 
