@@ -3199,6 +3199,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept14-coursera-science",
+    "institutionKey": "coursera science",
+    "departmentId": "dept-14",
+    "description": "University science courses in genetics, astronomy, and research methods.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Genetics",
+      "Astronomy",
+      "Research Methods"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept14-edx-science",
+    "institutionKey": "edx science",
+    "departmentId": "dept-14",
+    "description": "Online university courses in life sciences, physics, and data analysis.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Life Sciences",
+      "Physics",
+      "Chemistry"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
