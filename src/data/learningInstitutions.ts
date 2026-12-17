@@ -1369,6 +1369,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-commonwealth-of-learning",
+    "name": "Commonwealth of Learning",
+    "officialWebsite": "https://www.col.org/",
+    "logo": null,
+    "description": "Open and distance learning initiatives supporting educators across Commonwealth nations.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
