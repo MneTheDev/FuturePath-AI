@@ -4617,6 +4617,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept20-world-bank-olc",
+    "institutionKey": "world bank open learning campus",
+    "departmentId": "dept-20",
+    "description": "Free courses on trade facilitation, transport infrastructure, and logistics corridors.",
+    "learningUrl": "https://olc.worldbank.org/",
+    "subjects": [
+      "Trade Facilitation",
+      "Transport Infrastructure",
+      "Logistics Corridors"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept20-unctad",
+    "institutionKey": "unctad",
+    "departmentId": "dept-20",
+    "description": "UN Trade and Development resources on maritime transport, trade logistics, and customs.",
+    "learningUrl": "https://unctad.org/",
+    "subjects": [
+      "Trade Logistics",
+      "Maritime Transport",
+      "Customs & Trade"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
