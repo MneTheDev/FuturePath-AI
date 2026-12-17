@@ -2196,6 +2196,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept10-acca",
+    "institutionKey": "acca",
+    "departmentId": "dept-10",
+    "description": "Association of Chartered Certified Accountants global resources and qualification pathways.",
+    "learningUrl": "https://www.accaglobal.com/",
+    "subjects": [
+      "Chartered Accountancy",
+      "Corporate Reporting",
+      "Ethics"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept10-openlearn-money",
+    "institutionKey": "openlearn money & management",
+    "departmentId": "dept-10",
+    "description": "Free personal finance, accounting, and economics courses from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/money-business",
+    "subjects": [
+      "Personal Finance",
+      "Bookkeeping",
+      "Economics",
+      "Budgeting"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
