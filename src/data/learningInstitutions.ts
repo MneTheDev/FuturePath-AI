@@ -238,6 +238,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-anthropic-claude-academy",
+    "name": "Anthropic Claude Academy",
+    "officialWebsite": "https://academy.claude.com/",
+    "logo": null,
+    "description": "Official Anthropic learning portal for working with Claude, prompt engineering, and AI workflows.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
