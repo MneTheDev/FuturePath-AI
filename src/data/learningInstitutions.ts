@@ -3083,6 +3083,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-parsons-school-of-design",
+    "name": "Parsons School of Design",
+    "officialWebsite": "https://www.newschool.edu/parsons/",
+    "logo": null,
+    "description": "New York design school renowned for fashion design, textiles, and strategic design.",
+    "departments": [
+      "dept-19"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
