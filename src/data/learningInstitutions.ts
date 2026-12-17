@@ -86,6 +86,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-google-cloud-skills-boost",
+    "name": "Google Cloud Skills Boost",
+    "officialWebsite": "https://www.cloudskillsboost.google/",
+    "logo": null,
+    "description": "Google Cloud hands-on labs, skill badges, and role-based cloud engineering learning paths.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
