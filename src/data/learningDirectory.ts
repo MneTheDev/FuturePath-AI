@@ -4044,6 +4044,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept18-openlearn-psychology",
+    "institutionKey": "openlearn psychology",
+    "departmentId": "dept-18",
+    "description": "Free psychology, mental health, and human behaviour courses from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/health-sports-psychology",
+    "subjects": [
+      "Mental Health",
+      "Forensic Psychology",
+      "Child Psychology"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept18-coursera-psychology",
+    "institutionKey": "coursera psychology",
+    "departmentId": "dept-18",
+    "description": "University courses in positive psychology, mental health, and behavioral science.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Positive Psychology",
+      "Mental Health",
+      "Social Psychology"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
