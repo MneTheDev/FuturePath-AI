@@ -103,6 +103,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept1-google-cloud-skills-boost",
+    "institutionKey": "google cloud skills boost",
+    "departmentId": "dept-1",
+    "description": "Google Cloud hands-on labs, skill badges, and role-based cloud engineering learning paths.",
+    "learningUrl": "https://www.cloudskillsboost.google/",
+    "subjects": [
+      "Google Cloud",
+      "Generative AI",
+      "Kubernetes",
+      "Data Engineering"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept1-freecodecamp",
+    "institutionKey": "freecodecamp",
+    "departmentId": "dept-1",
+    "description": "Interactive coding curriculum with browser-based projects in web development, Python, and data.",
+    "learningUrl": "https://www.freecodecamp.org/learn/",
+    "subjects": [
+      "Web Development",
+      "JavaScript",
+      "Python",
+      "Databases"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
