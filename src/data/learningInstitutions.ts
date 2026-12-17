@@ -2383,6 +2383,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-cern",
+    "name": "CERN",
+    "officialWebsite": "https://home.cern/",
+    "logo": null,
+    "description": "European Organization for Nuclear Research educational resources on particle physics.",
+    "departments": [
+      "dept-14"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
