@@ -255,6 +255,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-openlearn-money-business",
+    "name": "OpenLearn Money & Business",
+    "officialWebsite": "https://www.open.edu/openlearn/",
+    "logo": null,
+    "description": "Free business, leadership, and personal finance courses from The Open University.",
+    "departments": [
+      "dept-2"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
