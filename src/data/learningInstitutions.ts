@@ -1144,6 +1144,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-medlineplus",
+    "name": "MedlinePlus",
+    "officialWebsite": "https://medlineplus.gov/",
+    "logo": null,
+    "description": "Trusted health information and medical encyclopedia from the U.S. National Library of Medicine.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
