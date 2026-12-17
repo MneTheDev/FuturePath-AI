@@ -3015,6 +3015,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-uc-berkeley",
+    "name": "UC Berkeley",
+    "officialWebsite": "https://www.berkeley.edu/",
+    "logo": null,
+    "description": "UC Berkeley (BerkeleyX) online courses including The Science of Happiness and psychology.",
+    "departments": [
+      "dept-18"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
