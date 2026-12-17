@@ -4234,6 +4234,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept18-paho",
+    "institutionKey": "paho",
+    "departmentId": "dept-18",
+    "description": "Pan American Health Organization public health and mental health resources.",
+    "learningUrl": "https://www.paho.org/",
+    "subjects": [
+      "Public Mental Health",
+      "Community Wellbeing",
+      "Health Policy"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept19-domestika",
+    "institutionKey": "domestika",
+    "departmentId": "dept-19",
+    "description": "Creative courses in fashion illustration, pattern making, textile design, and styling.",
+    "learningUrl": "https://www.domestika.org/",
+    "subjects": [
+      "Fashion Illustration",
+      "Pattern Making",
+      "Textile Design",
+      "Styling"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
