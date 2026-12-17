@@ -1766,6 +1766,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept8-sdg-academy",
+    "institutionKey": "sdg academy",
+    "departmentId": "dept-8",
+    "description": "Educational platform of the UN Sustainable Development Solutions Network.",
+    "learningUrl": "https://sdgacademy.org/",
+    "subjects": [
+      "Sustainable Development",
+      "Climate Action",
+      "Urban Sustainability",
+      "SDGs"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept8-openlearn-environment",
+    "institutionKey": "openlearn environment",
+    "departmentId": "dept-8",
+    "description": "Free environmental science, ecology, and sustainability courses from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/nature-environment",
+    "subjects": [
+      "Ecology",
+      "Conservation",
+      "Climate Science",
+      "Energy"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
