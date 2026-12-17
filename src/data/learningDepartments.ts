@@ -171,6 +171,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Manufacturing",
       "Technical Trades"
     ]
+  },
+  {
+    "id": "dept-10",
+    "number": 10,
+    "slug": "finance-accounting-economics",
+    "name": "Finance, Accounting & Economics",
+    "shortName": "Finance",
+    "description": "Financial accounting, corporate finance, investment analysis, macroeconomics, and personal financial literacy.",
+    "iconName": "Landmark",
+    "accentBg": "bg-cyan-50",
+    "accentText": "text-cyan-700",
+    "learningAreas": [
+      "Accounting",
+      "Corporate Finance",
+      "Economics",
+      "Financial Modeling",
+      "Investment Management",
+      "Public Finance"
+    ]
   }
 ]
 
