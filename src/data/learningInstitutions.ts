@@ -2964,6 +2964,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-psychology",
+    "name": "FutureLearn Psychology",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Online courses in psychology, counselling foundations, and mental health.",
+    "departments": [
+      "dept-18"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
