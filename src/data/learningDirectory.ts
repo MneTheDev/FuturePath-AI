@@ -1493,6 +1493,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept7-unicef-agora",
+    "institutionKey": "unicef agora",
+    "departmentId": "dept-7",
+    "description": "Free UNICEF courses on education in emergencies, early childhood learning, and inclusive schools.",
+    "learningUrl": "https://agora.unicef.org/",
+    "subjects": [
+      "Early Childhood Education",
+      "Education in Emergencies",
+      "Inclusive Learning"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept7-unesco-education",
+    "institutionKey": "unesco education",
+    "departmentId": "dept-7",
+    "description": "Global education policy, teacher capacity, and open educational resources from UNESCO.",
+    "learningUrl": "https://www.unesco.org/en/education",
+    "subjects": [
+      "Education Policy",
+      "ESD",
+      "Teacher Development",
+      "Literacy"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
