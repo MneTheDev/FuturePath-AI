@@ -2737,6 +2737,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept12-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-12",
+    "description": "Courses in architecture, construction project management, and urban development.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Architecture",
+      "Built Environment",
+      "Project Management"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept12-osha-training",
+    "institutionKey": "osha training",
+    "departmentId": "dept-12",
+    "description": "Occupational Safety and Health Administration workplace and construction safety resources.",
+    "learningUrl": "https://www.osha.gov/training",
+    "subjects": [
+      "Workplace Safety",
+      "Hazard Recognition",
+      "Construction Compliance"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
