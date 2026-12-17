@@ -1293,6 +1293,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept6-coursera-health",
+    "institutionKey": "coursera health",
+    "departmentId": "dept-6",
+    "description": "University courses in public health, healthcare management, nutrition, and medical sciences.",
+    "learningUrl": "https://www.coursera.org/browse/health",
+    "subjects": [
+      "Public Health",
+      "Healthcare Management",
+      "Nutrition",
+      "Epidemiology"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept6-edx-health",
+    "institutionKey": "edx health",
+    "departmentId": "dept-6",
+    "description": "Online health, medicine, and bioethics courses from leading medical schools.",
+    "learningUrl": "https://www.edx.org/learn/health",
+    "subjects": [
+      "Global Health",
+      "Medicine",
+      "Bioethics",
+      "Nutrition"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
