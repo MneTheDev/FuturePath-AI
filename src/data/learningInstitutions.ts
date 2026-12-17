@@ -2913,6 +2913,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-openlearn-psychology",
+    "name": "OpenLearn Psychology",
+    "officialWebsite": "https://www.open.edu/openlearn/",
+    "logo": null,
+    "description": "Free psychology, mental health, and human behaviour courses from The Open University.",
+    "departments": [
+      "dept-18"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
