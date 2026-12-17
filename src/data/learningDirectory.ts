@@ -2352,6 +2352,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept10-world-bank-olc",
+    "institutionKey": "world bank open learning campus",
+    "departmentId": "dept-10",
+    "description": "Free development economics, public finance, and financial inclusion courses.",
+    "learningUrl": "https://olc.worldbank.org/",
+    "subjects": [
+      "Development Economics",
+      "Public Finance",
+      "Financial Inclusion"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept10-imf-training",
+    "institutionKey": "imf training",
+    "departmentId": "dept-10",
+    "description": "International Monetary Fund capacity development and macroeconomic policy courses.",
+    "learningUrl": "https://www.imf.org/en/Capacity-Development/Training",
+    "subjects": [
+      "Macroeconomics",
+      "Fiscal Policy",
+      "Monetary Policy",
+      "Public Debt"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
