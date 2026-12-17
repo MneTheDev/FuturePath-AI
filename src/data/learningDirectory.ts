@@ -703,6 +703,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept3-berklee-online",
+    "institutionKey": "berklee online",
+    "departmentId": "dept-3",
+    "description": "Online music production, songwriting, and music business education from Berklee College of Music.",
+    "learningUrl": "https://online.berklee.edu/",
+    "subjects": [
+      "Music Production",
+      "Songwriting",
+      "Audio Engineering",
+      "Music Business"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept3-coursera-arts",
+    "institutionKey": "coursera arts & humanities",
+    "departmentId": "dept-3",
+    "description": "University courses in design, music, film, and creative arts.",
+    "learningUrl": "https://www.coursera.org/browse/arts-and-humanities",
+    "subjects": [
+      "Design",
+      "Music",
+      "Art History",
+      "Creative Writing"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
