@@ -431,6 +431,31 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-futurelearn",
+    "name": "FutureLearn",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Online business, leadership, and career development courses from global universities.",
+    "departments": [
+      "dept-2",
+      "dept-5",
+      "dept-10",
+      "dept-11",
+      "dept-12",
+      "dept-15",
+      "dept-17",
+      "dept-19",
+      "dept-20"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
