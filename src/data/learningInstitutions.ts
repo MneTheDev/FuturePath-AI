@@ -1178,6 +1178,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-harvard-medical-school",
+    "name": "Harvard Medical School",
+    "officialWebsite": "https://hms.harvard.edu/",
+    "logo": null,
+    "description": "Harvard Medical School HMX online medical science courses for learners and professionals.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
