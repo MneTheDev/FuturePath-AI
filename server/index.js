@@ -46,7 +46,7 @@ if (!AZURE_ENDPOINT || !AZURE_KEY || !AZURE_DEPLOYMENT) {
 
 const app = express()
 app.use(cors())
-app.use(express.json())
+app.use(express.json({ limit: '100kb' }))
 
 const parseJsonFromText = (text) => {
   if (!text) return null
@@ -82,8 +82,11 @@ const buildPrompt = ({ profile, mode, scenario, compareA, compareB }) => {
 }
 
 app.post('/api/ai-career-agent', async (req, res) => {
-  const { profile, mode = 'plan', scenario = '', compareA = '', compareB = '' } = req.body
-  if (mode === 'plan' && !profile) {
+  const { profile, mode = 'plan', scenario = '', compareA = '', compareB = '' } = req.body || {}
+  if (!['plan', 'scenario', 'compare'].includes(mode)) {
+    return res.status(400).json({ error: 'Invalid mode' })
+  }
+  if ((mode === 'plan' || mode === 'scenario') && !profile) {
     return res.status(400).json({ error: 'Missing profile data' })
   }
 
@@ -109,15 +112,15 @@ app.post('/api/ai-career-agent', async (req, res) => {
 
     const text = response.choices?.[0]?.message?.content || ''
     if (!text.trim()) {
-      console.error('Azure response was empty', JSON.stringify(response, null, 2))
+      console.error('Azure response was empty')
       return res.status(502).json({ error: 'Azure OpenAI returned an empty response' })
     }
 
     const result = parseJsonFromText(text)
     return res.json({ raw: text, result: result ?? { raw: text } })
   } catch (error) {
-    console.error('AI error:', error)
-    return res.status(500).json({ error: error.message || 'AI request failed' })
+    console.error('AI error:', error?.message || 'Unknown error')
+    return res.status(500).json({ error: 'AI request failed' })
   }
 })
 
