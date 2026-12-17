@@ -2689,6 +2689,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-instituto-cervantes",
+    "name": "Instituto Cervantes",
+    "officialWebsite": "https://www.cervantes.es/",
+    "logo": null,
+    "description": "Official institution dedicated to Spanish language learning and Hispanic culture.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
