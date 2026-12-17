@@ -1728,6 +1728,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "dept8-unep",
+    "institutionKey": "unep",
+    "departmentId": "dept-8",
+    "description": "UN Environment Programme resources on biodiversity, pollution, and environmental governance.",
+    "learningUrl": "https://www.unep.org/",
+    "subjects": [
+      "Environmental Policy",
+      "Biodiversity",
+      "Circular Economy"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept8-fao-elearning",
+    "institutionKey": "fao elearning academy",
+    "departmentId": "dept-8",
+    "description": "Free courses on climate-smart agriculture, forestry, land tenure, and sustainable ecosystems.",
+    "learningUrl": "https://elearning.fao.org/",
+    "subjects": [
+      "Forestry",
+      "Climate Resilience",
+      "Sustainable Land Management"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
