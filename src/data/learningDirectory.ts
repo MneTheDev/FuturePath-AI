@@ -3931,6 +3931,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept17-openlearn",
+    "institutionKey": "openlearn",
+    "departmentId": "dept-17",
+    "description": "Free Open University courses in social care, community leadership, and sociology.",
+    "learningUrl": "https://www.open.edu/openlearn/",
+    "subjects": [
+      "Social Care",
+      "Sociology",
+      "Youth Work"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept17-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-17",
+    "description": "University courses in social work, nonprofit management, and public health.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Social Work",
+      "Nonprofit Management",
+      "Community Health"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
