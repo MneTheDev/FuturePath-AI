@@ -1762,6 +1762,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-acca",
+    "name": "ACCA",
+    "officialWebsite": "https://www.accaglobal.com/",
+    "logo": null,
+    "description": "Association of Chartered Certified Accountants global resources and qualification pathways.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
