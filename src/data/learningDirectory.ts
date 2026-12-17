@@ -3738,6 +3738,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept16-coursera-languages",
+    "institutionKey": "coursera languages",
+    "departmentId": "dept-16",
+    "description": "University language, business English, and cross-cultural communication courses.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Business English",
+      "Chinese",
+      "Korean",
+      "Communication"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept16-futurelearn-languages",
+    "institutionKey": "futurelearn languages",
+    "departmentId": "dept-16",
+    "description": "Online language and culture courses from international universities.",
+    "learningUrl": "https://www.futurelearn.com/subjects/language-courses",
+    "subjects": [
+      "English",
+      "Spanish",
+      "Italian",
+      "Intercultural Communication"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
