@@ -1386,6 +1386,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-european-school-education-platform",
+    "name": "European School Education Platform",
+    "officialWebsite": "https://school-education.ec.europa.eu/",
+    "logo": null,
+    "description": "Professional development courses, communities, and teaching materials for school educators.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
