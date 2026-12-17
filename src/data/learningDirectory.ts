@@ -4312,6 +4312,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept19-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-19",
+    "description": "Online courses in sustainable fashion, beauty science, and holistic wellbeing.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Sustainable Fashion",
+      "Textiles",
+      "Wellbeing"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept19-skillshare",
+    "institutionKey": "skillshare",
+    "departmentId": "dept-19",
+    "description": "Project-based classes in fashion sketching, sewing, surface pattern design, and branding.",
+    "learningUrl": "https://www.skillshare.com/",
+    "subjects": [
+      "Fashion Sketching",
+      "Surface Design",
+      "Creative Branding"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
