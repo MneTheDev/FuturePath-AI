@@ -1813,6 +1813,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-coursera-finance",
+    "name": "Coursera Finance",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University courses in corporate finance, financial markets, and accounting.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
