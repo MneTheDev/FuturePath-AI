@@ -1607,6 +1607,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-coursera-engineering",
+    "name": "Coursera Engineering",
+    "officialWebsite": "https://www.coursera.org/",
+    "logo": null,
+    "description": "University engineering courses in robotics, CAD, renewable energy, and systems engineering.",
+    "departments": [
+      "dept-9"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
