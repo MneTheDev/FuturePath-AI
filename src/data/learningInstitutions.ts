@@ -2587,6 +2587,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-poynter",
+    "name": "Poynter",
+    "officialWebsite": "https://www.poynter.org/",
+    "logo": null,
+    "description": "Journalism training institute offering courses on reporting, editing, and fact-checking.",
+    "departments": [
+      "dept-15"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
