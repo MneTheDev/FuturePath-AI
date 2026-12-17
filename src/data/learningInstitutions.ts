@@ -1042,6 +1042,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-openwho",
+    "name": "OpenWHO",
+    "officialWebsite": "https://openwho.org/",
+    "logo": null,
+    "description": "WHO interactive web-based platform offering free public health and outbreak response courses.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
