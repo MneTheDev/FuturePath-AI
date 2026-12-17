@@ -1138,6 +1138,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept5-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-5",
+    "description": "Online courses in exercise physiology, sports nutrition, and athletic performance.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Exercise Science",
+      "Sports Nutrition",
+      "Coaching"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept5-edx",
+    "institutionKey": "edx",
+    "departmentId": "dept-5",
+    "description": "University courses on sports science, biomechanics, and fitness.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Sports Science",
+      "Biomechanics",
+      "Nutrition"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
