@@ -1025,6 +1025,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-who-academy",
+    "name": "WHO Academy",
+    "officialWebsite": "https://www.whoacademy.org/",
+    "logo": null,
+    "description": "World Health Organization lifelong learning center for health workers and global health professionals.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
