@@ -34,28 +34,26 @@ const CAREER_LIBRARY = {
 }
 
 const LEARNING_RECOMMENDATIONS = [
-  { title: 'Professional Software Developer Path', source: 'FuturePath Learn', tag: 'Course' },
-  { title: 'Certified Data Analyst Bootcamp', source: 'Partner Academy', tag: 'Certification' },
-  { title: 'Intro to Cybersecurity Fundamentals', source: 'Online Workshop', tag: 'Resource' },
-  { title: 'Accounting & Finance Basics', source: 'Essentials Track', tag: 'Course' },
+  { title: 'Software Development Learning Paths', source: 'External Directory (Technology & IT)', tag: 'Directory' },
+  { title: 'Data & Analytics Training', source: 'External Directory (Technology & IT)', tag: 'Directory' },
+  { title: 'Cybersecurity Fundamentals', source: 'External Directory (Technology & IT)', tag: 'Directory' },
+  { title: 'Accounting & Finance Foundations', source: 'External Directory (Finance)', tag: 'Directory' },
 ]
 
 const JOB_MATCHES = [
-  { title: 'Junior Software Engineer', company: 'TechWave', type: 'FULL-TIME', location: 'Mbabane' },
-  { title: 'Data Insights Analyst', company: 'SmartGov', type: 'INTERNSHIP', location: 'Manzini' },
-  { title: 'Security Analyst Trainee', company: 'SecureNet', type: 'PART-TIME', location: 'Remote' },
+  { title: 'Junior Software Engineer', company: 'Sample Tech Role', type: 'FULL-TIME', location: 'Mbabane' },
+  { title: 'Data Insights Analyst', company: 'Sample Analytics Role', type: 'INTERNSHIP', location: 'Manzini' },
+  { title: 'Security Analyst Trainee', company: 'Sample Security Role', type: 'PART-TIME', location: 'Remote' },
 ]
 
 const INTERNSHIP_MATCHES = [
-  { title: 'IT Support Intern', company: 'Eswatini Digital', duration: '3 months' },
-  { title: 'Marketing Data Intern', company: 'EduMetrics', duration: '4 months' },
-  { title: 'Cyber Defense Intern', company: 'SafeOps', duration: '6 months' },
+  { title: 'IT Support Intern', company: 'Sample ICT Track', duration: '3 months' },
+  { title: 'Marketing Data Intern', company: 'Sample Marketing Track', duration: '4 months' },
+  { title: 'Cyber Defense Intern', company: 'Sample Security Track', duration: '6 months' },
 ]
 
 const SCHOLARSHIPS = [
-  { title: 'FuturePath Career Grant', provider: 'FuturePath Foundation', amount: 'E6,000', deadline: 'June 30' },
-  { title: 'Tech Skills Scholarship', provider: 'Digital Eswatini', amount: 'E10,000', deadline: 'July 12' },
-  { title: 'Women in Data Bursary', provider: 'EduGrow', amount: 'E8,500', deadline: 'August 1' },
+  { title: 'Explore external bursaries & scholarships', provider: 'Check official university & ministry portals', amount: 'Varies', deadline: 'Check provider' },
 ]
 
 const SCENARIOS = [
@@ -262,15 +260,24 @@ export function AICopilotPage() {
 
       <div className="grid gap-4">
         <div className="card">
-          <h2 className="font-bold text-base mb-3">Tell the Copilot about you</h2>
+          <h2 className="font-bold text-base mb-1">Tell the Copilot about you</h2>
+          <p className="text-xs text-[--on-surf-v] mb-3">
+            Career details you submit here may be sent to our AI Career Copilot service to generate
+            recommendations. Name and Age are optional — avoid entering sensitive personal IDs. See
+            our{' '}
+            <a href="/privacy-policy" className="text-[--primary] font-semibold underline">
+              Privacy Policy
+            </a>
+            .
+          </p>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
             <div>
-              <label className="label">Name</label>
-              <input className="input" value={profile.name} onChange={(e) => setProfile({ ...profile, name: e.target.value })} placeholder="Your full name" />
+              <label htmlFor="ai-name" className="label">Name (Optional)</label>
+              <input id="ai-name" className="input" value={profile.name} onChange={(e) => setProfile({ ...profile, name: e.target.value })} placeholder="Optional display name" />
             </div>
             <div>
-              <label className="label">Age</label>
-              <input className="input" type="number" value={profile.age} onChange={(e) => setProfile({ ...profile, age: e.target.value })} placeholder="e.g. 22" />
+              <label htmlFor="ai-age" className="label">Age (Optional)</label>
+              <input id="ai-age" className="input" type="number" value={profile.age} onChange={(e) => setProfile({ ...profile, age: e.target.value })} placeholder="Optional" />
             </div>
             <div>
               <label className="label">Education Level</label>
