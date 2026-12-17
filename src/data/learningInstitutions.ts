@@ -456,6 +456,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-canva-design-school",
+    "name": "Canva Design School",
+    "officialWebsite": "https://www.canva.com/",
+    "logo": null,
+    "description": "Free tutorials and courses on graphic design, branding, social media visuals, and presentations.",
+    "departments": [
+      "dept-3",
+      "dept-19"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
