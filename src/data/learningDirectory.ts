@@ -2699,6 +2699,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept12-coursera",
+    "institutionKey": "coursera",
+    "departmentId": "dept-12",
+    "description": "University courses in construction project management, scheduling, and civil engineering.",
+    "learningUrl": "https://www.coursera.org/",
+    "subjects": [
+      "Construction Management",
+      "Project Scheduling",
+      "Cost Estimation"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept12-edx",
+    "institutionKey": "edx",
+    "departmentId": "dept-12",
+    "description": "Online courses in sustainable building, structural design, and infrastructure.",
+    "learningUrl": "https://www.edx.org/",
+    "subjects": [
+      "Green Building",
+      "Structural Engineering",
+      "Infrastructure"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
