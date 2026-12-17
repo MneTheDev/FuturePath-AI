@@ -2660,6 +2660,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept12-autodesk-construction",
+    "institutionKey": "autodesk construction learning",
+    "departmentId": "dept-12",
+    "description": "Official Autodesk learning resources for BIM, Revit, and construction management.",
+    "learningUrl": "https://www.autodesk.com/learn",
+    "subjects": [
+      "BIM",
+      "Revit",
+      "Construction Management",
+      "Drafting"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept12-alison-construction",
+    "institutionKey": "alison construction",
+    "departmentId": "dept-12",
+    "description": "Online courses in construction management, site safety, and building trades.",
+    "learningUrl": "https://alison.com/courses/engineering-and-construction",
+    "subjects": [
+      "Construction Safety",
+      "Site Management",
+      "Building Trades"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
