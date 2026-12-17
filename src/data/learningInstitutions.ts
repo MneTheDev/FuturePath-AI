@@ -1161,6 +1161,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-khan-academy-health-medicine",
+    "name": "Khan Academy Health & Medicine",
+    "officialWebsite": "https://www.khanacademy.org/",
+    "logo": null,
+    "description": "Free video lessons on human anatomy, physiology, and diseases.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
