@@ -2468,6 +2468,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept11-cothm",
+    "institutionKey": "cothm",
+    "departmentId": "dept-11",
+    "description": "College of Tourism & Hotel Management offering hospitality and culinary programs.",
+    "learningUrl": "https://www.cothm.edu.pk/",
+    "subjects": [
+      "Hotel Management",
+      "Culinary Arts",
+      "Travel & Tourism"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept11-ahlei",
+    "institutionKey": "ahlei",
+    "departmentId": "dept-11",
+    "description": "American Hotel & Lodging Educational Institute hospitality training and certifications.",
+    "learningUrl": "https://ahlei.org/",
+    "subjects": [
+      "Hotel Operations",
+      "Front Office",
+      "Hospitality Supervision"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
