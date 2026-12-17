@@ -1195,6 +1195,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-johns-hopkins-university",
+    "name": "Johns Hopkins University",
+    "officialWebsite": "https://www.jhu.edu/",
+    "logo": null,
+    "description": "Johns Hopkins public health, epidemiology, and medical data science courses on Coursera.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
