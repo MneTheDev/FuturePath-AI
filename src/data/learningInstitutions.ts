@@ -1316,6 +1316,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-futurelearn-teaching",
+    "name": "FutureLearn Teaching",
+    "officialWebsite": "https://www.futurelearn.com/",
+    "logo": null,
+    "description": "Continuing professional development courses for teachers and educators.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
