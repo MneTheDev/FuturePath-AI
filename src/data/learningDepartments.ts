@@ -38,6 +38,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Sales & CRM",
       "Operations"
     ]
+  },
+  {
+    "id": "dept-3",
+    "number": 3,
+    "slug": "arts-design-creative-media",
+    "name": "Arts, Design & Creative Media",
+    "shortName": "Arts & Design",
+    "description": "Graphic design, 3D animation, visual arts, music production, and creative storytelling from global studios and schools.",
+    "iconName": "Palette",
+    "accentBg": "bg-purple-50",
+    "accentText": "text-purple-700",
+    "learningAreas": [
+      "Graphic Design",
+      "3D & Animation",
+      "Illustration",
+      "Music & Audio",
+      "Art History",
+      "Creative Direction"
+    ]
   }
 ]
 
