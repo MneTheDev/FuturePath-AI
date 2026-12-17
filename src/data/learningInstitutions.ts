@@ -2068,6 +2068,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-autodesk-construction-learning",
+    "name": "Autodesk Construction Learning",
+    "officialWebsite": "https://www.autodesk.com/",
+    "logo": null,
+    "description": "Official Autodesk learning resources for BIM, Revit, and construction management.",
+    "departments": [
+      "dept-12"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
