@@ -2235,6 +2235,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept10-khan-economics",
+    "institutionKey": "khan academy economics & finance",
+    "departmentId": "dept-10",
+    "description": "Free lessons in microeconomics, macroeconomics, banking, and capital markets.",
+    "learningUrl": "https://www.khanacademy.org/economics-finance-domain",
+    "subjects": [
+      "Microeconomics",
+      "Macroeconomics",
+      "Finance & Capital Markets"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  },
+  {
+    "id": "dept10-coursera-finance",
+    "institutionKey": "coursera finance",
+    "departmentId": "dept-10",
+    "description": "University courses in corporate finance, financial markets, and accounting.",
+    "learningUrl": "https://www.coursera.org/browse/business/finance",
+    "subjects": [
+      "Corporate Finance",
+      "Financial Markets",
+      "Accounting",
+      "Valuation"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
