@@ -1915,6 +1915,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-un-tourism",
+    "name": "UN Tourism",
+    "officialWebsite": "https://www.unwto.org/",
+    "logo": null,
+    "description": "United Nations World Tourism Organization portal for global tourism insights and initiatives.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
