@@ -1505,6 +1505,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-environment",
+    "name": "edX Environment",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online courses on environmental policy, clean energy, and sustainable development.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
