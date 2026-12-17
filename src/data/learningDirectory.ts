@@ -3004,6 +3004,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept13-icrc",
+    "institutionKey": "icrc",
+    "departmentId": "dept-13",
+    "description": "International Committee of the Red Cross resources on international humanitarian law.",
+    "learningUrl": "https://www.icrc.org/",
+    "subjects": [
+      "Humanitarian Law",
+      "Conflict Protection",
+      "Humanitarian Action"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept13-unitar",
+    "institutionKey": "unitar",
+    "departmentId": "dept-13",
+    "description": "UN Institute for Training and Research offering courses in diplomacy, law, and governance.",
+    "learningUrl": "https://unitar.org/",
+    "subjects": [
+      "Diplomacy",
+      "International Law",
+      "Public Governance",
+      "Peacekeeping"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
