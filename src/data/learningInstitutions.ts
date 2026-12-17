@@ -2017,6 +2017,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-hospitality",
+    "name": "Alison Hospitality",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Self-paced courses in hotel management, tourism, and food safety.",
+    "departments": [
+      "dept-11"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
