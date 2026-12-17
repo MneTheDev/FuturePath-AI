@@ -76,6 +76,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Smallholder Farming",
       "Climate-Smart Agriculture"
     ]
+  },
+  {
+    "id": "dept-5",
+    "number": 5,
+    "slug": "sports-fitness",
+    "name": "Sports & Fitness",
+    "shortName": "Sports & Fitness",
+    "description": "Sports coaching, athletic performance, football administration, fitness training, and sports psychology.",
+    "iconName": "Trophy",
+    "accentBg": "bg-amber-50",
+    "accentText": "text-amber-700",
+    "learningAreas": [
+      "Sports Coaching",
+      "Football Education",
+      "Athletics",
+      "Exercise Science",
+      "Sports Psychology",
+      "Sports Management"
+    ]
   }
 ]
 
