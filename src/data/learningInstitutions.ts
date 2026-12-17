@@ -2224,6 +2224,25 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-yale-open-courses",
+    "name": "Yale Open Courses",
+    "officialWebsite": "https://oyc.yale.edu/",
+    "logo": null,
+    "description": "Free recorded Yale lectures on political philosophy, moral foundations, and law.",
+    "departments": [
+      "dept-13",
+      "dept-14",
+      "dept-18"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
