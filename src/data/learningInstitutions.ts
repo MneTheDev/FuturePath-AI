@@ -716,6 +716,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-wageningen-university",
+    "name": "Wageningen University",
+    "officialWebsite": "https://www.wur.nl/",
+    "logo": null,
+    "description": "Agricultural, food, and environmental sciences university offering research and online programs.",
+    "departments": [
+      "dept-4",
+      "dept-8"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
