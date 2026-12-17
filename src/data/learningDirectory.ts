@@ -4541,6 +4541,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept20-alison",
+    "institutionKey": "alison",
+    "departmentId": "dept-20",
+    "description": "Self-paced courses in supply chain management, warehousing, and fleet operations.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "Supply Chain Management",
+      "Warehousing",
+      "Fleet Management"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept20-openlearn",
+    "institutionKey": "openlearn",
+    "departmentId": "dept-20",
+    "description": "Free Open University courses in operations, transport, and global supply chains.",
+    "learningUrl": "https://www.open.edu/openlearn/",
+    "subjects": [
+      "Operations Management",
+      "Supply Chains",
+      "Transport"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
