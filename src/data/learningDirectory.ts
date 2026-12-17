@@ -2506,6 +2506,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept11-worldchefs-academy",
+    "institutionKey": "worldchefs academy",
+    "departmentId": "dept-11",
+    "description": "Free foundational culinary training app and online curriculum from Worldchefs.",
+    "learningUrl": "https://worldchefsacademy.com/",
+    "subjects": [
+      "Culinary Foundations",
+      "Food Safety",
+      "Kitchen Operations"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept11-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-11",
+    "description": "Online courses in hospitality, tourism management, and food studies.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Tourism",
+      "Hospitality",
+      "Food Science"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
