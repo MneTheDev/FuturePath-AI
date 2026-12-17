@@ -2825,6 +2825,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-sacap",
+    "name": "SACAP",
+    "officialWebsite": "https://www.sacap.edu.za/",
+    "logo": null,
+    "description": "South African College of Applied Psychology offering applied social science and counselling programs.",
+    "departments": [
+      "dept-17",
+      "dept-18"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
