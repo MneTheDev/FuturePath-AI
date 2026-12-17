@@ -1420,6 +1420,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-un-cc-e-learn",
+    "name": "UN CC:e-Learn",
+    "officialWebsite": "https://unccelearn.org/",
+    "logo": null,
+    "description": "One UN Climate Change Learning Partnership offering free certified climate literacy courses.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
