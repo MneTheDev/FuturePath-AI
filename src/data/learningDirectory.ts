@@ -3624,6 +3624,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept16-goethe-institut",
+    "institutionKey": "goethe-institut",
+    "departmentId": "dept-16",
+    "description": "Official German cultural institute offering German language courses and cultural programs.",
+    "learningUrl": "https://www.goethe.de/",
+    "subjects": [
+      "German Language",
+      "German Culture",
+      "Language Exams"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept16-instituto-cervantes",
+    "institutionKey": "instituto cervantes",
+    "departmentId": "dept-16",
+    "description": "Official institution dedicated to Spanish language learning and Hispanic culture.",
+    "learningUrl": "https://www.cervantes.es/",
+    "subjects": [
+      "Spanish Language",
+      "Hispanic Culture",
+      "DELE Prep"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
