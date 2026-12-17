@@ -2117,6 +2117,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept9-futurelearn-engineering",
+    "institutionKey": "futurelearn engineering",
+    "departmentId": "dept-9",
+    "description": "Online engineering and technology courses from international universities.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Engineering",
+      "Automation",
+      "Infrastructure"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept9-khan-academy",
+    "institutionKey": "khan academy",
+    "departmentId": "dept-9",
+    "description": "Free foundational math, physics, and electrical engineering lessons.",
+    "learningUrl": "https://www.khanacademy.org/",
+    "subjects": [
+      "Calculus",
+      "Physics",
+      "Electrical Engineering",
+      "Statics"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
