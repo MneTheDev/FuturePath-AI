@@ -359,6 +359,24 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-hubspot-academy",
+    "name": "HubSpot Academy",
+    "officialWebsite": "https://academy.hubspot.com/",
+    "logo": null,
+    "description": "Free digital marketing, inbound sales, customer service, and CRM training.",
+    "departments": [
+      "dept-2",
+      "dept-15"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
