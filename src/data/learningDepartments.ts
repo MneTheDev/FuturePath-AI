@@ -95,6 +95,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Sports Psychology",
       "Sports Management"
     ]
+  },
+  {
+    "id": "dept-6",
+    "number": 6,
+    "slug": "health-medicine",
+    "name": "Health & Medicine",
+    "shortName": "Health & Medicine",
+    "description": "Public health, clinical foundations, global health emergency response, nutrition, and medical sciences.",
+    "iconName": "HeartPulse",
+    "accentBg": "bg-rose-50",
+    "accentText": "text-rose-700",
+    "learningAreas": [
+      "Public Health",
+      "Epidemiology",
+      "Healthcare Practice",
+      "Medical Sciences",
+      "Community Health",
+      "Nutrition"
+    ]
   }
 ]
 
