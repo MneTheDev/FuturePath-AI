@@ -3778,6 +3778,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept16-alison-languages",
+    "institutionKey": "alison languages",
+    "departmentId": "dept-16",
+    "description": "Self-paced courses in English, French, Spanish, German, and workplace communication.",
+    "learningUrl": "https://alison.com/courses/language",
+    "subjects": [
+      "English",
+      "French",
+      "Spanish",
+      "German"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept17-sweep-academy",
+    "institutionKey": "sweep academy",
+    "departmentId": "dept-17",
+    "description": "Learning platform focused on social work, youth empowerment, and community programs.",
+    "learningUrl": "https://sweep.academy/",
+    "subjects": [
+      "Community Development",
+      "Social Work",
+      "Youth Empowerment"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
