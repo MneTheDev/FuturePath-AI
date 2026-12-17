@@ -1,0 +1,112 @@
+import type {
+  CertificateAvailability,
+  LearningMode,
+  LearningProvider,
+  PriceCategory,
+} from '@/types/learning'
+import { DEPARTMENT_BY_ID, LEARNING_DEPARTMENTS } from './learningDepartments'
+import { INSTITUTION_BY_KEY } from './learningInstitutions'
+
+interface DirectoryEntry {
+  id: string
+  institutionKey: string
+  departmentId: string
+  description: string
+  learningUrl: string
+  subjects: string[]
+  learningMode: LearningMode
+  priceCategory: PriceCategory
+  certificateAvailability: CertificateAvailability
+  beginnerFriendly: boolean | 'Unverified'
+  verified: boolean
+  needsUrlVerification: boolean
+  featured: boolean
+}
+
+const DIRECTORY_ENTRIES: DirectoryEntry[] = [
+  {
+    "id": "dept1-microsoft-learn",
+    "institutionKey": "microsoft learn",
+    "departmentId": "dept-1",
+    "description": "Official Microsoft technical training paths, documentation, and hands-on cloud and developer modules.",
+    "learningUrl": "https://learn.microsoft.com/training/",
+    "subjects": [
+      "Azure",
+      "AI & Machine Learning",
+      "Software Development",
+      "Microsoft 365"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  },
+  {
+    "id": "dept1-cisco-netacad",
+    "institutionKey": "cisco networking academy",
+    "departmentId": "dept-1",
+    "description": "Global IT, networking, and cybersecurity skills-to-jobs program from Cisco.",
+    "learningUrl": "https://www.netacad.com/",
+    "subjects": [
+      "Networking",
+      "Cybersecurity",
+      "Linux",
+      "Python"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
+  }
+]
+
+export const LEARNING_PROVIDERS: LearningProvider[] = DIRECTORY_ENTRIES.map(entry => {
+  const dept = DEPARTMENT_BY_ID.get(entry.departmentId)
+  const inst = INSTITUTION_BY_KEY.get(entry.institutionKey)
+  return {
+    id: entry.id,
+    name: inst?.name ?? entry.institutionKey,
+    departmentId: entry.departmentId,
+    department: dept?.name ?? '',
+    description: entry.description,
+    officialWebsite: inst?.officialWebsite ?? entry.learningUrl,
+    learningUrl: entry.learningUrl,
+    logo: inst?.logo ?? null,
+    subjects: entry.subjects,
+    learningMode: entry.learningMode,
+    priceCategory: entry.priceCategory,
+    certificateAvailability: entry.certificateAvailability,
+    beginnerFriendly: entry.beginnerFriendly,
+    verified: entry.verified,
+    externalProvider: true,
+    needsUrlVerification: entry.needsUrlVerification,
+    featured: entry.featured,
+  }
+})
+
+export function getProvidersByDepartment(departmentId: string): LearningProvider[] {
+  return LEARNING_PROVIDERS.filter(item => item.departmentId === departmentId)
+}
+
+export function getFeaturedProviders(): LearningProvider[] {
+  return LEARNING_PROVIDERS.filter(item => item.featured)
+}
+
+export function getUniqueInstitutionCount(): number {
+  return INSTITUTION_BY_KEY.size
+}
+
+export function getDirectoryStats() {
+  return {
+    totalDepartments: LEARNING_DEPARTMENTS.length,
+    totalProviderRecords: LEARNING_PROVIDERS.length,
+    uniqueInstitutions: getUniqueInstitutionCount(),
+    urlsRequiringVerification: LEARNING_PROVIDERS.filter(p => p.needsUrlVerification).length,
+  }
+}
