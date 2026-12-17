@@ -4579,6 +4579,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept20-futurelearn",
+    "institutionKey": "futurelearn",
+    "departmentId": "dept-20",
+    "description": "Online courses in logistics, procurement, and global trade.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Logistics",
+      "Global Trade",
+      "Procurement"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept20-mit-ocw",
+    "institutionKey": "mit opencourseware",
+    "departmentId": "dept-20",
+    "description": "Open MIT courseware on transportation systems, logistics, and supply chain modeling.",
+    "learningUrl": "https://ocw.mit.edu/",
+    "subjects": [
+      "Transportation Systems",
+      "Logistics Modeling",
+      "Operations Research"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
