@@ -1127,6 +1127,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-alison-health",
+    "name": "Alison Health",
+    "officialWebsite": "https://alison.com/",
+    "logo": null,
+    "description": "Self-paced courses in caregiving, nursing assistance, nutrition, and health literacy.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
