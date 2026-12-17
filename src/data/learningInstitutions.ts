@@ -2156,6 +2156,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-worldskills",
+    "name": "WorldSkills",
+    "officialWebsite": "https://worldskills.org/",
+    "logo": null,
+    "description": "Global organization promoting vocational education, skilled trades, and occupational standards.",
+    "departments": [
+      "dept-12"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
