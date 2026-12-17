@@ -1453,6 +1453,46 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept6-unicef-agora",
+    "institutionKey": "unicef agora",
+    "departmentId": "dept-6",
+    "description": "UNICEF global learning portal covering child health, nutrition, WASH, and humanitarian response.",
+    "learningUrl": "https://agora.unicef.org/",
+    "subjects": [
+      "Child Health",
+      "Nutrition",
+      "WASH",
+      "Immunization"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept7-openlearn-education",
+    "institutionKey": "openlearn education",
+    "departmentId": "dept-7",
+    "description": "Free teacher development, inclusive education, and pedagogy courses from The Open University.",
+    "learningUrl": "https://www.open.edu/openlearn/education-development",
+    "subjects": [
+      "Pedagogy",
+      "Inclusive Education",
+      "Child Development",
+      "Assessment"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
