@@ -3168,6 +3168,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-world-maritime-university",
+    "name": "World Maritime University",
+    "officialWebsite": "https://www.wmu.se/",
+    "logo": null,
+    "description": "Postgraduate maritime and ocean governance university established by the IMO.",
+    "departments": [
+      "dept-20"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
