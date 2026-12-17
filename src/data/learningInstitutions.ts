@@ -340,6 +340,25 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-harvard-online",
+    "name": "Harvard Online",
+    "officialWebsite": "https://pll.harvard.edu/",
+    "logo": null,
+    "description": "Harvard University online courses spanning business, leadership, and public policy.",
+    "departments": [
+      "dept-2",
+      "dept-13",
+      "dept-18"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": "Unverified",
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
