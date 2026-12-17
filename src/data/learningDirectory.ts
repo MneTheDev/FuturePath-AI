@@ -2966,6 +2966,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept13-un-academic-impact",
+    "institutionKey": "un academic impact",
+    "departmentId": "dept-13",
+    "description": "United Nations initiative connecting higher education institutions with global public service goals.",
+    "learningUrl": "https://www.un.org/en/academic-impact",
+    "subjects": [
+      "Global Governance",
+      "SDGs",
+      "International Cooperation"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept13-ohchr",
+    "institutionKey": "un human rights / ohchr",
+    "departmentId": "dept-13",
+    "description": "Office of the High Commissioner for Human Rights resources and international frameworks.",
+    "learningUrl": "https://www.ohchr.org/",
+    "subjects": [
+      "Human Rights Law",
+      "International Treaties",
+      "Advocacy"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
