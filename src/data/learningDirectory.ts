@@ -3353,6 +3353,44 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept15-thomson-foundation",
+    "institutionKey": "thomson foundation journalism now",
+    "departmentId": "dept-15",
+    "description": "Online journalism training for reporters, editors, and digital storytellers.",
+    "learningUrl": "https://www.thomsonfoundation.org/",
+    "subjects": [
+      "Mobile Journalism",
+      "Investigative Reporting",
+      "Media Ethics"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept15-knight-center",
+    "institutionKey": "knight center for journalism",
+    "departmentId": "dept-15",
+    "description": "MOOCs and self-directed courses for journalists worldwide.",
+    "learningUrl": "https://journalismcourses.org/",
+    "subjects": [
+      "Data Journalism",
+      "Digital Storytelling",
+      "Fact-Checking"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Free",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
