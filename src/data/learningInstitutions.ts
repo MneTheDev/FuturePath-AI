@@ -1350,6 +1350,25 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-khan-academy",
+    "name": "Khan Academy",
+    "officialWebsite": "https://www.khanacademy.org/",
+    "logo": null,
+    "description": "Free foundational learning platform and teacher classroom tools across K-12 subjects.",
+    "departments": [
+      "dept-7",
+      "dept-9",
+      "dept-18"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
