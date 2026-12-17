@@ -3237,6 +3237,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "dept14-futurelearn-science",
+    "institutionKey": "futurelearn science",
+    "departmentId": "dept-14",
+    "description": "Online science and research courses from universities and research institutes.",
+    "learningUrl": "https://www.futurelearn.com/",
+    "subjects": [
+      "Genomics",
+      "Earth Sciences",
+      "Scientific Research"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
+  },
+  {
+    "id": "dept14-alison-science",
+    "institutionKey": "alison science",
+    "departmentId": "dept-14",
+    "description": "Self-paced introductory courses in biology, chemistry, physics, and statistics.",
+    "learningUrl": "https://alison.com/",
+    "subjects": [
+      "Biology",
+      "Chemistry",
+      "Physics",
+      "Statistics"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
