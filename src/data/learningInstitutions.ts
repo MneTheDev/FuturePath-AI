@@ -957,6 +957,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-england-football-learning",
+    "name": "England Football Learning",
+    "officialWebsite": "https://learn.englandfootball.com/",
+    "logo": null,
+    "description": "Official FA football coaching, refereeing, and grassroots club development courses.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
