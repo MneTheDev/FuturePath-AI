@@ -2723,6 +2723,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-british-council-learn-english",
+    "name": "British Council Learn English",
+    "officialWebsite": "https://learnenglish.britishcouncil.org/",
+    "logo": null,
+    "description": "Free English grammar, vocabulary, listening, and business English resources.",
+    "departments": [
+      "dept-16"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": true
   }
 ]
 
