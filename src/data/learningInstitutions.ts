@@ -1093,6 +1093,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-health",
+    "name": "edX Health",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "Online health, medicine, and bioethics courses from leading medical schools.",
+    "departments": [
+      "dept-6"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
