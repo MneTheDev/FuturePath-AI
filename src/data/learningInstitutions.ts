@@ -804,6 +804,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-uc-agriculture-and-natural-resources",
+    "name": "UC Agriculture and Natural Resources",
+    "officialWebsite": "https://ucanr.edu/",
+    "logo": null,
+    "description": "University of California agricultural extension publications, pest management, and farming guides.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
