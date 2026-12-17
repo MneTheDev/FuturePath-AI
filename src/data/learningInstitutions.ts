@@ -1437,6 +1437,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-unep",
+    "name": "UNEP",
+    "officialWebsite": "https://www.unep.org/",
+    "logo": null,
+    "description": "UN Environment Programme resources on biodiversity, pollution, and environmental governance.",
+    "departments": [
+      "dept-8"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
