@@ -474,6 +474,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-adobe-learn",
+    "name": "Adobe Learn",
+    "officialWebsite": "https://www.adobe.com/",
+    "logo": null,
+    "description": "Official Adobe tutorials for Photoshop, Illustrator, Premiere Pro, and creative workflows.",
+    "departments": [
+      "dept-3"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
