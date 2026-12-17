@@ -974,6 +974,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-uefa-academy",
+    "name": "UEFA Academy",
+    "officialWebsite": "https://uefaacademy.com/",
+    "logo": null,
+    "description": "UEFA education programs for football management, leadership, and coaching.",
+    "departments": [
+      "dept-5"
+    ],
+    "learningMode": "Blended",
+    "priceCategory": "Paid",
+    "certificateAvailability": "Yes",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
