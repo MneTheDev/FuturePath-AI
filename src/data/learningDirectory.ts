@@ -1059,6 +1059,45 @@ const DIRECTORY_ENTRIES: DirectoryEntry[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "dept5-ioc",
+    "institutionKey": "international olympic committee",
+    "departmentId": "dept-5",
+    "description": "Olympic movement portal with athlete education, sports governance, and coaching initiatives.",
+    "learningUrl": "https://olympics.com/ioc",
+    "subjects": [
+      "Sports Governance",
+      "Athlete Career",
+      "Olympic Studies"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
+  },
+  {
+    "id": "dept5-uk-coaching",
+    "institutionKey": "uk coaching",
+    "departmentId": "dept-5",
+    "description": "Coaching workshops, safeguarding, and practical sport leadership learning resources.",
+    "learningUrl": "https://www.ukcoaching.org/",
+    "subjects": [
+      "Coaching Practice",
+      "Safeguarding",
+      "Athlete Wellbeing",
+      "Leadership"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Mixed",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
