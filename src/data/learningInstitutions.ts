@@ -120,6 +120,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": true
+  },
+  {
+    "id": "inst-the-odin-project",
+    "name": "The Odin Project",
+    "officialWebsite": "https://www.theodinproject.com/",
+    "logo": null,
+    "description": "Open-source full-stack web development curriculum built around real-world coding projects.",
+    "departments": [
+      "dept-1"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "No",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
