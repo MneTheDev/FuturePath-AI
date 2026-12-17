@@ -734,6 +734,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-cgiar",
+    "name": "CGIAR",
+    "officialWebsite": "https://www.cgiar.org/",
+    "logo": null,
+    "description": "Global agricultural research partnership focused on food systems and climate resilience.",
+    "departments": [
+      "dept-4"
+    ],
+    "learningMode": "Unverified",
+    "priceCategory": "Unverified",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": "Unverified",
+    "verified": false,
+    "needsUrlVerification": true,
+    "featured": false
   }
 ]
 
