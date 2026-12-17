@@ -1864,6 +1864,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-corporate-finance-institute",
+    "name": "Corporate Finance Institute",
+    "officialWebsite": "https://corporatefinanceinstitute.com/",
+    "logo": null,
+    "description": "Financial modeling, valuation, Excel, and corporate finance career training.",
+    "departments": [
+      "dept-10"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
