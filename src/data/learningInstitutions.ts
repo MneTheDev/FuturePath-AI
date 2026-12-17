@@ -1299,6 +1299,23 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": true,
     "needsUrlVerification": false,
     "featured": false
+  },
+  {
+    "id": "inst-edx-education",
+    "name": "edX Education",
+    "officialWebsite": "https://www.edx.org/",
+    "logo": null,
+    "description": "University-led courses in learning science, curriculum design, and educational leadership.",
+    "departments": [
+      "dept-7"
+    ],
+    "learningMode": "Online",
+    "priceCategory": "Freemium",
+    "certificateAvailability": "Optional / Paid",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
