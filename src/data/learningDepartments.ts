@@ -114,6 +114,25 @@ export const LEARNING_DEPARTMENTS: LearningDepartment[] = [
       "Community Health",
       "Nutrition"
     ]
+  },
+  {
+    "id": "dept-7",
+    "number": 7,
+    "slug": "education-teaching",
+    "name": "Education & Teaching",
+    "shortName": "Education",
+    "description": "Pedagogy, curriculum design, English language instruction, inclusive education, and digital teaching methods.",
+    "iconName": "BookOpen",
+    "accentBg": "bg-indigo-50",
+    "accentText": "text-indigo-700",
+    "learningAreas": [
+      "Teaching Methods",
+      "Curriculum Design",
+      "TESOL / ELT",
+      "Inclusive Education",
+      "EdTech",
+      "Open Educational Resources"
+    ]
   }
 ]
 
