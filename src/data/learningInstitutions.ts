@@ -768,6 +768,25 @@ export const LEARNING_INSTITUTIONS: LearningInstitution[] = [
     "verified": false,
     "needsUrlVerification": true,
     "featured": false
+  },
+  {
+    "id": "inst-world-bank-open-learning-campus",
+    "name": "World Bank Open Learning Campus",
+    "officialWebsite": "https://olc.worldbank.org/",
+    "logo": null,
+    "description": "Development learning platform covering agriculture, rural development, and food systems.",
+    "departments": [
+      "dept-4",
+      "dept-10",
+      "dept-20"
+    ],
+    "learningMode": "Self-paced",
+    "priceCategory": "Free",
+    "certificateAvailability": "Unverified",
+    "beginnerFriendly": true,
+    "verified": true,
+    "needsUrlVerification": false,
+    "featured": false
   }
 ]
 
