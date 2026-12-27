@@ -11,29 +11,11 @@ interface ProviderCardProps {
   ctaLabel?: 'Explore Courses' | 'Visit Learning Platform'
 }
 
-function getInitials(name: string): string {
+export function getProviderInitials(name: string): string {
   const words = name.replace(/[^a-zA-Z0-9\s]/g, '').trim().split(/\s+/)
+  if (!words[0]) return 'FP'
   if (words.length === 1) return words[0].slice(0, 2).toUpperCase()
   return (words[0][0] + words[1][0]).toUpperCase()
-}
-
-function getLogoData(provider: LearningProvider) {
-  const logoInfo = getProviderLogo(provider.name.toLowerCase().trim())
-  if (logoInfo) {
-    return {
-      src: logoInfo.logoUrl,
-      alt: logoInfo.altText,
-      fallbackSrc: FALLBACK_LOGO,
-    }
-  }
-  if (provider.logo) {
-    return {
-      src: provider.logo,
-      alt: `${provider.name} logo`,
-      fallbackSrc: FALLBACK_LOGO,
-    }
-  }
-  return null
 }
 
 export function ProviderCard({
@@ -49,44 +31,34 @@ export function ProviderCard({
     (provider.certificateAvailability === 'Yes' || provider.certificateAvailability === 'Optional / Paid')
   const isVerifiedBeginner = provider.verified && provider.beginnerFriendly === true
 
-  const [logoState, setLogoState] = useState<'loading' | 'success' | 'error'>('loading')
-  const logoData = getLogoData(provider)
+  const logoInfo = getProviderLogo(provider.name)
+  const logoSrc = logoInfo?.logoUrl ?? provider.logo ?? null
+  const logoAlt = logoInfo?.altText ?? `${provider.name} logo`
+
+  // Single-step error flag prevents any endless fallback error loop
+  const [imgFailed, setImgFailed] = useState(false)
 
   return (
     <article className="bg-white border border-[--outline-v] rounded-2xl p-4 hover:border-[--primary] transition-colors">
       {/* Header row */}
       <div className="flex items-start gap-3 mb-2.5">
-        <div
-          className="w-11 h-11 rounded-xl bg-[--surf-cont] text-[--primary] font-bold text-sm flex items-center justify-center flex-shrink-0 border border-[--outline-v]/40 relative overflow-hidden"
-          aria-hidden="true"
-        >
-          {logoData ? (
-            <>
-              <img
-                src={logoData.src}
-                alt={logoData.alt}
-                className={clsx(
-                  'w-full h-full object-contain rounded-xl transition-opacity',
-                  logoState === 'success' ? 'opacity-100' : 'opacity-0'
-                )}
-                onLoad={() => setLogoState('success')}
-                onError={() => setLogoState('error')}
-              />
-              {logoState !== 'success' && (
-                <img
-                  src={logoData.fallbackSrc}
-                  alt={logoData.alt}
-                  className="w-full h-full object-contain rounded-xl"
-                  onLoad={() => setLogoState('success')}
-                  onError={() => setLogoState('error')}
-                />
-              )}
-              {logoState === 'error' && (
-                <span className="text-xs font-bold">{getInitials(provider.name)}</span>
-              )}
-            </>
+        <div className="w-11 h-11 rounded-xl bg-[--surf-low] text-[--primary] font-bold text-sm flex items-center justify-center flex-shrink-0 border border-[--outline-v]/40 overflow-hidden p-1.5">
+          {logoSrc && !imgFailed ? (
+            <img
+              src={logoSrc}
+              alt={logoAlt}
+              loading="lazy"
+              className="w-full h-full object-contain"
+              onError={() => setImgFailed(true)}
+            />
+          ) : imgFailed ? (
+            <img
+              src={FALLBACK_LOGO}
+              alt={`${provider.name} fallback icon`}
+              className="w-full h-full object-contain"
+            />
           ) : (
-            getInitials(provider.name)
+            <span aria-hidden="true">{getProviderInitials(provider.name)}</span>
           )}
         </div>
 
@@ -99,7 +71,7 @@ export function ProviderCard({
               className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[--surf-low] text-[--on-surf-v] flex-shrink-0"
               title="External educational provider"
             >
-              <Globe size={10} /> External
+              <Globe size={10} aria-hidden="true" /> External
             </span>
           </div>
 
@@ -138,12 +110,12 @@ export function ProviderCard({
           <>
             {hasVerifiedFree && (
               <span className="inline-flex items-center gap-1 tag tag-green text-[10px]">
-                <CheckCircle2 size={10} /> Free Learning
+                <CheckCircle2 size={10} aria-hidden="true" /> Free Learning
               </span>
             )}
             {hasVerifiedFreemium && (
               <span className="inline-flex items-center gap-1 tag tag-blue text-[10px]">
-                <CheckCircle2 size={10} /> Free Audit / Freemium
+                <CheckCircle2 size={10} aria-hidden="true" /> Free Audit / Freemium
               </span>
             )}
             {provider.priceCategory === 'Paid' && (
@@ -153,13 +125,13 @@ export function ProviderCard({
             )}
             {hasVerifiedCert && (
               <span className="inline-flex items-center gap-1 tag tag-purple text-[10px]">
-                <Award size={10} />
+                <Award size={10} aria-hidden="true" />
                 {provider.certificateAvailability === 'Yes' ? 'Certificates' : 'Optional Paid Cert'}
               </span>
             )}
             {isVerifiedBeginner && (
               <span className="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
-                <Sparkles size={10} /> Beginner-Friendly
+                <Sparkles size={10} aria-hidden="true" /> Beginner-Friendly
               </span>
             )}
             {provider.learningMode !== 'Unverified' && (
@@ -170,7 +142,7 @@ export function ProviderCard({
           </>
         ) : (
           <span className="inline-flex items-center gap-1 text-[10px] font-medium px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
-            <AlertCircle size={10} />
+            <AlertCircle size={10} aria-hidden="true" />
             {provider.needsUrlVerification
               ? 'External portal · Details & learning page unverified'
               : 'External provider · Attributes unverified'}
