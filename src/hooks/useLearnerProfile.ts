@@ -1,171 +1,223 @@
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useCallback, useRef } from 'react'
 import { supabase } from '@/lib/supabase'
 import { useAuthStore } from './useAuthStore'
 import { mockAuth } from '@/lib/mockAuth'
-import type { User } from '@/types'
+import type { CVData, User } from '@/types'
 
 export interface LearnerProfile extends User {
-  cvData?: Record<string, any>
+  cvData?: Partial<CVData>
 }
 
 export interface UseLearnerProfileReturn {
   profile: LearnerProfile | null
   loading: boolean
+  saving: boolean
   error: string | null
-  refetch: () => Promise<void>
+  clearError: () => void
+  refetch: () => Promise<LearnerProfile | null>
   updateProfile: (updates: Partial<LearnerProfile>) => Promise<boolean>
-  updateCVData: (cvData: Record<string, any>) => Promise<boolean>
+  updateCVData: (cvData: Partial<CVData>) => Promise<boolean>
 }
 
 export function useLearnerProfile(): UseLearnerProfileReturn {
   const { user, setUser, useMockAuth } = useAuthStore()
   const [profile, setProfile] = useState<LearnerProfile | null>(null)
   const [loading, setLoading] = useState(true)
+  const [saving, setSaving] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
-  const fetchProfile = useCallback(async () => {
+  const requestCounterRef = useRef(0)
+  const inFlightPromiseRef = useRef<Promise<LearnerProfile | null> | null>(null)
+
+  const fetchProfile = useCallback(async (): Promise<LearnerProfile | null> => {
     if (!user) {
       setProfile(null)
       setLoading(false)
-      return
+      setError(null)
+      return null
     }
 
+    if (inFlightPromiseRef.current) {
+      return inFlightPromiseRef.current
+    }
+
+    const requestId = ++requestCounterRef.current
     setLoading(true)
     setError(null)
 
-    try {
-      let profileData: User | null = user
-      let cvData: Record<string, any> | undefined
+    const task = (async (): Promise<LearnerProfile | null> => {
+      try {
+        let profileData: User = user
+        let cvData: Partial<CVData> | undefined
 
-      if (!useMockAuth) {
-        // Fetch fresh profile from Supabase
-        const { data: profileResult, error: profileError } = await supabase
-          .from('profiles')
-          .select('*')
-          .eq('id', user.id)
-          .single()
+        if (!useMockAuth) {
+          const { data: profileResult, error: profileError } = await supabase
+            .from('profiles')
+            .select('*')
+            .eq('id', user.id)
+            .single()
 
-        if (profileError) throw profileError
-        if (profileResult) profileData = profileResult as User
+          if (profileError) {
+            throw new Error('Unable to load your profile right now. Please check your connection and try again.')
+          }
+          if (profileResult) {
+            profileData = profileResult as User
+          }
 
-        // Fetch CV data
-        const { data: cvResult, error: cvError } = await supabase
-          .from('cv_data')
-          .select('data')
-          .eq('user_id', user.id)
-          .single()
+          const { data: cvResult, error: cvError } = await supabase
+            .from('cv_data')
+            .select('data')
+            .eq('user_id', user.id)
+            .single()
 
-        if (cvError && cvError.code !== 'PGRST116') throw cvError
-        if (cvResult?.data) cvData = cvResult.data as Record<string, any>
-      } else {
-        // Mock mode: get user from mock auth
-        const session = mockAuth.getSession()
-        if (session?.user) {
-          profileData = session.user as User
-        }
-        // CV data in mock mode would be in localStorage
-        const mockCV = localStorage.getItem(`mock_cv_${user.id}`)
-        if (mockCV) {
-          try {
-            cvData = JSON.parse(mockCV)
-          } catch {
-            cvData = undefined
+          if (cvError && cvError.code !== 'PGRST116') {
+            throw new Error('Unable to load your saved CV right now. Please try again.')
+          }
+          if (cvResult?.data) {
+            cvData = cvResult.data as Partial<CVData>
+          }
+        } else {
+          const session = mockAuth.getSession()
+          if (session?.user) {
+            profileData = session.user as User
+          }
+          const mockCV = localStorage.getItem(`mock_cv_${user.id}`)
+          if (mockCV) {
+            try {
+              cvData = JSON.parse(mockCV) as Partial<CVData>
+            } catch {
+              cvData = undefined
+            }
           }
         }
-      }
 
-      if (profileData) {
-        setProfile({ ...profileData, cvData })
+        const merged: LearnerProfile = { ...profileData, cvData }
+        if (requestId === requestCounterRef.current) {
+          setProfile(merged)
+        }
+        return merged
+      } catch (err: any) {
+        if (requestId === requestCounterRef.current) {
+          const friendlyMessage =
+            err instanceof Error && err.message.startsWith('Unable to load')
+              ? err.message
+              : 'Unable to load your profile right now. Please check your connection and try again.'
+          setError(friendlyMessage)
+          setProfile(prev => prev ?? { ...user, cvData: undefined })
+        }
+        return null
+      } finally {
+        if (requestId === requestCounterRef.current) {
+          setLoading(false)
+        }
+        inFlightPromiseRef.current = null
       }
-    } catch (err: any) {
-      console.error('Failed to fetch learner profile:', err)
-      setError(err.message || 'Failed to load profile')
-      setProfile({ ...user, cvData: undefined })
-    } finally {
-      setLoading(false)
-    }
-  }, [user, useMockAuth])
+    })()
+
+    inFlightPromiseRef.current = task
+    return task
+  }, [user?.id, useMockAuth])
 
   useEffect(() => {
     fetchProfile()
   }, [fetchProfile])
 
-  const refetch = useCallback(async () => {
-    await fetchProfile()
+  const clearError = useCallback(() => setError(null), [])
+
+  const refetch = useCallback(async (): Promise<LearnerProfile | null> => {
+    return fetchProfile()
   }, [fetchProfile])
 
-  const updateProfile = useCallback(async (updates: Partial<LearnerProfile>): Promise<boolean> => {
-    if (!user) return false
+  const updateProfile = useCallback(
+    async (updates: Partial<LearnerProfile>): Promise<boolean> => {
+      if (!user) return false
 
-    try {
-      if (!useMockAuth) {
-        const { error } = await supabase
-          .from('profiles')
-          .update(updates)
-          .eq('id', user.id)
+      setSaving(true)
+      setError(null)
+      const { cvData: _, ...profileUpdates } = updates
 
-        if (error) throw error
-      } else {
-        // Update mock user
-        const session = mockAuth.getSession()
-        if (session) {
-          const updatedUser = { ...session.user, ...updates }
-          session.user = updatedUser as any
-          mockAuth.setSession(session)
+      try {
+        if (!useMockAuth) {
+          const { error: updateError } = await supabase
+            .from('profiles')
+            .update(profileUpdates)
+            .eq('id', user.id)
+
+          if (updateError) {
+            throw new Error('Could not save your profile changes. Please try again.')
+          }
+        } else {
+          const session = mockAuth.getSession()
+          if (session) {
+            session.user = { ...session.user, ...profileUpdates } as any
+            mockAuth.setSession(session)
+          }
+          const users = mockAuth.getUsers()
+          const idx = users.findIndex(u => u.id === user.id)
+          if (idx !== -1) {
+            users[idx] = { ...users[idx], ...profileUpdates } as any
+            mockAuth.saveUsers(users)
+          }
         }
-        const users = mockAuth.getUsers()
-        const idx = users.findIndex(u => u.id === user.id)
-        if (idx !== -1) {
-          users[idx] = { ...users[idx], ...updates } as any
-          mockAuth.saveUsers(users)
+
+        setProfile(prev => (prev ? { ...prev, ...profileUpdates } : null))
+        setUser({ ...user, ...profileUpdates })
+        return true
+      } catch {
+        setError('Could not save your profile changes. Please check your connection and try again.')
+        return false
+      } finally {
+        setSaving(false)
+      }
+    },
+    [user, useMockAuth, setUser]
+  )
+
+  const updateCVData = useCallback(
+    async (cvData: Partial<CVData>): Promise<boolean> => {
+      if (!user) return false
+
+      setSaving(true)
+      setError(null)
+
+      try {
+        if (!useMockAuth) {
+          const { error: upsertError } = await supabase
+            .from('cv_data')
+            .upsert(
+              {
+                user_id: user.id,
+                data: cvData,
+                updated_at: new Date().toISOString(),
+              },
+              { onConflict: 'user_id' }
+            )
+
+          if (upsertError) {
+            throw new Error('Could not save your CV. Please try again.')
+          }
+        } else {
+          localStorage.setItem(`mock_cv_${user.id}`, JSON.stringify(cvData))
         }
+
+        setProfile(prev => (prev ? { ...prev, cvData } : null))
+        return true
+      } catch {
+        setError('Could not save your CV. Please check your connection and try again.')
+        return false
+      } finally {
+        setSaving(false)
       }
-
-      // Update local state
-      setProfile((prev: LearnerProfile | null) => prev ? { ...prev, ...updates } : null)
-      const { cvData: _, ...userUpdates } = updates
-      const updatedUser: User | null = user ? { ...user, ...userUpdates } : null
-      setUser(updatedUser)
-      return true
-    } catch (err: any) {
-      console.error('Failed to update profile:', err)
-      setError(err.message || 'Failed to update profile')
-      return false
-    }
-  }, [user, useMockAuth, setUser])
-
-  const updateCVData = useCallback(async (cvData: Record<string, any>): Promise<boolean> => {
-    if (!user) return false
-
-    try {
-      if (!useMockAuth) {
-        const { error } = await supabase
-          .from('cv_data')
-          .upsert({
-            user_id: user.id,
-            data: cvData,
-            updated_at: new Date().toISOString(),
-          })
-          .eq('user_id', user.id)
-
-        if (error) throw error
-      } else {
-        localStorage.setItem(`mock_cv_${user.id}`, JSON.stringify(cvData))
-      }
-
-      setProfile(prev => prev ? { ...prev, cvData } : null)
-      return true
-    } catch (err: any) {
-      console.error('Failed to update CV data:', err)
-      setError(err.message || 'Failed to update CV')
-      return false
-    }
-  }, [user, useMockAuth])
+    },
+    [user, useMockAuth]
+  )
 
   return {
     profile,
     loading,
+    saving,
     error,
+    clearError,
     refetch,
     updateProfile,
     updateCVData,
