@@ -61,12 +61,17 @@ const LOCAL_LOGO_BY_KEY: Record<string, { path: string; label: string }> = {
   'khan academy': { path: '/logos/khanacademy.svg', label: 'Khan Academy' },
   'khan academy science': { path: '/logos/khanacademy.svg', label: 'Khan Academy Science' },
   'khan academy economics & finance': { path: '/logos/khanacademy.svg', label: 'Khan Academy Economics & Finance' },
+  'adobe learn': { path: '/logos/adobe.svg', label: 'Adobe Learn' },
+  'aws skill builder': { path: '/logos/amazon-web-services-aws.svg', label: 'AWS Skill Builder' },
   'autodesk learning': { path: '/logos/autodesk.svg', label: 'Autodesk Learning' },
   'autodesk construction learning': { path: '/logos/autodesk.svg', label: 'Autodesk Construction Learning' },
   'siemens learning': { path: '/logos/siemens.svg', label: 'Siemens Learning' },
   'dassault systèmes': { path: '/logos/dassaultsystemes.svg', label: 'Dassault Systèmes' },
   'nasa learning resources': { path: '/logos/nasa.svg', label: 'NASA Learning Resources' },
   'duolingo': { path: '/logos/duolingo.svg', label: 'Duolingo' },
+  'ibm skillsbuild': { path: '/logos/ibm.svg', label: 'IBM SkillsBuild' },
+  'microsoft learn': { path: '/logos/microsoft.svg', label: 'Microsoft Learn' },
+  'oracle university': { path: '/logos/oracle.svg', label: 'Oracle University' },
 }
 
 export const PROVIDER_LOGOS: Record<string, ProviderLogo> = Object.fromEntries(
