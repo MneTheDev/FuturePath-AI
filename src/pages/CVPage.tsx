@@ -1,50 +1,17 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useForm, useFieldArray } from 'react-hook-form'
-import { Plus, Trash2, Eye, Download, Share2, ArrowLeft, ArrowRight, Lightbulb } from 'lucide-react'
+import { Plus, Trash2, Eye, Download, Share2, ArrowLeft, ArrowRight, Lightbulb, RefreshCw, AlertCircle } from 'lucide-react'
 import { generateCVPDF } from '@/lib/cvPDF'
 import { useAuthStore } from '@/hooks/useAuthStore'
 import { useLearnerProfile } from '@/hooks/useLearnerProfile'
-import { supabase } from '@/lib/supabase'
+import { EMPTY_CV, mapProfileToCV, mergeProfileRefreshIntoCV } from '@/lib/profileCVSync'
 import type { CVData } from '@/types'
 import { clsx } from 'clsx'
 import toast from 'react-hot-toast'
 
 const STEPS = ['Personal', 'Education', 'Experience', 'Skills']
 
-const DEFAULT_CV: CVData = {
-  personal: { full_name: '', email: '', phone: '', location: '', summary: '', linkedin: '', website: '' },
-  education: [{ institution: '', degree: '', field: '', start_year: '', end_year: '' }],
-  experience: [],
-  skills: [],
-  certifications: [],
-  references: [],
-  projects: [],
-}
-
 const SUGGESTED_SKILLS = ['Communication', 'Leadership', 'Problem Solving', 'isiSwati', 'Financial Analysis', 'Customer Service', 'Project Management', 'Microsoft Excel', 'AutoCAD', 'Adobe Photoshop']
-
-function mapProfileToCV(profile: any): CVData {
-  if (!profile) return DEFAULT_CV
-
-  return {
-    personal: {
-      full_name: profile.full_name || '',
-      email: profile.email || '',
-      phone: profile.phone || '',
-      location: '',
-      summary: '',
-      linkedin: '',
-      website: '',
-      ...(profile.cvData?.personal || {}),
-    },
-    education: profile.cvData?.education || [{ institution: '', degree: '', field: '', start_year: '', end_year: '' }],
-    experience: profile.cvData?.experience || [],
-    skills: profile.cvData?.skills || [],
-    certifications: profile.cvData?.certifications || [],
-    references: profile.cvData?.references || [],
-    projects: profile.cvData?.projects || [],
-  }
-}
 
 function StepIndicator({ step }: { step: number }) {
   return (
@@ -124,51 +91,95 @@ function CVPreview({ cv }: { cv: CVData }) {
 
 export function CVPage() {
   const { user } = useAuthStore()
-  const { profile, loading: profileLoading, updateCVData } = useLearnerProfile()
+  const {
+    profile,
+    loading: profileLoading,
+    saving,
+    error: profileError,
+    refetch,
+    updateProfile,
+    updateCVData,
+  } = useLearnerProfile()
   const [step, setStep] = useState(0)
   const [preview, setPreview] = useState(false)
   const [skillInput, setSkillInput] = useState('')
   const [skills, setSkills] = useState<string[]>([])
+  const [refreshing, setRefreshing] = useState(false)
+  const initializedForUserRef = useRef<string | null>(null)
 
-  const initialCV = mapProfileToCV(profile)
-
-  const { register, control, watch, getValues, formState: { errors }, reset } = useForm<CVData>({ defaultValues: initialCV })
+  const { register, control, watch, getValues, reset } = useForm<CVData>({
+    defaultValues: EMPTY_CV,
+  })
   const { fields: eduFields, append: appendEdu, remove: removeEdu } = useFieldArray({ control, name: 'education' })
   const { fields: expFields, append: appendExp, remove: removeExp } = useFieldArray({ control, name: 'experience' })
   const { fields: certFields, append: appendCert, remove: removeCert } = useFieldArray({ control, name: 'certifications' })
   const { fields: projFields, append: appendProj, remove: removeProj } = useFieldArray({ control, name: 'projects' })
-  const { fields: refFields, append: appendRef, remove: removeRef } = useFieldArray({ control, name: 'references' })
 
-  // Sync skills state with form
+  // Initialize form & skills once when profile/CV data finishes loading for this user
   useEffect(() => {
-    const formSkills = watch('skills')
-    if (formSkills) setSkills(formSkills)
-  }, [watch])
+    if (profileLoading || !profile) return
+    if (initializedForUserRef.current === profile.id) return
 
-  // Initialize skills from profile data
-  useEffect(() => {
-    if (initialCV.skills && initialCV.skills.length > 0) {
-      setSkills(initialCV.skills)
-    }
-  }, [initialCV])
+    const mapped = mapProfileToCV(profile)
+    reset(mapped)
+    setSkills(mapped.skills || [])
+    initializedForUserRef.current = profile.id
+  }, [profileLoading, profile, reset])
 
-  const cvData = { ...getValues(), skills }
+  const cvData: CVData = { ...getValues(), skills }
 
-  const handleSave = async () => {
-    if (!user) return
+  const handleSave = async (): Promise<boolean> => {
+    if (!user) return false
     const success = await updateCVData(cvData)
-    if (success) toast.success('CV auto-saved ✓')
+    if (success) {
+      toast.success('CV auto-saved ✓')
+    } else {
+      toast.error('Could not save your CV. Please try again.')
+    }
+    return success
   }
 
   const handleNext = async () => {
-    await handleSave()
-    if (step < STEPS.length - 1) { setStep(step + 1); toast.success('Section saved!') }
-    else setPreview(true)
+    const saved = await handleSave()
+    if (!saved) return
+    if (step < STEPS.length - 1) {
+      setStep(step + 1)
+    } else {
+      setPreview(true)
+    }
+  }
+
+  const handleRefreshFromProfile = async () => {
+    if (refreshing) return
+    setRefreshing(true)
+    try {
+      const latest = await refetch()
+      if (!latest) {
+        toast.error('Could not refresh profile details. Please try again.')
+        return
+      }
+      const refreshed = mergeProfileRefreshIntoCV({ ...getValues(), skills }, latest)
+      reset(refreshed)
+      toast.success('Profile details refreshed in your CV')
+    } finally {
+      setRefreshing(false)
+    }
+  }
+
+  const handleSyncPhoneToProfile = async () => {
+    const phoneVal = getValues('personal.phone')?.trim()
+    if (!phoneVal) return
+    const ok = await updateProfile({ phone: phoneVal })
+    if (ok) toast.success('Phone number saved to your main profile')
+    else toast.error('Could not update your main profile')
   }
 
   const addSkill = (s: string) => {
     const trimmed = s.trim()
-    if (trimmed && !skills.includes(trimmed)) { setSkills(prev => [...prev, trimmed]); setSkillInput('') }
+    if (trimmed && !skills.includes(trimmed)) {
+      setSkills(prev => [...prev, trimmed])
+      setSkillInput('')
+    }
   }
 
   // Show loading state while profile is being fetched
@@ -212,8 +223,35 @@ export function CVPage() {
 
   return (
     <div className="p-4 animate-fade-in">
-      <h1 className="text-xl font-bold text-[--primary] mb-1">Build Your CV</h1>
-      <p className="text-sm text-[--on-surf-v] mb-5">Create an ATS-friendly professional CV in minutes.</p>
+      <div className="flex items-start justify-between gap-2 mb-1">
+        <h1 className="text-xl font-bold text-[--primary]">Build Your CV</h1>
+        <button
+          type="button"
+          onClick={handleRefreshFromProfile}
+          disabled={refreshing || saving}
+          className="btn btn-outline btn-sm gap-1.5 flex-shrink-0"
+        >
+          <RefreshCw size={13} className={refreshing ? 'animate-spin' : ''} aria-hidden="true" />
+          {refreshing ? 'Refreshing…' : 'Refresh from Profile'}
+        </button>
+      </div>
+      <p className="text-xs text-[--on-surf-v] mb-4 leading-relaxed">
+        Your CV starts with the information already in your FuturePath profile. Review your details,
+        make any changes, and complete the remaining sections.
+      </p>
+
+      {profileError && (
+        <div role="alert" className="card bg-red-50 border-red-200 text-red-800 mb-4 flex items-start justify-between gap-2">
+          <div className="flex items-start gap-2 text-xs">
+            <AlertCircle size={15} className="flex-shrink-0 mt-0.5" aria-hidden="true" />
+            <span>{profileError}</span>
+          </div>
+          <button type="button" onClick={() => refetch()} className="btn btn-outline btn-sm text-xs flex-shrink-0">
+            Retry
+          </button>
+        </div>
+      )}
+
       <StepIndicator step={step} />
 
       {/* Step 0: Personal */}
@@ -221,28 +259,51 @@ export function CVPage() {
         <div>
           <h3 className="text-base font-bold mb-4">Personal Information</h3>
           <div className="form-group mb-4">
-            <label className="label">Full Name *</label>
-            <input className="input" placeholder="e.g. Sibusiso Dlamini" {...register('personal.full_name', { required: true })} />
+            <div className="flex items-center justify-between mb-1">
+              <label htmlFor="cv-full-name" className="label mb-0">Full Name *</label>
+              {profile?.full_name && <span className="text-[10px] font-semibold text-[--secondary]">Prefilled from profile</span>}
+            </div>
+            <input id="cv-full-name" className="input" placeholder="e.g. Sibusiso Dlamini" {...register('personal.full_name', { required: true })} />
           </div>
           <div className="form-group mb-4">
-            <label className="label">Email Address *</label>
-            <input className="input" type="email" {...register('personal.email', { required: true })} />
+            <div className="flex items-center justify-between mb-1">
+              <label htmlFor="cv-email" className="label mb-0">Email Address *</label>
+              {profile?.email && <span className="text-[10px] font-semibold text-[--secondary]">Prefilled from profile</span>}
+            </div>
+            <input id="cv-email" className="input" type="email" {...register('personal.email', { required: true })} />
           </div>
           <div className="form-group mb-4">
-            <label className="label">Phone Number</label>
-            <input className="input" placeholder="+268 7xxx xxxx" {...register('personal.phone')} />
+            <div className="flex items-center justify-between mb-1">
+              <label htmlFor="cv-phone" className="label mb-0">Phone Number</label>
+              {profile?.phone ? (
+                <span className="text-[10px] font-semibold text-[--secondary]">Prefilled from profile</span>
+              ) : (
+                <span className="text-[10px] font-semibold text-amber-700">Missing in profile</span>
+              )}
+            </div>
+            <input id="cv-phone" className="input" placeholder="+268 7xxx xxxx" {...register('personal.phone')} />
+            {!profile?.phone && watch('personal.phone')?.trim() && (
+              <button
+                type="button"
+                onClick={handleSyncPhoneToProfile}
+                disabled={saving}
+                className="mt-1.5 text-xs font-semibold text-[--primary] hover:underline bg-transparent border-none p-0 cursor-pointer font-sans"
+              >
+                + Also save phone number to my main profile
+              </button>
+            )}
           </div>
           <div className="form-group mb-4">
-            <label className="label">Location</label>
-            <input className="input" placeholder="City, Eswatini" {...register('personal.location')} />
+            <label htmlFor="cv-location" className="label">Location</label>
+            <input id="cv-location" className="input" placeholder="City, Eswatini" {...register('personal.location')} />
           </div>
           <div className="form-group mb-4">
-            <label className="label">LinkedIn URL</label>
-            <input className="input" placeholder="linkedin.com/in/yourname" {...register('personal.linkedin')} />
+            <label htmlFor="cv-linkedin" className="label">LinkedIn URL</label>
+            <input id="cv-linkedin" className="input" placeholder="linkedin.com/in/yourname" {...register('personal.linkedin')} />
           </div>
           <div className="form-group mb-4">
-            <label className="label">Professional Summary</label>
-            <textarea className="input" style={{ minHeight: 90, resize: 'vertical' }}
+            <label htmlFor="cv-summary" className="label">Professional Summary</label>
+            <textarea id="cv-summary" className="input" style={{ minHeight: 90, resize: 'vertical' }}
               placeholder="A concise overview of your professional background, key skills, and career goals…"
               {...register('personal.summary')} />
           </div>
