@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Educational provider icon">
+  <rect width="48" height="48" rx="12" fill="#EFF4FF"/>
+  <path d="M24 12L8 19.5L24 27L40 19.5L24 12Z" stroke="#00355F" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M14 22.5V31.5C14 33.985 18.477 36 24 36C29.523 36 34 33.985 34 31.5V22.5" stroke="#00355F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M38 20.5V29" stroke="#006C49" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
