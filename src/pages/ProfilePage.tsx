@@ -1,7 +1,8 @@
-import { useRef, useState } from 'react'
-import { Camera, Trash2, LogOut, User, Mail, Phone, MapPin, Shield, Loader2 } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { Camera, Trash2, LogOut, User, Mail, Phone, Shield, Loader2, Edit2, Check } from 'lucide-react'
 import { useAuthStore } from '@/hooks/useAuthStore'
 import { useProfile } from '@/hooks/useProfile'
+import { useLearnerProfile } from '@/hooks/useLearnerProfile'
 import { UserAvatar } from '@/components/ui/UserAvatar'
 import { useNavigate, Link } from 'react-router-dom'
 import toast from 'react-hot-toast'
@@ -9,9 +10,38 @@ import toast from 'react-hot-toast'
 export function ProfilePage() {
   const { user, signOut } = useAuthStore()
   const { uploading, uploadAvatar, removeAvatar } = useProfile()
+  const { updateProfile, saving, error: profileError } = useLearnerProfile()
   const fileInputRef = useRef<HTMLInputElement>(null)
   const navigate = useNavigate()
   const [confirmSignOut, setConfirmSignOut] = useState(false)
+  const [editing, setEditing] = useState(false)
+  const [fullNameInput, setFullNameInput] = useState(user?.full_name ?? '')
+  const [phoneInput, setPhoneInput] = useState(user?.phone ?? '')
+
+  useEffect(() => {
+    if (user && !editing) {
+      setFullNameInput(user.full_name ?? '')
+      setPhoneInput(user.phone ?? '')
+    }
+  }, [user, editing])
+
+  const handleSaveProfile = async (e: React.FormEvent) => {
+    e.preventDefault()
+    if (!fullNameInput.trim()) {
+      toast.error('Full name is required')
+      return
+    }
+    const ok = await updateProfile({
+      full_name: fullNameInput.trim(),
+      phone: phoneInput.trim() || undefined,
+    })
+    if (ok) {
+      setEditing(false)
+      toast.success('Profile updated!')
+    } else {
+      toast.error('Could not update profile. Please try again.')
+    }
+  }
 
   const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0]
@@ -106,23 +136,82 @@ export function ProfilePage() {
 
       {/* ── Account details ────────────────────────────── */}
       <div className="card mb-4">
-        <h3 className="font-bold text-sm text-[--primary] mb-3">Account Details</h3>
-        {[
-          { Icon: User,   label: 'Full Name',  value: user.full_name },
-          { Icon: Mail,   label: 'Email',      value: user.email },
-          { Icon: Phone,  label: 'Phone',      value: user.phone ?? 'Not set' },
-          { Icon: Shield, label: 'Role',       value: user.role === 'admin' ? 'Administrator' : 'Member' },
-        ].map(({ Icon, label, value }) => (
-          <div key={label} className="flex items-center gap-3 py-2.5 border-b border-[--surf-cont] last:border-0">
-            <div className="w-8 h-8 rounded-lg bg-[--surf-low] flex items-center justify-center flex-shrink-0">
-              <Icon size={15} className="text-[--primary]" />
-            </div>
-            <div className="flex-1 min-w-0">
-              <div className="text-[11px] text-[--outline] font-medium">{label}</div>
-              <div className="text-sm font-semibold text-[--on-bg] truncate">{value}</div>
-            </div>
+        <div className="flex items-center justify-between mb-3">
+          <h3 className="font-bold text-sm text-[--primary]">Account Details</h3>
+          {!editing && (
+            <button
+              type="button"
+              onClick={() => setEditing(true)}
+              className="btn btn-outline btn-sm gap-1 text-xs"
+            >
+              <Edit2 size={12} aria-hidden="true" /> Edit Profile
+            </button>
+          )}
+        </div>
+
+        {profileError && (
+          <div role="alert" className="text-xs text-red-700 bg-red-50 border border-red-200 rounded-lg p-2.5 mb-3">
+            {profileError}
           </div>
-        ))}
+        )}
+
+        {editing ? (
+          <form onSubmit={handleSaveProfile} className="space-y-3">
+            <div>
+              <label htmlFor="profile-full-name" className="label">Full Name *</label>
+              <input
+                id="profile-full-name"
+                className="input"
+                value={fullNameInput}
+                onChange={e => setFullNameInput(e.target.value)}
+                required
+              />
+            </div>
+            <div>
+              <label htmlFor="profile-phone" className="label">Phone Number (Optional)</label>
+              <input
+                id="profile-phone"
+                className="input"
+                placeholder="+268 7xxx xxxx"
+                value={phoneInput}
+                onChange={e => setPhoneInput(e.target.value)}
+              />
+            </div>
+            <div className="flex gap-2">
+              <button type="submit" disabled={saving} className="btn btn-primary btn-sm flex-1 gap-1">
+                <Check size={13} aria-hidden="true" /> {saving ? 'Saving…' : 'Save Profile Changes'}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setEditing(false)
+                  setFullNameInput(user.full_name ?? '')
+                  setPhoneInput(user.phone ?? '')
+                }}
+                className="btn btn-outline btn-sm"
+              >
+                Cancel
+              </button>
+            </div>
+          </form>
+        ) : (
+          [
+            { Icon: User,   label: 'Full Name',  value: user.full_name },
+            { Icon: Mail,   label: 'Email',      value: user.email },
+            { Icon: Phone,  label: 'Phone',      value: user.phone ?? 'Not set' },
+            { Icon: Shield, label: 'Role',       value: user.role === 'admin' ? 'Administrator' : 'Member' },
+          ].map(({ Icon, label, value }) => (
+            <div key={label} className="flex items-center gap-3 py-2.5 border-b border-[--surf-cont] last:border-0">
+              <div className="w-8 h-8 rounded-lg bg-[--surf-low] flex items-center justify-center flex-shrink-0">
+                <Icon size={15} className="text-[--primary]" />
+              </div>
+              <div className="flex-1 min-w-0">
+                <div className="text-[11px] text-[--outline] font-medium">{label}</div>
+                <div className="text-sm font-semibold text-[--on-bg] truncate">{value}</div>
+              </div>
+            </div>
+          ))
+        )}
       </div>
 
       {/* ── Member since ───────────────────────────────── */}

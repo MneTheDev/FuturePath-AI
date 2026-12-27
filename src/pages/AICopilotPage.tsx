@@ -1,6 +1,7 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import toast from 'react-hot-toast'
 import { ArrowRight, CheckCircle2, Sparkles, Compass, Award, BookOpen, Briefcase, GraduationCap, Globe2 } from 'lucide-react'
+import { useAuthStore } from '@/hooks/useAuthStore'
 
 const CAREER_LIBRARY = {
   'Software Engineer': {
@@ -110,7 +111,16 @@ function ProgressRing({ value }: { value: number }) {
 }
 
 export function AICopilotPage() {
+  const { user } = useAuthStore()
   const [profile, setProfile] = useState<Profile>(initialProfile)
+
+  useEffect(() => {
+    if (!user) return
+    setProfile(prev => ({
+      ...prev,
+      name: prev.name || user.full_name || '',
+    }))
+  }, [user])
   const [uploadName, setUploadName] = useState('')
   const [isGenerating, setIsGenerating] = useState(false)
   const [analysisSteps, setAnalysisSteps] = useState<string[]>([])

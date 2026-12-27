@@ -1,13 +1,21 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { CheckCircle2, Mail, Send } from 'lucide-react'
 import toast from 'react-hot-toast'
 import { LegalPageLayout } from '@/components/legal/LegalPageLayout'
 import { COMPANY_INFO } from '@/config/company'
+import { useAuthStore } from '@/hooks/useAuthStore'
 
 export function ContactPage() {
+  const { user } = useAuthStore()
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
+
+  useEffect(() => {
+    if (!user) return
+    setName(prev => (prev ? prev : user.full_name || ''))
+    setEmail(prev => (prev ? prev : user.email || ''))
+  }, [user])
   const [subject, setSubject] = useState('')
   const [message, setMessage] = useState('')
   const [consent, setConsent] = useState(false)
